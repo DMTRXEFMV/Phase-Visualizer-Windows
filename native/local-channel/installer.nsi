@@ -2,7 +2,7 @@ Unicode true
 RequestExecutionLevel user
 !include "MUI2.nsh"
 !include "LogicLib.nsh"
-Name "Phase Visualizer Local"
+Name "Phase Visualizer"
 OutFile "${OUTPUT}"
 InstallDir "$LOCALAPPDATA\Programs\Phase Visualizer Local"
 SetCompressor zlib
@@ -34,14 +34,15 @@ Section
   FileClose $0
   already:
   WriteUninstaller "$INSTDIR\Uninstall.exe"
-  CreateShortcut "$SMPROGRAMS\Phase Visualizer Local.lnk" "$INSTDIR\Phase Channel.exe" "" "$INSTDIR\versions\0.1.1\Phase Visualizer.exe"
-  WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\PhaseVisualizerLocal" "DisplayName" "Phase Visualizer Local"
+  CreateShortcut "$SMPROGRAMS\Phase Visualizer.lnk" "$INSTDIR\Phase Channel.exe" "" "$INSTDIR\versions\0.1.1\Phase Visualizer.exe"
+  WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\PhaseVisualizerLocal" "DisplayName" "Phase Visualizer"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\PhaseVisualizerLocal" "Publisher" "DMTRXEFMV"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\PhaseVisualizerLocal" "UninstallString" '"$INSTDIR\Uninstall.exe"'
 SectionEnd
 Section "Uninstall"
   StrCmp $INSTDIR "$LOCALAPPDATA\Programs\Phase Visualizer Local" 0 done
   IfFileExists "$INSTDIR\active.txt" 0 done
+  Delete "$SMPROGRAMS\Phase Visualizer.lnk"
   Delete "$SMPROGRAMS\Phase Visualizer Local.lnk"
   DeleteRegKey HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\PhaseVisualizerLocal"
   RMDir /r "$INSTDIR\versions"

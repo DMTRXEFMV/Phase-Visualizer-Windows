@@ -13,16 +13,15 @@
     const act=async destination=>{try{const r=await window.api.openInformation(destination);if(!r.ok)status.textContent=r.error;}catch{status.textContent='Не удалось открыть выбранный раздел.';}};
     window.api.applicationInformation().then(info=>{
       status.textContent=`Версия ${info.version} · ${info.channel} · Windows x64`;
-      const summary=`Phase Visualizer ${info.version}\nРазработка DMTRXEFMV\nСборка: ${info.commit}\nКанал: ${info.channel}`;
+      const summary=`Phase Visualizer ${info.version}\nРазработка DMTRXEFMV\nКоммит: ${info.commit}\nКанал: ${info.channel}`;
       details.replaceChildren(
-        el('p',{text:'Сборка: '+info.commit}),
-        el('p',{text:'Настройки и библиотека: '+info.dataPath,translate:'no'}),
+        el('p',{text:'Коммит '+info.commit,translate:'no'}),
         el('div',{class:'phase-info-actions'},[
           el('button',{class:'btn',type:'button',text:'Открыть папку данных',onclick:()=>act('data')}),
           el('button',{class:'btn',type:'button',text:'Проект на GitHub',onclick:()=>act('project')}),
           el('button',{class:'btn',type:'button',text:'Скопировать сведения о сборке',onclick:async()=>{try{await navigator.clipboard.writeText(summary);status.textContent='Сведения о сборке скопированы.';}catch{status.textContent='Не удалось скопировать сведения.';}}}),
         ]),
-        el('details',{},[el('summary',{text:'Что нового'}),el('p',{text:'Исправления названий треков и экспорта, оформление, вкладка «Информация», русский интерфейс и подготовка установки и обновлений.'})]),
+        el('details',{},[el('summary',{text:'Что нового'}),el('p',{text:'В версии 1.1.3 обновлены название ярлыка и сведения о сборке. Коммит указывает на точную версию исходников на GitHub.'})]),
       );
       licenses.append(el('p',{text:'Phase Visualizer основан на SoundVisualizer. Автор исходного проекта — Çağan Turgut (CaYatur / CaYaDev). Исходная основа — MIT. Разработка и изменения Phase Visualizer — DMTRXEFMV.'}));
       for(const item of info.licenses)licenses.append(el('details',{},[el('summary',{text:item.name}),el('pre',{text:item.text,translate:'no'})]));

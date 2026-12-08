@@ -1,5 +1,5 @@
 # Copyright (c) 2026 DMTRXEFMV. SPDX-License-Identifier: MIT
-param([switch]$Acceptance,[ValidatePattern('^\d{1,4}\.\d{1,4}\.\d{1,4}$')][string]$TargetVersion='1.1.2')
+param([switch]$Acceptance,[ValidatePattern('^\d{1,4}\.\d{1,4}\.\d{1,4}$')][string]$TargetVersion='1.1.3')
 $ErrorActionPreference='Stop'
 $root=Split-Path $PSScriptRoot
 $build=Join-Path $root '.phase-build/hal'
@@ -24,7 +24,7 @@ try{
  if($LASTEXITCODE){throw 'Launcher compile failed'}
  $payload=Get-Item (Join-Path $build ($TargetVersion+'.asar'))
  $expires=[DateTime]::UtcNow.AddDays(90).ToString('yyyy-MM-dd')
- $fields=@('Phase Visualizer Local','phase-win-x64-electron43-r16',$TargetVersion,(Get-FileHash $payload.FullName).Hash,$payload.Length,$expires,'Проверка обновлений из GitHub Releases. Подписанные пакеты приложения, сохранение сцен и восстановление после сбоя.')
+ $fields=@('Phase Visualizer Local','phase-win-x64-electron43-r16',$TargetVersion,(Get-FileHash $payload.FullName).Hash,$payload.Length,$expires,'Ярлык Phase Visualizer и сведения о версии, разработчике и коммите. Сцены и настройки сохраняются.')
  $raw=[Text.Encoding]::UTF8.GetBytes(($fields -join "`n")+"`n")
  [IO.File]::WriteAllBytes((Join-Path $build 'release.txt'),$raw)
  [IO.File]::WriteAllBytes((Join-Path $build 'release.sig'),$rsa.SignData($raw,'SHA256'))

@@ -17,10 +17,12 @@ test('unconfigured production trust rejects all operations before network or pro
  assert.equal(notifications,0);assert.equal(policy.ready(release,Buffer.from('{}')),false);
 });
 test('release policy rejects other products, channels, architectures, rollback and arbitrary target paths',()=>{
- const good={schema:1,appId:release.appId,channel:'beta',architecture:'x64',version:'1.1.3-beta.2',notes:'Test',target:'v1.1.3-beta.2/Phase-Visualizer-1.1.3-beta.2-windows-x64-setup.exe'};
+ const next=semver.inc(release.version,'patch')+'-beta.';
+ const version=next+'2';
+ const good={schema:1,appId:release.appId,channel:'beta',architecture:'x64',version,notes:'Test',target:'v'+version+'/Phase-Visualizer-'+version+'-windows-x64-setup.exe'};
  assert.equal(policy.manifest(good,release,release.version,release.version,semver).version,good.version);
  for(const patch of [{appId:'other'},{channel:'stable'},{architecture:'arm64'},{target:'../evil.exe'},{target:'https://evil.test/a.exe'},{version:'0.0.1'},{notes:'x'.repeat(12001)}])assert.throws(()=>policy.manifest({...good,...patch},release,release.version,release.version,semver));
- assert.throws(()=>policy.manifest(good,release,release.version,'1.1.3-beta.3',semver));
+ assert.throws(()=>policy.manifest(good,release,release.version,next+'3',semver));
 });
 function fixture(){
  const {publicKey,privateKey}=crypto.generateKeyPairSync('ed25519'),keyID='fixture-key';

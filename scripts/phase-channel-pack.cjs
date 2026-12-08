@@ -8,6 +8,8 @@ const out=path.join(root,'.phase-build','hal');
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 const original=fs.readFileSync(path.join(base,'resources','app.asar'));
 if(hash(original)!=='89eb6058d3d1bd2781402e6664e1cf9ecb4461cb2790bbb1869ede5d766e4e75')throw Error('Unexpected base ASAR');
+const revision=process.env.PHASE_REVISION || require('node:child_process').execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim();
+if(!/^[a-f0-9]{40}$/.test(revision))throw Error('Expected the full source commit for this build');
 const exe='Phase Visualizer Preview.exe';
 if(hash(fs.readFileSync(path.join(base,exe)))!=='1c766aea6e7eb8e6c76caeb064c4f1b5b7e488f3ec65b7e354fc43c113f41d70')throw Error('Unexpected runtime');
 const offset=8+original.readUInt32LE(4);
@@ -31,7 +33,7 @@ function pack(version,file,qa){
       if(rel==='package.json'){
         const source=require('../package.json');
         const online=version===source.version&&!qa;
-        const pkg={name:source.name,productName:'Phase Visualizer',description:source.description,author:source.author,license:source.license,homepage:source.homepage,repository:source.repository,version,main:'scripts/phase-local-channel-entry.cjs',phaseInternalTest:false,phaseLocalChannel:true,phaseGithubChannel:online,phaseChannel:online?'GitHub Releases':'локальный',phaseBuildCommit:process.env.PHASE_REVISION||'local'};
+        const pkg={name:source.name,productName:'Phase Visualizer',description:source.description,author:source.author,license:source.license,homepage:source.homepage,repository:source.repository,version,main:'scripts/phase-local-channel-entry.cjs',phaseInternalTest:false,phaseLocalChannel:true,phaseGithubChannel:online,phaseChannel:online?'GitHub Releases':'локальный',phaseBuildCommit:revision};
         bytes=Buffer.from(JSON.stringify(pkg,null,2));
       }
       if(qa==='exit'&&rel==='scripts/phase-local-channel-entry.cjs')bytes=Buffer.from("require('electron').app.exit(23);");
@@ -48,7 +50,7 @@ function pack(version,file,qa){
   fs.writeFileSync(file,Buffer.concat([header,...buffers]));
 }
 fs.mkdirSync(out,{recursive:true});
-const target=process.argv.find(v=>v.startsWith('--target='))?.slice(9)||'0.1.2';
+const target=process.argv.find(v=>v.startsWith('--target='))?.slice(9)||require('../package.json').version;
 if(!/^\d{1,4}\.\d{1,4}\.\d{1,4}$/.test(target))throw Error('Invalid target version');
 for(const version of ['0.1.1',target])pack(version,path.join(out,version+'.asar'),false);
 if(process.argv.includes('--qa')){
