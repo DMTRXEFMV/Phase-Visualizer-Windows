@@ -62,7 +62,17 @@ $hash=(Get-FileHash $sample).Hash
 Run-Quiet $r.file @('/S')
 if((Get-FileHash $sample).Hash -ne $hash){throw 'Reinstall changed the user preset'}
 Run-Quiet "$root/Uninstall.exe" @('/S')
-for($i=0;$i -lt 70 -and (Test-Path $exe);$i++){Start-Sleep -Milliseconds 300}
-if((Test-Path $exe) -or (Test-Path $reg) -or (Test-Path $shortcut)){throw 'Uninstall left application files or registration'}
+# NSIS copies its uninstaller to TEMP and delegates to that second process.
+$cleanup=[Diagnostics.Stopwatch]::StartNew()
+do{
+  $left=@($root,$reg,$shortcut | Where-Object {Test-Path -LiteralPath $_})
+  if(!$left.Count){break}
+  Start-Sleep -Milliseconds 500
+}while($cleanup.Elapsed.TotalSeconds -lt 90)
+if($left.Count){
+  if(Test-Path -LiteralPath $root){Get-ChildItem -LiteralPath $root -Recurse -File | Select-Object -First 12 -ExpandProperty FullName}
+  Get-Process -Name 'Phase*','Uninstall','Au_*' -ErrorAction SilentlyContinue | Select-Object Id,ProcessName,Path | Out-Host
+  throw "Uninstall left: $($left -join ', ')"
+}
 if((Get-FileHash $sample).Hash -ne $hash){throw 'Uninstall changed the user preset'}
 Write-Host "PASS: clean install, first start, FFmpeg frame, native audio load, reinstall, uninstall and preset preservation."

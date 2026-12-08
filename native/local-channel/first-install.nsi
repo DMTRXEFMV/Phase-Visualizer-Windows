@@ -54,16 +54,34 @@ SectionEnd
 
 Section "Uninstall"
   SetShellVarContext current
-  StrCmp $INSTDIR "$LOCALAPPDATA\Programs\Phase Visualizer Local" 0 done
+  ; Setup always installs in this per-user directory. The temporary NSIS
+  ; uninstaller may receive a short or redirected spelling of the same path.
+  StrCpy $INSTDIR "$LOCALAPPDATA\Programs\Phase Visualizer Local"
   IfFileExists "$INSTDIR\active.txt" 0 done
-  Delete "$SMPROGRAMS\Phase Visualizer.lnk"
-  DeleteRegKey HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\PhaseVisualizerLocal"
+  SetOutPath "$TEMP"
+  ; Electron workers and virus scanners can briefly keep installed files open.
+  StrCpy $0 0
+  retry_files:
+  ClearErrors
   RMDir /r "$INSTDIR\versions"
+  IfFileExists "$INSTDIR\versions\*.*" wait_files
+  Goto files_removed
+  wait_files:
+    IntOp $0 $0 + 1
+    IntCmp $0 30 in_use 0 in_use
+    Sleep 1000
+    Goto retry_files
+  in_use:
+    SetErrorLevel 1
+    Abort "Закройте Phase Visualizer и повторите удаление."
+  files_removed:
   RMDir /r "$INSTDIR\channel"
   Delete "$INSTDIR\Phase Channel.exe"
   Delete "$INSTDIR\staged.asar"
   Delete "$INSTDIR\channel.log"
   Delete "$INSTDIR\active.txt"
+  Delete "$SMPROGRAMS\Phase Visualizer.lnk"
+  DeleteRegKey HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\PhaseVisualizerLocal"
   Delete "$INSTDIR\Uninstall.exe"
   RMDir "$INSTDIR"
   done:
