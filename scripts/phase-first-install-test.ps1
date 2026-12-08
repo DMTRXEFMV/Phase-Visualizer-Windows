@@ -26,6 +26,10 @@ if($launcher -ne (Join-Path $root 'Phase Channel.exe')){throw 'Wrong Start menu 
 $versionDir=Join-Path $root "versions/$($r.version)"
 $exe=Join-Path $versionDir 'Phase Visualizer.exe'
 if((Get-Item $exe).VersionInfo.ProductName -ne 'Phase Visualizer'){throw 'Incorrect Windows product name'}
+if((Get-Item $r.file).VersionInfo.FileDescription -cne 'Установка Phase Visualizer'){throw 'Installer resource encoding mismatch'}
+foreach($lib in 'msvcp140.dll','vcruntime140.dll','vcruntime140_1.dll'){
+  if(!(Test-Path -LiteralPath (Join-Path $versionDir $lib))){throw "Missing bundled VC runtime: $lib"}
+}
 $resources=Join-Path $versionDir resources
 $ff=Join-Path $resources 'app.asar.unpacked/node_modules/ffmpeg-static/ffmpeg.exe'
 Run-Quiet $ff @('-hide_banner','-v','error','-f','lavfi','-i','color=size=64x64:duration=1','-frames:v','1','-f','null','NUL')

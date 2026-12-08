@@ -1,0 +1,12 @@
+{
+  "id": "vc143-x64",
+  "version": "14.44.35211",
+  "url": "https://download.visualstudio.microsoft.com/download/pr/45d3b8dd-bced-4b37-9974-142f748d710c/4aaf54db0bfc9435f7c3660e1a00237a4b556042bfeea64bde44c2e0194e6ee5/Microsoft.VC.14.44.17.14.CRT.Redist.X64.base.vsix",
+  "digest": {
+    "algorithm": "sha256",
+    "encoding": "hex",
+    "value": "4aaf54db0bfc9435f7c3660e1a00237a4b556042bfeea64bde44c2e0194e6ee5"
+  },
+  "scope": "first-install",
+  "directory": "Contents/VC/Redist/MSVC/14.44.35112/x64/Microsoft.VC143.CRT"
+}

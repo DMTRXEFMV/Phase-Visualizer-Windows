@@ -9,6 +9,7 @@ SetCompressor zlib
 !define MUI_ICON "${ICON}"
 VIProductVersion "${VERSION}.0"
 VIAddVersionKey "ProductName" "Phase Visualizer"
+VIAddVersionKey "ProductVersion" "${VERSION}"
 VIAddVersionKey "CompanyName" "DMTRXEFMV"
 VIAddVersionKey "FileDescription" "Установка Phase Visualizer"
 VIAddVersionKey "FileVersion" "${VERSION}"

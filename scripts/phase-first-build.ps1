@@ -23,7 +23,8 @@ $package=Get-Content "$source/package.json" -Raw | ConvertFrom-Json
 $version=$package.version
 if($version -notmatch '^\d+\.\d+\.\d+$'){throw 'Invalid version'}
 $lock=Get-Content "$source/config/build-preparation/inputs.lock.json" -Raw | ConvertFrom-Json
-foreach($item in $lock.inputs) {
+$crt=Get-Content "$source/config/build-preparation/first-install-inputs.json" -Raw|ConvertFrom-Json
+foreach($item in (@($lock.inputs)+@($crt))) {
   if($item.id -in '7zip','windows-signing-kits','ffmpeg-ffmpeg-win32-x64'){continue}
   $file=Join-Path $CacheDirectory $item.id
   $candidate=$file
@@ -51,6 +52,13 @@ $env:DOTNET_ROOT=Join-Path $build 'sdk'
 [IO.Compression.ZipFile]::ExtractToDirectory((Join-Path $CacheDirectory 'dotnet-sdk-win-x64'),$env:DOTNET_ROOT)
 [IO.Compression.ZipFile]::ExtractToDirectory((Join-Path $CacheDirectory 'electron-win-x64'),$runtime)
 [IO.Compression.ZipFile]::ExtractToDirectory((Join-Path $CacheDirectory 'rcedit'),"$build/rcedit")
+# Deploy the retail VC runtime beside Electron so clean systems can load the audio addon.
+[IO.Compression.ZipFile]::ExtractToDirectory((Join-Path $CacheDirectory $crt.id),"$build/vc-redist")
+$crtDir=Join-Path "$build/vc-redist" $crt.directory
+foreach($name in 'msvcp140.dll','vcruntime140.dll','vcruntime140_1.dll'){
+  if(!(Test-Path -LiteralPath (Join-Path $crtDir $name))){throw "Missing retail CRT file: $name"}
+}
+Get-ChildItem -LiteralPath $crtDir -File -Filter '*.dll'|Copy-Item -Destination $runtime
 New-Item "$build/nsis" -ItemType Directory|Out-Null
 Invoke-Tool tar.exe @('-xf',(Join-Path $CacheDirectory 'nsis'),'-C',"$build/nsis")
 $pnpmVersion=(& pnpm --version).Trim()
@@ -92,7 +100,7 @@ $rcedit=(Get-ChildItem "$build/rcedit" -Recurse -Filter 'rcedit-x64.exe'|Select-
 Invoke-Tool $rcedit @($exe,'--set-icon',$icon,'--set-version-string','ProductName','Phase Visualizer','--set-version-string','FileDescription','Phase Visualizer','--set-version-string','CompanyName','DMTRXEFMV','--set-product-version',$version,'--set-file-version',$version)
 Invoke-Tool "$env:WINDIR/Microsoft.NET/Framework64/v4.0.30319/csc.exe" @('/nologo','/target:winexe','/optimize+','/reference:System.Windows.Forms.dll',"/win32icon:$icon","/out:$build\Phase Channel.exe",(Resolve-Path "$source/native/local-channel/Channel.cs").Path,(Resolve-Path "$source/native/local-channel/PublisherTrust.cs").Path)
 $out=Join-Path ([IO.Path]::GetFullPath($OutputDirectory)) "Phase-Visualizer-$version-windows-x64-setup.exe"
-Invoke-Tool "$build/nsis/nsis-bundle/windows/makensis.exe" @('/V2',"/DBUILD=$build","/DOUTPUT=$out","/DVERSION=$version","/DICON=$icon",(Resolve-Path "$source/native/local-channel/first-install.nsi").Path)
+Invoke-Tool "$build/nsis/nsis-bundle/windows/makensis.exe" @('/INPUTCHARSET','UTF8','/V2',"/DBUILD=$build","/DOUTPUT=$out","/DVERSION=$version","/DICON=$icon",(Resolve-Path "$source/native/local-channel/first-install.nsi").Path)
 $receipt=[ordered]@{version=$version;commit=$revision;sha256=(Get-FileHash $out).Hash;file=$out;work=$build}
 $receipt|ConvertTo-Json|Set-Content (Join-Path $OutputDirectory 'build-receipt.json')
 Write-Host "Built $out ($($receipt.sha256))"
