@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-10-27",
+  "baseCommit": "9d7c7f8c0f04c7cf089251eb9b270e5be58e16d4",
+  "changes": [
+    {
+      "path": "src/main/native-audio.js",
+      "change": "modified",
+      "reason": "Only bundled Electron self runner; no findNode/PATH/external runtime; sanitized child environment. Binary frame parser unchanged."
+    },
+    {
+      "path": "src/main/app-capture.js",
+      "change": "modified",
+      "reason": "Only packaged per-app helper, no development or shell/PATH discovery; sanitized spawn environment."
+    },
+    {
+      "path": "src/main/media-session.js",
+      "change": "modified",
+      "reason": "Native-only SMTC; remove embedded PowerShell and fallback, bound retries. Metadata state/anchor parser retained."
+    },
+    {
+      "path": "src/main/main.js",
+      "change": "modified",
+      "reason": "Remove external FFmpeg PATH fallback; use fixed bundled executable only."
+    },
+    {
+      "path": "package-lock.json",
+      "change": "removed",
+      "reason": "Replaced by pinned pnpm lock generated with preinstalled package manager, lifecycle/hooks disabled; no ambiguous second active lock."
+    }
+  ],
+  "preservedFunctions": [
+    {
+      "path": "src/main/native-audio.js",
+      "name": "parseFrames",
+      "style": "function",
+      "sha256": "24348007cd5e4d61ba1f241c229937ed91f4f96e1ba08ffaf17e2960e6cb30dc",
+      "englishSourceSha256": "24348007cd5e4d61ba1f241c229937ed91f4f96e1ba08ffaf17e2960e6cb30dc",
+      "englishSourceReason": "Revision 1.5: English comments; parser logic retained."
+    },
+    {
+      "path": "src/main/media-session.js",
+      "name": "differs",
+      "style": "function",
+      "sha256": "02f126a6f5b1312f0edf3d1c475b6cdd51ac961962127a6b27835d75da14a522",
+      "englishSourceSha256": "02f126a6f5b1312f0edf3d1c475b6cdd51ac961962127a6b27835d75da14a522",
+      "englishSourceReason": "Revision 1.5: English comments; parser logic retained."
+    },
+    {
+      "path": "src/main/media-session.js",
+      "name": "_onLine",
+      "style": "method",
+      "sha256": "9aa5aa1f2bdfd4f3927b43d7959da5c0ad82f43e8b7832a2e16695e77708eefd",
+      "englishSourceSha256": "d272b71281377aff382d7cac4eeffac41e9633fcf00e95b0c7ee7943db624fba",
+      "englishSourceReason": "Revision 1.5: English comments; parser logic retained."
+    }
+  ],
+  "launch": "Bundled Electron ELECTRON_RUN_AS_NODE, fixed packaged native helpers, no external runtime/shell fallback. utilityProcess remains a future separately validated migration.",
+  "executionStatus": "App, original modules, dependencies, helpers and native binaries not executed."
+}

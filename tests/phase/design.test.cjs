@@ -1,0 +1,39 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const root=path.resolve(__dirname,'../..'),read=p=>fs.readFileSync(path.join(root,p),'utf8');
+function appearance(raw){let saved=raw;const props={};const document={documentElement:{dataset:{},style:{setProperty(k,v){props[k]=v;}}},querySelector:()=>null,querySelectorAll:()=>[],readyState:'loading',addEventListener(){}};const window={};vm.runInNewContext(read('src/admin/phase-appearance.js'),{window,document,localStorage:{getItem:()=>saved,setItem:(_k,v)=>{saved=v;}}});return {api:window.PhaseAppearance,document,props,saved:()=>saved};}
+test('Corrupted appearance storage falls back without touching scene configuration',()=>{const x=appearance('{bad');assert.equal(x.api.state().theme,'graphite');assert.equal(x.document.documentElement.dataset.phaseTheme,'graphite');});
+test('Only known themes/accents can be persisted; valid choice reloads',()=>{const x=appearance(null);assert.equal(x.api.apply({theme:'https://evil',accent:'blue'}),false);assert.equal(x.saved(),null);assert.equal(x.api.apply({theme:'ivory',accent:'purple'}),true);assert.equal(appearance(x.saved()).api.state().theme,'ivory');});
+test('Color controls preserve the approved English-source form and original behavior',()=>{const baseline=JSON.parse(read('docs/design/preservation.json')),s=read('src/admin/admin.js');for(const block of baseline.blocks){const start=s.indexOf(block.start),end=s.indexOf(block.end,start+block.start.length);assert.ok(start>=0&&end>start,block.name);const hash=crypto.createHash('sha256').update(s.slice(start,end)).digest('hex');assert.equal(hash,block.englishSourceSha256||block.sha256,block.name);}});
+test('Every previously registered panel still exists; original visualizer script sequence is preserved',()=>{const base=JSON.parse(read('docs/design/preservation.json'));const admin=read('src/admin/admin.js'),html=read('src/admin/index.html');for(const id of base.panelIds)assert.ok(admin.includes("id: '"+id+"'"),id);const scripts=[...html.matchAll(/<script src="([^\"]+)"/g)].map(m=>m[1]).filter(x=>x.startsWith('../visualizer/'));assert.deepEqual(scripts,base.visualizerScripts);});
+test('Library preview config is independent of active scene; lookup alone cannot apply',()=>{const current={sentinel:123};const window={};let applies=0;const defaults=()=>({nowplaying:{enabled:true},dynamicTheme:{enabled:true},layerStack:{enabled:true},layers:[],visualizer:{type:'bars'},milkdrop:{}});vm.runInNewContext(read('src/admin/phase-library.js'),{window,SV:{defaultConfig:defaults},SVMilkdropPanel:{load(c,p){c.milkdrop.presetId=p.id;c.visualizer.type='milkdrop';}},SVStudio:{applyPresetToCfg(c,p){c.visualizer.type=p.id;}},SVPanel:{cfg:()=>current,apply(){applies++;}}});const a=window.PhaseLibrary.configure({id:'test',kind:'milkdrop'});assert.equal(a.milkdrop.presetId,'test');assert.equal(a.layerStack.enabled,false);assert.equal(a.nowplaying.enabled,false);assert.equal(applies,0);assert.deepEqual(current,{sentinel:123});});
+test('Preview subclass copies existing layer after rendering, never creates an audio engine',()=>{let now=1000,raw=0,copies=0;const ctx={clearRect(){},save(){},restore(){},translate(){},rotate(){},scale(){},drawImage(){copies++;}};const canvas={dataset:{layerId:'one'},getBoundingClientRect:()=>({width:112,height:63,top:0,bottom:63}),getContext:()=>ctx,width:224,height:126,nextElementSibling:{textContent:''}};class Stack{_covered(){return true;}_drawEntry(){raw++;}_dynamics(){return {opacity:1,x:0,y:0,scale:1,rotate:0};}}const window={SVLayers:{LayerStack:Stack},SVPreview:{isPaused:()=>false,isLive:()=>true},SVPanel:{cfg:()=>({layers:[{id:'one'}]})}};vm.runInNewContext(read('src/admin/phase-layer-preview.js'),{window,performance:{now:()=>now},innerHeight:800,document:{hidden:false,getElementById:()=>null,querySelectorAll:()=>[canvas]}});const s=new window.PhaseLayerPreview.Stack(),entry={layer:{id:'one'},canvas:{width:10,height:10}};assert.equal(s._covered(entry,0,1),false);s._drawEntry(entry,{}, {},0,.016);assert.equal(raw,1);assert.equal(copies,1);assert.equal(canvas.nextElementSibling.textContent,'LIVE');now+=20;s._drawEntry(entry,{}, {},0,.016);assert.equal(copies,1);window.PhaseLayerPreview.enable(false);now+=200;s._drawEntry(entry,{}, {},0,.016);assert.equal(copies,1);});
+
+test('Layer reorder respects intervening locks and retains IDs/settings',()=>{
+ const window={};vm.runInNewContext(read('src/admin/phase-scene-ux.js'),{window});const a=window.PhaseSceneUX;
+ const layers=[{id:'a',settings:{x:4}},{id:'b',locked:true},{id:'c'}];
+ assert.equal(a.reorder(layers,'a',2),false);assert.deepEqual(layers.map(l=>l.id),['a','b','c']);
+ layers[1].locked=false;assert.equal(a.reorder(layers,'a',2),true);assert.equal(layers[2].settings.x,4);assert.deepEqual(layers.map(l=>l.id),['b','c','a']);
+});
+test('Automatic names follow selected language; explicit names survive migration',()=>{
+ const i18n=require('../../src/shared/i18n.js');const window={SVI18n:{t:i18n.createTranslator('ru'),createTranslator:i18n.createTranslator}};
+ vm.runInNewContext(read('src/admin/phase-scene-ux.js'),{window});const cfg={layers:[{name:'Arkaplan'},{name:'Görselleştirici'},{name:'Arkaplan',phaseCustomName:true},{name:'Мои звёзды'}]};
+ window.PhaseSceneUX.localize(cfg);assert.deepEqual(cfg.layers.map(l=>l.name),['Фон','Визуализация','Arkaplan','Мои звёзды']);
+ window.SVI18n.t=i18n.createTranslator('en');window.PhaseSceneUX.localize(cfg);assert.deepEqual(cfg.layers.map(l=>l.name),['Background','Visualizer','Arkaplan','Мои звёзды']);
+});
+test('Applying the prepared library scene includes background and restores previous scene on undo',()=>{
+ const cfg={audio:{device:'my-device'},display:{id:7},background:{type:'old'},layers:[{id:'original'}],custom:{params:{old:{x:2}}}},window={};let calls=0;
+ vm.runInNewContext(read('src/admin/phase-library.js'),{window,SVPanel:{cfg:()=>cfg,apply(){calls++;}}});
+ const p={background:{type:'custom'},layers:[{id:'preview',presetId:'new'}],custom:{params:{new:{gain:0.7}}},dynamicTheme:{enabled:false}};
+ const previous=JSON.stringify(window.PhaseLibrary.snapshot(cfg));window.PhaseLibrary.applyPreset({id:'new'},p);
+ assert.equal(cfg.background.type,'custom');assert.equal(cfg.custom.params.new.gain,.7);assert.equal(cfg.layers[0].id,'preview');assert.equal(cfg.audio.device,'my-device');assert.equal(cfg.display.id,7);
+ p.layers[0].id='mutated-preview';assert.equal(cfg.layers[0].id,'preview');cfg.audio.device='new-device';
+ assert.equal(window.PhaseLibrary.undo(),true);assert.equal(JSON.stringify(window.PhaseLibrary.snapshot(cfg)),previous);assert.equal(cfg.audio.device,'new-device');assert.equal(window.PhaseLibrary.undo(),false);assert.equal(calls,2);
+});
+function shaderLogic(p){const {name,description,...rest}=p;return {...rest,controls:p.controls?.map(c=>{const {label,...fields}=c;return fields;}),shader:p.shader.replace(/\/\*[\s\S]*?\*\/|\/\/[^\n]*/g,'').replace(/\s+/g,'')};}
+test('New library backgrounds leave all existing shader algorithms intact',()=>{
+ const collect=source=>{let presets;vm.runInNewContext(source,{window:{SVPresets:{registerBuiltin(x){presets=x;}}}});return JSON.parse(JSON.stringify(presets));};
+ const original=JSON.parse(read('docs/design/preservation.json')).shaderDefinitions,current=collect(read('src/shared/presets-shaders.js'));
+ for(const p of original)assert.equal(crypto.createHash('sha256').update(JSON.stringify(shaderLogic(current.find(x=>x.id===p.id)))).digest('hex'),p.algorithmSha256,p.id);
+ assert.deepEqual(current.filter(p=>!original.some(x=>x.id===p.id)).map(p=>p.id),['phase_flowing_light','phase_uninhabited_space','phase_nms_nebula','phase_nms_stars','phase_hal_surround','phase_hal_lens','phase_hal_glow','phase_hal_core','phase_hal_glint']);
+});

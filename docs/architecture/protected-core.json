@@ -1,0 +1,550 @@
+{
+  "schemaVersion": 1,
+  "upstreamRepository": "CaYatur/SoundVisualizer",
+  "upstreamTag": "v3.1.5",
+  "upstreamCommit": "f74f2a3ff48fea363952289e37875c8ec9efb998",
+  "capturedAt": "2026-10-26",
+  "status": "static-reference-only; not a tested or security-approved build",
+  "hashFormat": "Git blob SHA-1: SHA1('blob '+UTF8ByteLength+'\\0'+originalFileBytes). Not a plain SHA-1 or SHA-256 of content; do not normalize EOL before comparison.",
+  "policy": "Record reasons and targeted visual/audio checks for changes. Presence in this inventory does not authorize execution, guarantee safety or require shipping optional camera/texture/export branches.",
+  "files": [
+    {
+      "path": "native/app-audio-helper/AppAudioHelper.csproj",
+      "gitBlobSha1": "59028203c9c71030c079a68d4688a0ed0702a7a4",
+      "sizeBytes": 1325
+    },
+    {
+      "path": "native/app-audio-helper/Program.cs",
+      "gitBlobSha1": "2757ab114e7d6b719dc746ec93c94d4b48dca990",
+      "sizeBytes": 19683
+    },
+    {
+      "path": "src/admin/preview.js",
+      "gitBlobSha1": "cca9c77f4193e7622607d25b2994d0b3578817eb",
+      "sizeBytes": 15208
+    },
+    {
+      "path": "src/main/app-capture.js",
+      "gitBlobSha1": "bace78bb0e583bc5b4f59fc90a9cdc450bed3f73",
+      "sizeBytes": 4198
+    },
+    {
+      "path": "src/main/audio-frame.js",
+      "gitBlobSha1": "49db43f41566044c6722a0a384a5d61ddf5099e5",
+      "sizeBytes": 5794
+    },
+    {
+      "path": "src/main/loopback-helper.js",
+      "gitBlobSha1": "d4ab09d7bc28521e536d102d5f44dc3f0d94154a",
+      "sizeBytes": 14106
+    },
+    {
+      "path": "src/main/native-audio.js",
+      "gitBlobSha1": "40527577d14b71fe7caa94f459c7d14b2676f07f",
+      "sizeBytes": 18991
+    },
+    {
+      "path": "src/shared/analysis.js",
+      "gitBlobSha1": "7873e2a881863186406887b06e59c344164c05aa",
+      "sizeBytes": 31264
+    },
+    {
+      "path": "src/shared/app-audio.js",
+      "gitBlobSha1": "54586ca7e2a1e27a0a78685fe088386ffa60ca19",
+      "sizeBytes": 8863
+    },
+    {
+      "path": "src/shared/aspect.js",
+      "gitBlobSha1": "36fd756995a6504177d3cf8be11b8cda69d45772",
+      "sizeBytes": 14623
+    },
+    {
+      "path": "src/shared/audio-devices.js",
+      "gitBlobSha1": "56f9dd00f934045c88521c60670a5e9d22a360df",
+      "sizeBytes": 4205
+    },
+    {
+      "path": "src/shared/audio-tags.js",
+      "gitBlobSha1": "5cfb36c9ff262d9b00e33a0b40712e510f5f9826",
+      "sizeBytes": 2981
+    },
+    {
+      "path": "src/shared/autovj.js",
+      "gitBlobSha1": "4916d73dd8868d013736674f72d2feb0079f06d1",
+      "sizeBytes": 18219
+    },
+    {
+      "path": "src/shared/clipdeck.js",
+      "gitBlobSha1": "adcc3f82c5120ad02233f8fdf6e0a532f913e15a",
+      "sizeBytes": 22905
+    },
+    {
+      "path": "src/shared/demo-audio.js",
+      "gitBlobSha1": "b3f1d36aa29d5150e3366e77b3163bfe07eadd9c",
+      "sizeBytes": 5364
+    },
+    {
+      "path": "src/shared/display-match.js",
+      "gitBlobSha1": "dbf3e2d743247abb3dd7ed1aa0fdce8a0d226aae",
+      "sizeBytes": 4158
+    },
+    {
+      "path": "src/shared/formulas-extra.js",
+      "gitBlobSha1": "0794c904ca8af782d98aef8cd8aa7fe4e6926fc7",
+      "sizeBytes": 32523
+    },
+    {
+      "path": "src/shared/formulas.js",
+      "gitBlobSha1": "8e88b28d3d25103f129355d65db8eeef14cbce42",
+      "sizeBytes": 24010
+    },
+    {
+      "path": "src/shared/gif-anim.js",
+      "gitBlobSha1": "49d1546e69730260325f90e3cabef05c9fba64f6",
+      "sizeBytes": 2902
+    },
+    {
+      "path": "src/shared/late-event.js",
+      "gitBlobSha1": "ed27e36256c7ec0618cde8c056ac6d25b97cab1b",
+      "sizeBytes": 1871
+    },
+    {
+      "path": "src/shared/logo-runtime.js",
+      "gitBlobSha1": "0e14c857307546a55908b2e3c6bf10e55a38b0cd",
+      "sizeBytes": 2628
+    },
+    {
+      "path": "src/shared/lyrics-clock.js",
+      "gitBlobSha1": "f085b098dfcb0568d445d2f013849852c1671fff",
+      "sizeBytes": 5676
+    },
+    {
+      "path": "src/shared/lyrics-sync.js",
+      "gitBlobSha1": "925e23605f3484215d484c122b7302540d77cdb9",
+      "sizeBytes": 10985
+    },
+    {
+      "path": "src/shared/lyrics.js",
+      "gitBlobSha1": "376d764196470a63b6e7e104ddfb782dc6052991",
+      "sizeBytes": 8269
+    },
+    {
+      "path": "src/shared/media-url.js",
+      "gitBlobSha1": "30ba4b44ad54d97465bf79cce865bc4924ffdefd",
+      "sizeBytes": 2580
+    },
+    {
+      "path": "src/shared/milkdrop-audio.js",
+      "gitBlobSha1": "888829a59f24e1409da7434f79e96dd9b5761f5a",
+      "sizeBytes": 30351
+    },
+    {
+      "path": "src/shared/milkdrop-cycle.js",
+      "gitBlobSha1": "5bb3cadfb59f688156784dc27ad3c2776e418f76",
+      "sizeBytes": 26572
+    },
+    {
+      "path": "src/shared/milkdrop-edit.js",
+      "gitBlobSha1": "ba28d07690acbba7d73cb7c00176f010b6e82f5c",
+      "sizeBytes": 19940
+    },
+    {
+      "path": "src/shared/milkdrop-generator.js",
+      "gitBlobSha1": "d6ab5868a50f272848f29097f5ad66a33800bd40",
+      "sizeBytes": 47474
+    },
+    {
+      "path": "src/shared/milkdrop-hlsl.js",
+      "gitBlobSha1": "8963799d20a2ad44f6318125482dc301da52327b",
+      "sizeBytes": 25825
+    },
+    {
+      "path": "src/shared/milkdrop-library.js",
+      "gitBlobSha1": "5fef6ca4e8e69359adcab75eb711d4ad1147084d",
+      "sizeBytes": 12864
+    },
+    {
+      "path": "src/shared/milkdrop-mashup.js",
+      "gitBlobSha1": "1c414b6b80ccc5862e3986438b40674eb293723e",
+      "sizeBytes": 16550
+    },
+    {
+      "path": "src/shared/milkdrop-shader.js",
+      "gitBlobSha1": "fe52a03d4c1d31054f7304ae5122487d3a262895",
+      "sizeBytes": 110596
+    },
+    {
+      "path": "src/shared/milkdrop-sprites.js",
+      "gitBlobSha1": "9a444acdbc9825d5e88869fbb74c01cbdadf5c4a",
+      "sizeBytes": 21334
+    },
+    {
+      "path": "src/shared/milkdrop.js",
+      "gitBlobSha1": "56a3c816443faaa155078a68c692a50df8bbaa38",
+      "sizeBytes": 152191
+    },
+    {
+      "path": "src/shared/mode-catalog.js",
+      "gitBlobSha1": "05161666c3a2639a7d4515fb6348437c0e7a1098",
+      "sizeBytes": 20135
+    },
+    {
+      "path": "src/shared/modulation.js",
+      "gitBlobSha1": "446deaa20d2c07a143b964d843a10c3834fa57e2",
+      "sizeBytes": 19234
+    },
+    {
+      "path": "src/shared/nowplaying.js",
+      "gitBlobSha1": "f0f166b06388b8d3658a451933d21bcde1c68b86",
+      "sizeBytes": 10818
+    },
+    {
+      "path": "src/shared/onset.js",
+      "gitBlobSha1": "266b1c29b4749933d03500d20d6835b43d4df8c7",
+      "sizeBytes": 7106
+    },
+    {
+      "path": "src/shared/presets-milkdrop.js",
+      "gitBlobSha1": "8e92d15eb2e90551d1938c9ad9e6be4d054dcb17",
+      "sizeBytes": 21716
+    },
+    {
+      "path": "src/shared/presets-shaders.js",
+      "gitBlobSha1": "5ffceea3a65e97c4f640e8f23d4669485c9cf1db",
+      "sizeBytes": 34155
+    },
+    {
+      "path": "src/shared/presets.js",
+      "gitBlobSha1": "ad2c3036b2f3c39fee71db2e85fdd9faa1d73adc",
+      "sizeBytes": 25076
+    },
+    {
+      "path": "src/shared/showclock.js",
+      "gitBlobSha1": "40484cbe318593c1b977b9822844287cb9411f84",
+      "sizeBytes": 3356
+    },
+    {
+      "path": "src/shared/solids.js",
+      "gitBlobSha1": "94231604ce4d1bda5a0ff6e79231ba1b687b4f4c",
+      "sizeBytes": 18259
+    },
+    {
+      "path": "src/shared/spectrum.js",
+      "gitBlobSha1": "65b9e6f133aeddc03e4f515898e892bd44540153",
+      "sizeBytes": 12957
+    },
+    {
+      "path": "src/shared/stereo-bands.js",
+      "gitBlobSha1": "11b6feca932f6b53b72bb74fa83d4d2748d42eca",
+      "sizeBytes": 8160
+    },
+    {
+      "path": "src/shared/templates.js",
+      "gitBlobSha1": "993d19d37ace70d746bdb8bd40554b04c4d77c55",
+      "sizeBytes": 48883
+    },
+    {
+      "path": "src/shared/tempo.js",
+      "gitBlobSha1": "6d2b67529e8acf4bd213d6e7a249545abd9942da",
+      "sizeBytes": 8594
+    },
+    {
+      "path": "src/shared/timeline-edit.js",
+      "gitBlobSha1": "6f7f564b0762d93b28542e170157eed723ec34f5",
+      "sizeBytes": 14121
+    },
+    {
+      "path": "src/shared/timeline.js",
+      "gitBlobSha1": "9dd4f48071105c77cbe70ab2f6d924a06770a928",
+      "sizeBytes": 21651
+    },
+    {
+      "path": "src/shared/transition.js",
+      "gitBlobSha1": "958b5afc9492ed0d9910a2e4fcf027922ea93fe1",
+      "sizeBytes": 20174
+    },
+    {
+      "path": "src/shared/warp.js",
+      "gitBlobSha1": "51298ebc56319b1e05a93659b13458972ddc0ae5",
+      "sizeBytes": 10740
+    },
+    {
+      "path": "src/visualizer/audio.js",
+      "gitBlobSha1": "b1333c121e8708b9c653196078d16d1632196804",
+      "sizeBytes": 10189
+    },
+    {
+      "path": "src/visualizer/gif-player.js",
+      "gitBlobSha1": "f55b5798cda148ab141010e3c3597f7861ec515a",
+      "sizeBytes": 3914
+    },
+    {
+      "path": "src/visualizer/index.html",
+      "gitBlobSha1": "52c6b0b7061bef196ecfb256c877665303e6195e",
+      "sizeBytes": 4522
+    },
+    {
+      "path": "src/visualizer/layers.js",
+      "gitBlobSha1": "d749e373ae6fc04cb80a118cd39c0bc161afda9c",
+      "sizeBytes": 101116
+    },
+    {
+      "path": "src/visualizer/mapper.js",
+      "gitBlobSha1": "7e3b068da33f59717050e5c83760f5ff43100b1e",
+      "sizeBytes": 15423
+    },
+    {
+      "path": "src/visualizer/modes/backgrounds-extra.js",
+      "gitBlobSha1": "b09dab6308908d30efe4db853906159f9fd2eb97",
+      "sizeBytes": 16507
+    },
+    {
+      "path": "src/visualizer/modes/backgrounds-gen.js",
+      "gitBlobSha1": "8df0c49053059c66572294ff8e06372f578c44a1",
+      "sizeBytes": 30534
+    },
+    {
+      "path": "src/visualizer/modes/backgrounds-gen2.js",
+      "gitBlobSha1": "70499e1767ed9bc9cbbcad8641a9d5d56bbb0fa9",
+      "sizeBytes": 36037
+    },
+    {
+      "path": "src/visualizer/modes/backgrounds.js",
+      "gitBlobSha1": "fb8633cc393f0bade045824689e80102b59d1452",
+      "sizeBytes": 24871
+    },
+    {
+      "path": "src/visualizer/modes/bars.js",
+      "gitBlobSha1": "87e8c566b515f00e9f4320fbf24cc6833748e60f",
+      "sizeBytes": 5121
+    },
+    {
+      "path": "src/visualizer/modes/blocks.js",
+      "gitBlobSha1": "ad30f5963a98693c625fb1f38b05a0305ffd9ba1",
+      "sizeBytes": 4179
+    },
+    {
+      "path": "src/visualizer/modes/centerbars.js",
+      "gitBlobSha1": "aaeb3c4de5f80dbdb472a6dcb5c01029eea5f6ab",
+      "sizeBytes": 2801
+    },
+    {
+      "path": "src/visualizer/modes/circular.js",
+      "gitBlobSha1": "db59ba6f7eab539c65b0b504497b1d6a2b3b3103",
+      "sizeBytes": 3102
+    },
+    {
+      "path": "src/visualizer/modes/dots.js",
+      "gitBlobSha1": "4d773686439827e12f845805325013c5c9a68627",
+      "sizeBytes": 2968
+    },
+    {
+      "path": "src/visualizer/modes/extras.js",
+      "gitBlobSha1": "0ab93e0030d1b8a06493b8b0b2e42b5bb4047ddf",
+      "sizeBytes": 39582
+    },
+    {
+      "path": "src/visualizer/modes/generative.js",
+      "gitBlobSha1": "15b577c853d06f43f7b90c9fd2a494fed20e86a6",
+      "sizeBytes": 50477
+    },
+    {
+      "path": "src/visualizer/modes/generative2.js",
+      "gitBlobSha1": "d043cce470b65c405f990dc54c75b01075e24ceb",
+      "sizeBytes": 47921
+    },
+    {
+      "path": "src/visualizer/modes/geometry3d.js",
+      "gitBlobSha1": "6204fb5f281beeeabb2162aa0fb7ea8b97074eb8",
+      "sizeBytes": 21303
+    },
+    {
+      "path": "src/visualizer/modes/glow.js",
+      "gitBlobSha1": "d9621e646c18d4764366b51c200408039ebfbfad",
+      "sizeBytes": 2646
+    },
+    {
+      "path": "src/visualizer/modes/gradient.js",
+      "gitBlobSha1": "97cdedbdcdbc07a2a129fb03c113e518898c8fe0",
+      "sizeBytes": 12584
+    },
+    {
+      "path": "src/visualizer/modes/media.js",
+      "gitBlobSha1": "b7d2710a8983c2e44e3bccf05654c2e2ef1964fa",
+      "sizeBytes": 20897
+    },
+    {
+      "path": "src/visualizer/modes/milkdrop.js",
+      "gitBlobSha1": "0740a4766e784c07b70bd9b0bf38a1c47379410c",
+      "sizeBytes": 305265
+    },
+    {
+      "path": "src/visualizer/modes/nowplaying.js",
+      "gitBlobSha1": "e7ea00c452d915eea2b1fb83bbd281910e6a0cbb",
+      "sizeBytes": 23154
+    },
+    {
+      "path": "src/visualizer/modes/orb.js",
+      "gitBlobSha1": "454163834a74de6c378bee5d35d04b073a1ad95e",
+      "sizeBytes": 5093
+    },
+    {
+      "path": "src/visualizer/modes/particles.js",
+      "gitBlobSha1": "5e4e03e14ecc2b496ef25205e3a8db1eb492c69b",
+      "sizeBytes": 4291
+    },
+    {
+      "path": "src/visualizer/modes/radialwave.js",
+      "gitBlobSha1": "4eb81b81926b4364c8704f4e52dcc892bcee8b68",
+      "sizeBytes": 3829
+    },
+    {
+      "path": "src/visualizer/modes/ribbon.js",
+      "gitBlobSha1": "3351381b2963ddbf2d447b98bb4c062bfa9e68d4",
+      "sizeBytes": 3561
+    },
+    {
+      "path": "src/visualizer/modes/round-image.js",
+      "gitBlobSha1": "fdfd5c84b3979dd30432945e730b17862006f769",
+      "sizeBytes": 8630
+    },
+    {
+      "path": "src/visualizer/modes/shaderhost.js",
+      "gitBlobSha1": "39b0bada55e3d4779ee0c7083a8fcac87d6ca37c",
+      "sizeBytes": 27103
+    },
+    {
+      "path": "src/visualizer/modes/spectrogram.js",
+      "gitBlobSha1": "90102c03db6715f43aa30bbd640fcfdf3247ef3d",
+      "sizeBytes": 3549
+    },
+    {
+      "path": "src/visualizer/modes/sprites.js",
+      "gitBlobSha1": "504ccda89e0df61ddc4a6b2572dd58089b1aa9a4",
+      "sizeBytes": 9784
+    },
+    {
+      "path": "src/visualizer/modes/starburst.js",
+      "gitBlobSha1": "b40f3ebd9413f19c78a01ea2266b3a1e8b0e5b78",
+      "sizeBytes": 3542
+    },
+    {
+      "path": "src/visualizer/modes/terrain.js",
+      "gitBlobSha1": "8d501ecd34b5125b0cd57e5438265cbeeaeec7b0",
+      "sizeBytes": 3582
+    },
+    {
+      "path": "src/visualizer/modes/text.js",
+      "gitBlobSha1": "47378d71641022dc1edbe61c5f97f7cdbc10d520",
+      "sizeBytes": 19547
+    },
+    {
+      "path": "src/visualizer/modes/tunnel.js",
+      "gitBlobSha1": "7cf45538d78a0dd18d9580e254f659d0099f470c",
+      "sizeBytes": 4326
+    },
+    {
+      "path": "src/visualizer/modes/wave.js",
+      "gitBlobSha1": "53fce48c161b57b68b7da9ede6d44bea71a09620",
+      "sizeBytes": 3607
+    },
+    {
+      "path": "src/visualizer/postfx-extra.js",
+      "gitBlobSha1": "36d883a89cdfc8c5e0910aea1386a9a4e3ac0885",
+      "sizeBytes": 21407
+    },
+    {
+      "path": "src/visualizer/postfx.js",
+      "gitBlobSha1": "cd8ddb9654f85961cc029d6b456669ca58e5e064",
+      "sizeBytes": 28446
+    },
+    {
+      "path": "src/visualizer/visualizer.css",
+      "gitBlobSha1": "5130bad489ffa681d61dffba89afa575af650178",
+      "sizeBytes": 5146
+    },
+    {
+      "path": "src/visualizer/visualizer.js",
+      "gitBlobSha1": "dab3781884957fd253923c2e1c9f2bccf7c15013",
+      "sizeBytes": 39398
+    }
+  ],
+  "visualizerScriptOrder": [
+    "../shared/defaults.js",
+    "../shared/icons.js",
+    "../shared/i18n.js",
+    "audio.js",
+    "modes/glow.js",
+    "modes/round-image.js",
+    "modes/gradient.js",
+    "modes/backgrounds.js",
+    "modes/bars.js",
+    "modes/centerbars.js",
+    "modes/wave.js",
+    "modes/circular.js",
+    "modes/blocks.js",
+    "modes/spectrogram.js",
+    "modes/ribbon.js",
+    "modes/orb.js",
+    "modes/starburst.js",
+    "modes/tunnel.js",
+    "modes/dots.js",
+    "modes/radialwave.js",
+    "modes/particles.js",
+    "modes/terrain.js",
+    "modes/sprites.js",
+    "postfx.js",
+    "postfx-extra.js",
+    "mapper.js",
+    "../shared/logo-runtime.js",
+    "../shared/gif-anim.js",
+    "gif-player.js",
+    "layers.js",
+    "../shared/presets.js",
+    "../shared/presets-shaders.js",
+    "../shared/presets-milkdrop.js",
+    "../shared/onset.js",
+    "../shared/transition.js",
+    "../shared/warp.js",
+    "../shared/aspect.js",
+    "../shared/milkdrop.js",
+    "../shared/milkdrop-sprites.js",
+    "../shared/milkdrop-audio.js",
+    "../shared/milkdrop-hlsl.js",
+    "../shared/milkdrop-shader.js",
+    "../shared/tempo.js",
+    "../shared/milkdrop-cycle.js",
+    "../shared/milkdrop-library.js",
+    "../shared/recorder.js",
+    "../shared/templates.js",
+    "../shared/lyrics.js",
+    "../shared/analysis.js",
+    "../shared/spectrum.js",
+    "../shared/stereo-bands.js",
+    "../shared/modulation.js",
+    "../shared/timeline.js",
+    "../shared/clipdeck.js",
+    "../shared/showclock.js",
+    "../shared/nowplaying.js",
+    "../shared/lyrics-sync.js",
+    "../shared/lyrics-clock.js",
+    "../shared/adaptive-theme.js",
+    "../shared/formulas.js",
+    "../shared/formulas-extra.js",
+    "../shared/solids.js",
+    "modes/extras.js",
+    "modes/generative.js",
+    "modes/generative2.js",
+    "modes/milkdrop.js",
+    "modes/text.js",
+    "modes/nowplaying.js",
+    "modes/backgrounds-extra.js",
+    "modes/backgrounds-gen.js",
+    "modes/backgrounds-gen2.js",
+    "modes/shaderhost.js",
+    "modes/media.js",
+    "modes/geometry3d.js",
+    "../shared/late-event.js",
+    "visualizer.js"
+  ]
+}

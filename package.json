@@ -1,0 +1,114 @@
+{
+  "name": "phase-visualizer",
+  "version": "1.1.2",
+  "description": "Phase Visualizer — музыкальные визуализации для Windows. Разработка DMTRXEFMV.",
+  "main": "scripts/phase-development-gate.cjs",
+  "author": {
+    "name": "DMTRXEFMV"
+  },
+  "homepage": "https://github.com/DMTRXEFMV/Phase-Visualizer-Windows",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DMTRXEFMV/Phase-Visualizer-Windows.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/phase-development-gate.cjs",
+    "dev": "node scripts/phase-development-gate.cjs",
+    "dist:win": "node scripts/phase-development-gate.cjs",
+    "pack:dir": "node scripts/phase-development-gate.cjs",
+    "rebuild:audio": "node scripts/phase-development-gate.cjs",
+    "prepare:smtc": "node scripts/phase-development-gate.cjs",
+    "prepare:appaudio": "node scripts/phase-development-gate.cjs",
+    "check:runtime": "node scripts/phase-development-gate.cjs",
+    "check:static": "node scripts/phase-static-check.cjs",
+    "test": "node --test tests/phase/package-safety.test.cjs tests/phase/integration-policy.test.cjs tests/phase/runtime-launch-policy.test.cjs tests/phase/ipc-boundary.test.cjs tests/phase/file-broker.test.cjs tests/phase/import-security.test.cjs tests/phase/build-preparation.test.cjs tests/phase/localization.test.cjs tests/phase/design.test.cjs"
+  },
+  "devDependencies": {
+    "@electron/rebuild": "4.2.0",
+    "electron": "43.8.3",
+    "electron-builder": "26.15.3",
+    "node-gyp": "12.3.0",
+    "png2icons": "2.0.1",
+    "sharp": "0.35.5"
+  },
+  "dependencies": {
+    "audify": "1.10.1",
+    "ffmpeg-static": "5.3.0",
+    "semver": "7.8.5",
+    "tuf-js": "6.0.0"
+  },
+  "build": {
+    "appId": "com.dmtrxefmv.phasevisualizer",
+    "productName": "Phase Visualizer",
+    "copyright": "Copyright (c) 2026 DMTRXEFMV; upstream notices in licenses/SoundVisualizer-LICENSE",
+    "npmRebuild": false,
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "scripts/phase-development-gate.cjs",
+      "licenses/**/*",
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.md",
+      "build/icon.ico",
+      "package.json",
+      "config/release/**/*"
+    ],
+    "asarUnpack": [
+      "node_modules/audify/**",
+      "node_modules/bindings/**",
+      "node_modules/file-uri-to-path/**",
+      "node_modules/ffmpeg-static/**",
+      "src/shared/audio-devices.js",
+      "src/shared/app-audio.js",
+      "src/main/app-capture.js",
+      "src/main/audio-frame.js",
+      "src/main/loopback-helper.js",
+      "src/main/runtime-launch-policy.js"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "extraResources": [
+        {
+          "from": "native/smtc-helper/bin/Release/net8.0-windows10.0.19041.0/win-x64/publish/smtc-helper.exe",
+          "to": "bin/smtc-helper.exe"
+        },
+        {
+          "from": "native/app-audio-helper/bin/Release/net8.0-windows10.0.19041.0/win-x64/publish/app-audio-helper.exe",
+          "to": "bin/app-audio-helper.exe"
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "runAfterFinish": false,
+      "installerLanguages": [
+        "ru_RU"
+      ],
+      "displayLanguageSelector": false,
+      "shortcutName": "Phase Visualizer",
+      "artifactName": "Phase-Visualizer-${version}-windows-x64-setup.exe"
+    },
+    "beforeBuild": "scripts/phase-build-gate.cjs",
+    "beforePack": "scripts/phase-build-gate.cjs",
+    "forceCodeSigning": true,
+    "nodeGypRebuild": false
+  },
+  "private": true,
+  "packageManager": "pnpm@11.25.0"
+}

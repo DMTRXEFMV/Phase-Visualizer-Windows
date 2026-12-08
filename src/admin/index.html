@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<!--
+  SoundVisualizer — CaYaDev Audio Visualizer
+  Copyright (c) 2026 Çağan Turgut (CaYatur) — CaYaDev, https://cayadev.com
+  https://github.com/CaYatur/SoundVisualizer
+  SPDX-License-Identifier: MIT
+-->
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob: sv-logo: sv-thumb:; connect-src 'self' sv-logo:; media-src 'self' sv-media: blob: data:; style-src 'self' 'unsafe-inline';" />
+    <title>Phase Visualizer — Управление</title>
+    <link rel="stylesheet" href="admin.css" />
+    <link rel="stylesheet" href="studio.css" />
+    <link rel="stylesheet" href="phase-design.css" />
+    <script src="phase-appearance.js"></script>
+  </head>
+  <body>
+    <!-- ================= TOP BAR ================= -->
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-logo" src="../../assets/phase/flow-01.svg" alt="Поток — 01" />
+        <div class="brand-text">
+          <!-- Font embedded as SVG.
+
+               Not linking to external file: outside of asar in packaged application
+               A path not leading would leave a broken image. at the source
+               The <style> block was also not imported — the .cls-1/.cls-2 names are too generic,
+               it could infiltrate the page and crush other rules; colors instead
+               given with .wm-red/.wm-white and via —accent, so
+               it uses the same red as the rest of the interface. -->
+          <h1 class="wordmark" translate="no">PHASE</h1>
+          <span class="sub" translate="no">Visualizer</span>
+        </div>
+      </div>
+
+      <div class="topsearch">
+        <span class="ts-icon" data-icon="search"></span>
+        <input id="searchInput" type="text" placeholder="Поиск по всем настройкам…" autocomplete="off" spellcheck="false" />
+        <kbd class="ts-kbd">Ctrl K</kbd>
+        <div id="searchResults" class="search-results hidden"></div>
+      </div>
+
+      <div class="display-controls">
+        <select class="phase-theme-select" aria-label="Оформление интерфейса"></select>
+        <div class="field display-field">
+          <span>Экраны</span>
+          <button id="displayBtn" class="display-btn" type="button" aria-haspopup="true" aria-expanded="false">Ekran 1</button>
+          <div id="displayMenu" class="display-menu hidden" role="menu"></div>
+        </div>
+        <button id="openBtn" class="btn primary" data-icon="play">Открыть визуализатор</button>
+        <button id="closeBtn" class="btn ghost" title="Закрыть визуализацию" data-icon="stop" disabled>Закрыть</button>
+        <div class="status" id="statusBox">
+          <span id="statusDot" class="dot off"></span>
+          <span id="statusText">Выкл.</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Warning banner -->
+    <div id="banner" class="banner hidden">
+      <span class="bicon" data-icon="warning"></span>
+      <div class="btext">
+        <strong>Не удалось получить звук с устройства.</strong>
+        <span id="bannerDetail">Не удалось получить звук с устройства.</span>
+        <!-- Single text node: no tags inside because the translation matches the exact string -->
+        <div class="bhelp">Выберите другое устройство вывода или нажмите «Обновить устройства». Если устройство занято другим приложением в монопольном режиме, освободите его.</div>
+      </div>
+      <div class="banner-actions">
+        <button id="repairAudioBtn" class="btn small" hidden>Проверить звук</button>
+        <button id="bannerClose" class="btn ghost small">Закрыть</button>
+      </div>
+    </div>
+
+    <!-- ============ ANOTHER COPY (#564): using the same settings folder ============ -->
+    <div id="copiesBanner" class="banner hidden" role="status">
+      <span class="bicon" data-icon="warning"></span>
+      <div class="btext">
+        <strong>Phase Visualizer уже открыт.</strong>
+        <span>Оба окна используют один профиль. Изменения из одного окна могут перезаписать настройки другого.</span>
+        <!-- Rows are set up in admin.js: literals and values separate
+             in nodes because the translation matches the exact string -->
+        <ul id="copiesList" class="bhelp copies-list"></ul>
+      </div>
+      <div class="banner-actions">
+        <button id="copiesClose" class="btn ghost small">Закрыть</button>
+      </div>
+    </div>
+
+    <!-- ============ CONFIGURATION FILE CONFLICT (#564) ============ -->
+    <div id="conflictBanner" class="banner hidden" role="alert">
+      <span class="bicon" data-icon="warning"></span>
+      <div class="btext">
+        <strong>Файл настроек изменён другим экземпляром приложения.</strong>
+        <span>Эта копия приостановила сохранение настроек, чтобы не перезаписать внешние изменения.</span>
+        <div class="bhelp">Можно загрузить настройки с диска или сохранить настройки этой копии поверх внешних изменений.</div>
+        <div id="conflictError" class="bhelp hidden">Файл настроек повреждён или недоступен. Настройки этой копии не изменены.</div>
+      </div>
+      <div class="banner-actions">
+        <button id="conflictLoadBtn" class="btn small">Загрузить настройки с диска</button>
+        <button id="conflictKeepBtn" class="btn ghost small">Сохранить настройки этой копии</button>
+      </div>
+    </div>
+
+    <!-- ================= WORK AREA (3 columns) ================= -->
+    <div class="workspace">
+      <!-- —- Left: category rail —- -->
+      <nav id="navRail" class="nav-rail" aria-label="Разделы"></nav>
+
+      <!-- —- Middle: cards of the selected category —- -->
+      <main class="work">
+        <div class="work-head">
+          <div class="wh-main">
+            <h2 id="catTitle">Сцена</h2>
+            <p id="catDesc" class="wh-desc"></p>
+          </div>
+          <div class="wh-actions">
+            <label class="adv-toggle" title="Показывает дополнительные параметры. Скрытые настройки продолжают действовать.">
+              <input id="advToggle" type="checkbox" />
+              <span class="track"></span>
+              <span class="adv-label">Показать дополнительные настройки</span>
+            </label>
+            <button id="catResetBtn" class="btn ghost small" title="Вернуть категорию к настройкам по умолчанию" data-icon="reset">Сбросить категорию</button>
+          </div>
+        </div>
+        <div id="sections" class="sections" tabindex="-1"></div>
+      </main>
+
+      <!-- —- Right: live preview + playback —- -->
+      <aside class="dock" id="dock">
+        <section class="dock-block">
+          <div class="dock-head">
+            <h3>Предпросмотр</h3>
+            <div class="dock-head-actions">
+              <span id="previewSource" class="pill">Демо</span>
+              <button id="previewToggle" class="icon-btn small" type="button" title="Пауза / продолжить предпросмотр" data-icon="pause"></button>
+            </div>
+          </div>
+          <div id="previewStage" class="preview-stage">
+            <!-- Layer canvases are added here by layers.js -->
+            <div id="pvStage"></div>
+            <img id="pvLogo" alt="" />
+            <span class="preview-badge">16:9</span>
+          </div>
+          <p class="dock-note">Изменения сразу видны здесь. В тишине используется тестовый сигнал.</p>
+        </section>
+
+        <section class="dock-block">
+          <div class="dock-head">
+            <h3>Уровень звука</h3>
+            <span id="audioState" class="audio-state">Ожидание звука…</span>
+          </div>
+          <div class="meter-strip">
+            <div class="meter"><label>Общее</label><div class="bar"><i id="mLevel"></i></div></div>
+            <div class="meter"><label>Бас</label><div class="bar"><i id="mBass"></i></div></div>
+            <div class="meter"><label>Средние</label><div class="bar"><i id="mMid"></i></div></div>
+            <div class="meter"><label>Высокие</label><div class="bar"><i id="mTreble"></i></div></div>
+          </div>
+        </section>
+
+        <section class="dock-block dock-grow">
+          <div class="dock-head">
+            <h3>Сцены</h3>
+            <button id="sceneSaveBtn" class="btn small" type="button" title="Сохранить текущий вид как новую сцену" data-icon="plus">Сохранить</button>
+          </div>
+          <div id="sceneList" class="scene-list"></div>
+          <div class="scene-toolbar">
+            <button id="sceneExportBtn" class="btn ghost small" type="button" data-icon="export">Экспорт</button>
+            <button id="sceneImportBtn" class="btn ghost small" type="button" data-icon="import">Импорт</button>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <!-- ================= BOTTOM BAR ================= -->
+    <footer class="footer">
+      <button id="resetBtn" class="btn ghost small" data-icon="reset">Вернуть настройки по умолчанию</button>
+      <div class="footer-end">
+        <span class="hint">В окне визуализатора: <kbd>ESC</kbd> — закрыть • Настройки сохраняются автоматически</span>
+      </div>
+    </footer>
+
+    
+
+    <script src="../shared/phase-config-policy.js"></script>
+    <script src="../shared/defaults.js"></script>
+    <script src="../shared/icons.js"></script>
+    <script src="../shared/i18n.js"></script>
+    <script src="../visualizer/audio.js"></script>
+    <script src="../visualizer/modes/glow.js"></script>
+    <script src="../visualizer/modes/round-image.js"></script>
+    <script src="../visualizer/modes/gradient.js"></script>
+    <script src="../visualizer/modes/backgrounds.js"></script>
+    <script src="../visualizer/modes/bars.js"></script>
+    <script src="../visualizer/modes/centerbars.js"></script>
+    <script src="../visualizer/modes/wave.js"></script>
+    <script src="../visualizer/modes/circular.js"></script>
+    <script src="../visualizer/modes/blocks.js"></script>
+    <script src="../visualizer/modes/spectrogram.js"></script>
+    <script src="../visualizer/modes/ribbon.js"></script>
+    <script src="../visualizer/modes/orb.js"></script>
+    <script src="../visualizer/modes/starburst.js"></script>
+    <script src="../visualizer/modes/tunnel.js"></script>
+    <script src="../visualizer/modes/dots.js"></script>
+    <script src="../visualizer/modes/radialwave.js"></script>
+    <script src="../visualizer/modes/particles.js"></script>
+    <script src="../visualizer/modes/terrain.js"></script>
+    <script src="../visualizer/modes/sprites.js"></script>
+    <script src="../visualizer/postfx.js"></script>
+    <script src="../visualizer/postfx-extra.js"></script>
+    <script src="../visualizer/mapper.js"></script>
+    <script src="../shared/logo-runtime.js"></script>
+<script src="../shared/gif-anim.js"></script>
+    <script src="../visualizer/gif-player.js"></script>
+    <script src="../visualizer/layers.js"></script>
+    <script src="../shared/presets.js"></script>
+    <script src="../shared/presets-shaders.js"></script>
+    <script src="../shared/presets-milkdrop.js"></script>
+    <script src="../shared/onset.js"></script>
+    <script src="../shared/transition.js"></script>
+    <script src="../shared/warp.js"></script>
+    <script src="../shared/aspect.js"></script>
+    <script src="../shared/mode-catalog.js"></script>
+    <script src="../shared/autovj.js"></script>
+    <script src="../shared/milkdrop.js"></script>
+    <script src="../shared/milkdrop-sprites.js"></script>
+    <script src="../shared/milkdrop-audio.js"></script>
+    <script src="../shared/milkdrop-hlsl.js"></script>
+    <script src="../shared/milkdrop-shader.js"></script>
+    <script src="../shared/milkdrop-cycle.js"></script>
+    <script src="../shared/milkdrop-library.js"></script>
+    <script src="../shared/milkdrop-generator.js"></script>
+    <script src="../shared/milkdrop-mashup.js"></script>
+    <script src="../shared/milkdrop-edit.js"></script>
+    <script src="../shared/demo-audio.js"></script>
+    <script src="../shared/recorder.js"></script>
+    <script src="../shared/templates.js"></script>
+    <script src="../shared/lyrics.js"></script>
+    <script src="../shared/analysis.js"></script>
+    <script src="../shared/spectrum.js"></script>
+    <script src="../shared/stereo-bands.js"></script>
+    <script src="../shared/modulation.js"></script>
+    <script src="../shared/timeline.js"></script>
+    <script src="../shared/timeline-edit.js"></script>
+    <script src="../shared/clipdeck.js"></script>
+    <script src="../shared/showclock.js"></script>
+    <script src="../shared/nowplaying.js"></script>
+    <script src="../shared/lyrics-sync.js"></script>
+    <script src="../shared/lyrics-clock.js"></script>
+    <script src="../shared/display-match.js"></script>
+    <script src="../shared/app-audio.js"></script>
+    <script src="../shared/adaptive-theme.js"></script>
+    <script src="../shared/formulas.js"></script>
+    <script src="../shared/formulas-extra.js"></script>
+    <script src="../shared/solids.js"></script>
+    <script src="../visualizer/modes/extras.js"></script>
+    <script src="../visualizer/modes/generative.js"></script>
+    <script src="../visualizer/modes/generative2.js"></script>
+    <script src="../visualizer/modes/milkdrop.js"></script>
+    <script src="../visualizer/modes/text.js"></script>
+    <script src="../visualizer/modes/nowplaying.js"></script>
+    <script src="../visualizer/modes/backgrounds-extra.js"></script>
+    <script src="../visualizer/modes/backgrounds-gen.js"></script>
+    <script src="../visualizer/modes/backgrounds-gen2.js"></script>
+    <script src="../visualizer/modes/shaderhost.js"></script>
+    <script src="../visualizer/modes/media.js"></script>
+    <script src="../visualizer/modes/geometry3d.js"></script>
+    <script src="phase-layer-preview.js"></script>
+    <script src="preview.js"></script>
+    <script src="settings.js"></script>
+    <script src="studio.js"></script>
+    <script src="media-panel.js"></script>
+    <script src="../shared/tempo.js"></script>
+    <script src="logo-lib-ui.js"></script>
+    <script src="lyrics-lib-ui.js"></script>
+    <script src="phase-scene-ux.js"></script>
+    <script src="phase-preset-controls.js"></script>
+    <script src="scene-panels.js"></script>
+    <script src="modulation-panel.js"></script>
+    <script src="timeline-panel.js"></script>
+    <script src="local-actions.js"></script>
+    <script src="clipdeck-panel.js"></script>
+    <script src="perform-view.js"></script>
+    <script src="analysis-panel.js"></script>
+    <script src="transition-panel.js"></script>
+    <script src="aspect-panel.js"></script>
+    <script src="mapping-panel.js"></script>
+    <script src="milkdrop-panel.js"></script>
+    <script src="milkdrop-gen.js"></script>
+    <script src="milkdrop-editor.js"></script>
+    <script src="record-panel.js"></script>
+    <script src="template-panel.js"></script>
+    <script src="text-panel.js"></script>
+    <script src="nowplaying-panel.js"></script>
+    <script src="updates-panel.js"></script>
+    <script src="group-panel.js"></script>
+    <script src="autovj.js"></script>
+    <script src="scenegen.js"></script>
+    <script src="phase-library.js"></script>
+    <script src="phase-information.js"></script>
+    <script src="../shared/export-errors.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>

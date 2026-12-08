@@ -1,0 +1,6 @@
+<Project>
+  <!-- Unconditional. Only a reviewed stage-6 build-copy change may remove this. -->
+  <Target Name="PhaseNativeExecutionBlocked" BeforeTargets="Restore;PrepareForBuild;Publish">
+    <Error Text="Phase Visualizer: native restore/build/publish blocked until execution is authorized. See docs/development/BUILD_PREPARATION.md." />
+  </Target>
+</Project>

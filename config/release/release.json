@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "version": "1.1.2",
+  "channel": "beta",
+  "appId": "com.dmtrxefmv.phasevisualizer",
+  "productName": "Phase Visualizer",
+  "previewAppId": "com.dmtrxefmv.phasevisualizer.preview",
+  "previewProductName": "Phase Visualizer Preview",
+  "architecture": "x64",
+  "authorization": {
+    "localBuildAndTest": true,
+    "installerAndUpdater": true,
+    "publish": false
+  },
+  "trust": {
+    "enabled": false,
+    "reason": "Production signing identity, TUF root and public release channel have not been provisioned.",
+    "metadataBaseUrl": "https://github.com/DMTRXEFMV/Phase-Visualizer-Windows/releases/download/update-metadata-beta/",
+    "targetBaseUrl": "https://github.com/DMTRXEFMV/Phase-Visualizer-Windows/releases/download/",
+    "publisherCertificateSha256": [],
+    "rootSha256": null
+  }
+}

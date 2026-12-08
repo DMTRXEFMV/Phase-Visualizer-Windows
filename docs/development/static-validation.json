@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "upstreamCommit": "f74f2a3ff48fea363952289e37875c8ec9efb998",
+  "protectedFiles": 92,
+  "unchangedImportedFiles": 422,
+  "modifiedBoundaryFiles": 7,
+  "removedAfterImport": 3,
+  "excludedBeforeImport": 73,
+  "dependencyPackages": 415,
+  "dependencyLifecyclePackages": [
+    {
+      "path": "node_modules/audify",
+      "version": "1.10.1"
+    },
+    {
+      "path": "node_modules/electron-winstaller",
+      "version": "5.4.0"
+    },
+    {
+      "path": "node_modules/ffmpeg-static",
+      "version": "5.3.0"
+    },
+    {
+      "path": "node_modules/sharp",
+      "version": "0.34.5"
+    }
+  ],
+  "dependencyGraphUnchanged": true,
+  "failures": [],
+  "limitations": [
+    "Static checks only; upstream code, lifecycle and dependencies not executed.",
+    "No runtime, GPU, installer or signature validation.",
+    "MCP/OSC/stream/RGB and external Node/SMTC fallback still require removal from imported runtime source.",
+    "The startup/build gate and ignore-scripts setting are development safeguards, not an OS security boundary."
+  ],
+  "checkedAt": "2026-10-26",
+  "environment": {
+    "platform": "win32",
+    "arch": "x64",
+    "node": "24.19.0"
+  },
+  "phaseTests": {
+    "passed": 21,
+    "failed": 0,
+    "scope": "Only Phase-authored inspection/gate/disabled-state code. No upstream module execution.",
+    "output": "✔ checked-in package has no unguarded install/runtime entry (1.611ms)\n✔ reject npm lifecycle injection: postinstall (0.2849ms)\n✔ reject npm lifecycle injection: preinstall (0.703ms)\n✔ reject npm lifecycle injection: install (0.164ms)\n✔ reject npm lifecycle injection: prepare (0.1641ms)\n✔ reject npm lifecycle injection: prestart (0.1519ms)\n✔ reject npm lifecycle injection: posttest (0.1407ms)\n✔ reject unsafe packaging change: runtime entry (0.1682ms)\n✔ reject unsafe packaging change: start bypass (0.1753ms)\n✔ reject unsafe packaging change: packaging bypass (0.2389ms)\n✔ reject unsafe packaging change: certificate installer hook (0.2188ms)\n✔ reject unsafe packaging change: post-pack executable patch (0.1525ms)\n✔ reject unsafe packaging change: identity payload (0.1356ms)\n✔ reject unsafe packaging change: unsigned release (0.1746ms)\n✔ reject unsafe packaging change: per-machine default (0.1205ms)\n✔ reject unsafe packaging change: installer autorun (0.1336ms)\n✔ reject dependency lifecycle being re-enabled (0.1082ms)\n✔ lock graph detects a changed dependency even when root metadata matches (0.5163ms)\n✔ own startup gate exits before importing application code, without environment bypass (58.7787ms)\n✔ direct builder guard rejects before packaging (0.9889ms)\n✔ disabled updater has no installable state (0.5347ms)\nℹ tests 21\nℹ suites 0\nℹ pass 21\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 141.6479\n"
+  },
+  "syntaxOnlyFiles": [
+    "src/main/main.js",
+    "src/main/disabled-updates.js",
+    "scripts/prepare-app-audio.js",
+    "scripts/prepare-smtc.js",
+    "scripts/rebuild-audify.js",
+    "scripts/phase-development-gate.cjs",
+    "scripts/phase-build-gate.cjs",
+    "scripts/phase-static-check.cjs",
+    "tests/phase/package-safety.test.cjs"
+  ],
+  "localDocumentationLinksChecked": 26,
+  "absentRuntimeOutputs": [
+    "node_modules",
+    "dist",
+    "build",
+    "native/smtc-helper/bin",
+    "native/app-audio-helper/bin"
+  ],
+  "sourceChecksums": {
+    "package.json": "4a3b6687fbdfdd3872b7ada8f34cda0dc09558987e6829da697675b7ea8f47ce",
+    "package-lock.json": "a7c50a34b58d3b29c192192f4ba6f7691326825e13ee96603d51196f04e703e4",
+    "src/main/main.js": "294c8674c216ace6cb49d57fa9e1348ce51b6812bb782c984e370d03a74c8e83",
+    "src/main/disabled-updates.js": "0cd0a7d86e1445683ae0ed3469b2321668201c12d1f5a3d658e5cd72b84641a9",
+    "scripts/prepare-app-audio.js": "b94fa4bf3d28d525f6480268a96ae9aea652e00c53afb08b266e9c10b9ec0d8c",
+    "scripts/prepare-smtc.js": "f4b6e47006f49b195df30b84a05fa3687e0f0516a5980bbc904c7d5577fc4fda",
+    "scripts/rebuild-audify.js": "333201f1357bfa56f537e6c68fab453c6e3c0d7ba4ac15570624019fb6f5798d",
+    "scripts/phase-development-gate.cjs": "7b068b9e18b8703f049f195e6bc64116859716f3ef2bd22195387f1c28abb1c0",
+    "scripts/phase-build-gate.cjs": "36a81848062a66ed5b6167d7effc6113a2cc8ebc47a7965b84fbe3bd80a95ae0",
+    "scripts/phase-static-check.cjs": "21d29bc5e70f6930cb5a8e00449da18190bb8c64e7b10734031299ff6d332234",
+    "tests/phase/package-safety.test.cjs": "a2e7c094925a408266f5157264b7cc0c5c8b45cb56a18df6576cb9c198014101"
+  }
+}

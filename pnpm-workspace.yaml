@@ -1,0 +1,6 @@
+# Phase: no lifecycle execution.
+packages:
+  - '.'
+overrides:
+  tar: 7.5.22
+nodeLinker: hoisted

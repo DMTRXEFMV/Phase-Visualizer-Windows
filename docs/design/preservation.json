@@ -1,0 +1,314 @@
+{
+  "baseline": "ff483e70bef08da538012d39b1a213d56eb762fa",
+  "blocks": [
+    {
+      "name": "colorsCtrl",
+      "start": "  function colorsCtrl(def) {",
+      "end": "\n  function presetsCtrl(def) {",
+      "sha256": "cb8ab9defb2f5e2308b696efb50a09e16fb4995c1c68e446008172a67dcd5587",
+      "englishSourceSha256": "cb8ab9defb2f5e2308b696efb50a09e16fb4995c1c68e446008172a67dcd5587",
+      "englishSourceReason": "Revision 1.5: English comments/captions; original source checksum retained above."
+    },
+    {
+      "name": "presetsCtrl",
+      "start": "  function presetsCtrl(def) {",
+      "end": "\n  function userPresetsCtrl() {",
+      "sha256": "e80bec5f3eacc4f8eef0ce1ece176dbb6d0ec2a3cd6c8734d10c8d640df9aa94",
+      "englishSourceSha256": "1a3a0d4c1efbac2f0e9e71100d56f862b80a20c5e7638407e3ce634f4215ca5c",
+      "englishSourceReason": "Revision 1.5: English comments/captions; original source checksum retained above."
+    },
+    {
+      "name": "userPresetsCtrl",
+      "start": "  function userPresetsCtrl() {",
+      "end": "\n  function bgIoCtrl() {",
+      "sha256": "70f5ab924729a7040f9e4542c0bcf21638089fcf38d05a4f058878e96aec7b56",
+      "englishSourceSha256": "11ffd7704a7bb20ff506e78d1902c0c3e2efd92bafd175df942f6aaba4535928",
+      "englishSourceReason": "Revision 1.5: English comments/captions; original source checksum retained above."
+    },
+    {
+      "name": "colorPresets registration",
+      "start": "        id: 'colorPresets',",
+      "end": "        id: 'background',",
+      "sha256": "e89d9ed47a916c5bdd107f1264ed5fdde43ef5ec7c404c51b93f3b4a0ef7bae2",
+      "englishSourceSha256": "3e9b77323fb82fae489413479c3f37e06b969d512f0dd79117c36e069d551467",
+      "englishSourceReason": "Revision 1.5: English comments/captions; original source checksum retained above."
+    }
+  ],
+  "panelIds": [
+    "toast",
+    "exportAudioName",
+    "exportRunBtn",
+    "exportCancelBtn",
+    "exportProgressFill",
+    "exportProgressBar",
+    "exportStatus",
+    "scene",
+    "audio",
+    "output",
+    "control",
+    "studio",
+    "library",
+    "settings",
+    "sources",
+    "analysis",
+    "colorPresets",
+    "background",
+    "palettes",
+    "visualizer",
+    "layers",
+    "templates",
+    "record",
+    "aspect",
+    "mapping",
+    "deepanalysis",
+    "text",
+    "dynamicTheme",
+    "nowplaying",
+    "milkdrop",
+    "transition",
+    "modulation",
+    "groups",
+    "effects",
+    "geometry",
+    "feedbackengine",
+    "media",
+    "timeline",
+    "clipdeck",
+    "tempo",
+    "studio",
+    "scenegen",
+    "mdgen",
+    "mdedit",
+    "logo",
+    "images",
+    "display",
+    "power",
+    "scenes",
+    "backup",
+    "settings-main",
+    "settings-updates",
+    "export"
+  ],
+  "visualizerScripts": [
+    "../visualizer/audio.js",
+    "../visualizer/modes/glow.js",
+    "../visualizer/modes/round-image.js",
+    "../visualizer/modes/gradient.js",
+    "../visualizer/modes/backgrounds.js",
+    "../visualizer/modes/bars.js",
+    "../visualizer/modes/centerbars.js",
+    "../visualizer/modes/wave.js",
+    "../visualizer/modes/circular.js",
+    "../visualizer/modes/blocks.js",
+    "../visualizer/modes/spectrogram.js",
+    "../visualizer/modes/ribbon.js",
+    "../visualizer/modes/orb.js",
+    "../visualizer/modes/starburst.js",
+    "../visualizer/modes/tunnel.js",
+    "../visualizer/modes/dots.js",
+    "../visualizer/modes/radialwave.js",
+    "../visualizer/modes/particles.js",
+    "../visualizer/modes/terrain.js",
+    "../visualizer/modes/sprites.js",
+    "../visualizer/postfx.js",
+    "../visualizer/postfx-extra.js",
+    "../visualizer/mapper.js",
+    "../visualizer/gif-player.js",
+    "../visualizer/layers.js",
+    "../visualizer/modes/extras.js",
+    "../visualizer/modes/generative.js",
+    "../visualizer/modes/generative2.js",
+    "../visualizer/modes/milkdrop.js",
+    "../visualizer/modes/text.js",
+    "../visualizer/modes/nowplaying.js",
+    "../visualizer/modes/backgrounds-extra.js",
+    "../visualizer/modes/backgrounds-gen.js",
+    "../visualizer/modes/backgrounds-gen2.js",
+    "../visualizer/modes/shaderhost.js",
+    "../visualizer/modes/media.js",
+    "../visualizer/modes/geometry3d.js"
+  ],
+  "shaderBaselineCommit": "88c5d45",
+  "shaderDefinitions": [
+    {
+      "id": "sh_clouds",
+      "sha256": "f2fa6c0d13466b2ca01c51c085db9769aeaf2548a44bbaae5d69e83dee792f41",
+      "algorithmSha256": "2354d44ab8264e26591bf74a3ecef09935bb1366de738ed1f8ece4f4612d28bf"
+    },
+    {
+      "id": "sh_curlflow",
+      "sha256": "49d740464d8d57996bf15de1635c3ee4e7f12ebededb5ec02a2f676d834cbcc8",
+      "algorithmSha256": "5337b020f131aced8aeb602415acb3e75cf6173c27b52b929be4963adc4dcc02"
+    },
+    {
+      "id": "sh_lava",
+      "sha256": "16171090458985e550dfd22a1c0a10d8c5daddbbcdeaedfec4a6d7455bfe753b",
+      "algorithmSha256": "b31d9459cf8d448586bd3c5fce3765444af4dffe251b472343d199782347f4fa"
+    },
+    {
+      "id": "sh_inkbleed",
+      "sha256": "5f7facce991ad83d6b0d046bf0fcfd6760dad176676299ffe2c983943c3b8853",
+      "algorithmSha256": "3fec3c0147adc24677574ebc7e0b944736f6abd23ea76d2e1ffe3f8d55068855"
+    },
+    {
+      "id": "sh_smokerings",
+      "sha256": "4d24fa0bd9898d051e04b1a5116b44d874627bb9c94d7ffb0eeef989479b886f",
+      "algorithmSha256": "db2d0aa5206ef575274114f8699fd2293a7f1fc5e02a7d361437445b5a62939f"
+    },
+    {
+      "id": "sh_hexflow",
+      "sha256": "6e11641ccdb64a1099218ce2e2508354aefaf8f6f6bf5b76ca3780788e7db716",
+      "algorithmSha256": "afc6dffb3548eb3a1af0fc2d175fb2f95e361a24420000768b20bdb5ada01982"
+    },
+    {
+      "id": "sh_gridwarp",
+      "sha256": "84e43d3b7a05920308c7f1397255f0e5751d055bf24049f96e27a58ea33913f7",
+      "algorithmSha256": "957bf6cbcb744820c996305f1b8f77ce3ad85abd993e9b702d3cda73063d8543"
+    },
+    {
+      "id": "sh_truchet",
+      "sha256": "19c1186c955ed6054bd14cdcec35c04680ec9a2e973ccd54eb8be84a0a882f97",
+      "algorithmSha256": "fdef1681a3e6f31ff88c0b2ea6dc057280492c9dd08c07c14344ed807adf1f9e"
+    },
+    {
+      "id": "sh_moire",
+      "sha256": "7f530a4daaf75538ec5ce08e601fa8cd2503c65bee38133c7ce59d0925753be1",
+      "algorithmSha256": "1b36fc057d0cb782c02248048c5aa6e18c00601fba76634c25218609798ab3fd"
+    },
+    {
+      "id": "sh_crystal",
+      "sha256": "8abe8c0248f6db0cd91d2ae5ea36a506dbd11816cd109b1ec7bf67d88992aca5",
+      "algorithmSha256": "cc175d1fd3cc98dd90c1a9e549d58b5951fdf7cc8c7ae627306f0efe4ef1e8ec"
+    },
+    {
+      "id": "sh_mandel",
+      "sha256": "b24da75f9258d344aa2a23089085afcb6a3b2c3e88c6ad7e303e6d2092007745",
+      "algorithmSha256": "341c93d59d624d06a1852dca1a436e8fc830530ad913ffc7fce15d5e83e68262"
+    },
+    {
+      "id": "sh_julia",
+      "sha256": "85eb548036afcb7ade7f645f7dfe5d690ee2d3718ae3ecec38e236d2b2bda45c",
+      "algorithmSha256": "a90906940323fcee486f5f664e71f38115ade03a22c6ea192163aadf5dfd68b0"
+    },
+    {
+      "id": "sh_burningship",
+      "sha256": "d38a3090a4390db203c9825626461267cfc9255ecb301b3a8c743698b4f0a1c2",
+      "algorithmSha256": "c5e1c166d0efc084bac550551b41abd28b892a600a9e1f369d896a62b3a116a8"
+    },
+    {
+      "id": "sh_apollonian",
+      "sha256": "0f155ea4d4cc78d4cfbbe559c4b6b1a9b5302f668e4e45387615fa095be7b968",
+      "algorithmSha256": "144327d504780cd9f945b85b92fedb40fcf0986da9af7f120e5d59129795e437"
+    },
+    {
+      "id": "sh_kifs",
+      "sha256": "e839ebbc9367907f354f5191e1ec85de8d1869f7e1860928a32c5335e94fb27c",
+      "algorithmSha256": "870961d60893196b9443fd47630cd16efeff120d6c77855d99cc27578fb5fb77"
+    },
+    {
+      "id": "sh_menger",
+      "sha256": "5efb84d1f9248c23d762e7930800c1ed7abc2d17bd02f632d7621a29cf91e19b",
+      "algorithmSha256": "5e5f463bf1311c30318e22a5832ae1ba65f4d9acca362e9c29c697cc5b89a82f"
+    },
+    {
+      "id": "sh_mandelbulb",
+      "sha256": "b9df1981930df77e7e7195217d0133059b4a9a63a83fc8db346509bf6480b16f",
+      "algorithmSha256": "f58f29108a0523da49317e74225a68c37edbc2425afbd73ebd2196be24bc37b1"
+    },
+    {
+      "id": "sh_tunnel3d",
+      "sha256": "c764d36414f3fd32c69204e019e93321c3cdfe001964ce5c41224f414b3b3b80",
+      "algorithmSha256": "2d459e55ebbf160fb3c3f487d101c1f5235bef68f081980de9245de4f3e2178d"
+    },
+    {
+      "id": "sh_starwarp",
+      "sha256": "2e2988cea166844a0d533be6f5af28c3cede32ffae04f3862d38df2b21dbe2fd",
+      "algorithmSha256": "ccb1839e79b71c670e2ccc123544a079340d392f502e90cab145276cb6f1d440"
+    },
+    {
+      "id": "sh_aurora",
+      "sha256": "43518ad1aa6a5b486ad0df05566875c40b3f46928974db9b693dc47bd9c455d9",
+      "algorithmSha256": "0832659e158d21f3c71e49df904736d3db42989eb74646b7fc0102280d96d3f9"
+    },
+    {
+      "id": "sh_liquidmetal",
+      "sha256": "ddf1c1cf338854994a3b03aa25132930504cf2de02098d33e20586a4fec19d66",
+      "algorithmSha256": "62f745f533ee1cb48e32f5b58318239670cb99130f67f94c021e2068a2b16558"
+    },
+    {
+      "id": "sh_neonrain",
+      "sha256": "a517f389758d2a4b5cb36ee06c3f24f6c96de856bf00a8888b4266860c96d8bf",
+      "algorithmSha256": "f41033ddcb1ae330331d468d452c05e02b7c094d734cc275000bcae3e465bd49"
+    },
+    {
+      "id": "sh_reactiondiff",
+      "sha256": "f8db6a0fe510afd2bb59d33390118e09f66b9aa8311eb3de60a8ce1ac4cee021",
+      "algorithmSha256": "74290f426f0d3fcb4c1130754a4e71f4677e148817bbb836babdeb3d2c91b67e"
+    },
+    {
+      "id": "sh_causticsgl",
+      "sha256": "61d325e23cb03904af2b4dc7a85dc1f753b7a38bb1979edf94e7afc2a5190ae1",
+      "algorithmSha256": "606ca28989d8c6b5f875206a5f898bdc4b9bb804fc13944c0dc90e15faf445c9"
+    },
+    {
+      "id": "sh_prismglow",
+      "sha256": "049dde1f1b66618d63fce3c836881985212a6d77da162254e6b01bd1e3ca92b8",
+      "algorithmSha256": "a36feba09c76ccf5702301c2e1d7cc69432564851bc01127c56587f81b196752"
+    },
+    {
+      "id": "sh_specbars",
+      "sha256": "e944b7ef96c9368bee9c97b0109f87a5d261382abf94bb7856cd7538a296aba9",
+      "algorithmSha256": "842a07b64ce0711a10b908c197ed0695fa5e97d002c9718375f5d78f42a2143e"
+    },
+    {
+      "id": "sh_specring",
+      "sha256": "bbe32839ecbc9e771934f4b331ff868a218b543639805c9e05ee563ff63331f9",
+      "algorithmSha256": "601403abe436a749bd9c03b71e805def4322d3960ab90f9bde851816e6ea9f5b"
+    },
+    {
+      "id": "sh_wavefield",
+      "sha256": "fa500bdce1cae2c067bb820a2455479e964cdb0accab1483db0cda759ec2838b",
+      "algorithmSha256": "c1a599d9e316b0391549ca0d32ba2e893197161010fac7ccd899718e6539e17e"
+    },
+    {
+      "id": "sh_beatburst",
+      "sha256": "1fc1a118ae56a77715c9c477276adb2f9c45f0ec15e510d159f9595a32f7096e",
+      "algorithmSha256": "63d0c1173283f089b42efc85e8152772d51531b56a9f8a80103607a10a4543fb"
+    },
+    {
+      "id": "sh_scopeglow",
+      "sha256": "891cc549b511f15c84c7ae5caa3eab6c985abe027dd2c0aced3d26bd6658c67d",
+      "algorithmSha256": "d5c88d832e4f839fdc423c7e0b9b0e29224996b58cb3664411d31177f6014122"
+    },
+    {
+      "id": "sh_freqmesh",
+      "sha256": "455b9bafa20caba6b2b9f1ad24aa4f36b19a9ac821a8bccdf81dec33c21f8479",
+      "algorithmSha256": "ce193dc7967c0ff73aae008c3247b2ad2463f3f7155e0cfa28f3f9a3013565c2"
+    },
+    {
+      "id": "sh_chromaring",
+      "sha256": "53428220b40c68d4e0d98551a6475131d95778e0492c6ddaf4ed33fd5fcf5b2a",
+      "algorithmSha256": "2fa9375872508aa0e80e78e3ec7d0d90b0a81be261b75dbc31ccf768721bfe33"
+    },
+    {
+      "id": "sh_particleflow",
+      "sha256": "ac77a2a867bda0ac11e2575cd907c3a9d590ae098eb22426fb3e6b87ddac4604",
+      "algorithmSha256": "1354fcac9a06a08484f69882b2f81cf04aad5064463930878c11c65eb5287614"
+    },
+    {
+      "id": "sh_kaleidospec",
+      "sha256": "e426165f97a85c6c447d1357e890cd7ead5260cf9a5f78e56f06934798b81b0f",
+      "algorithmSha256": "367a9b6531c6af363514eb789d4453f9e65772ba7e0e42bd7a9559ae7bbb424c"
+    },
+    {
+      "id": "sh_gridpulse",
+      "sha256": "57a2d8621e0ab5ff4eb6caaf66091dbda137e2d395e4ba8da3fd8aa61b42c5be",
+      "algorithmSha256": "ef7e79e217b55112b78bcda2223851d03df37e31b478da0437c3a3598dba194e"
+    },
+    {
+      "id": "sh_liquidbars",
+      "sha256": "bc155629dee1c696f0d4b8c1c944da00e9eaf0389026963bdebfda5e60ae5963",
+      "algorithmSha256": "0da4c6698392ca2593e4943c6513d2c223010765ad4edb78077eec555c457c75"
+    }
+  ]
+}

@@ -1,0 +1,5484 @@
+{
+  "schemaVersion": 1,
+  "upstreamRepository": "CaYatur/SoundVisualizer",
+  "upstreamTag": "v3.1.5",
+  "upstreamCommit": "f74f2a3ff48fea363952289e37875c8ec9efb998",
+  "importedAt": "2026-10-26",
+  "notice": "Original Git blob hashes; compare final files using the explicit modification list. Source import does not authorize or prove runtime safety.",
+  "entries": [
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "74f8d5565a0ce9ce4e27bc24202fbc7debcf43e1",
+      "upstreamPath": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "action": "excluded",
+      "reason": "Upstream repository configuration and executable CI are not adopted."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "dc1ec4340794ad5638299a678d861ddc04f3d610",
+      "upstreamPath": ".github/ISSUE_TEMPLATE/config.yml",
+      "action": "excluded",
+      "reason": "Upstream repository configuration and executable CI are not adopted."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "3a841d811c0c3e017e0a6a773e2454487d69fc71",
+      "upstreamPath": ".github/ISSUE_TEMPLATE/feature_request.yml",
+      "action": "excluded",
+      "reason": "Upstream repository configuration and executable CI are not adopted."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f509e28115ce34a4f4e45459cf6407d975d424da",
+      "upstreamPath": ".github/pull_request_template.md",
+      "action": "excluded",
+      "reason": "Upstream repository configuration and executable CI are not adopted."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "4919d608978b3d70cd01f001de7d9a306bb81f28",
+      "upstreamPath": ".github/workflows/build.yml",
+      "action": "excluded",
+      "reason": "Upstream repository configuration and executable CI are not adopted."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d7e0869bc054e143e12c8f9a0e539aa4a8fa65d4",
+      "upstreamPath": ".github/workflows/test.yml",
+      "action": "excluded",
+      "reason": "Upstream repository configuration and executable CI are not adopted."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "52593c873fe2aafa7587d5e56bc59be085c34a61",
+      "upstreamPath": ".gitignore",
+      "action": "imported",
+      "path": ".gitignore",
+      "sizeBytes": 229
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "2b2becb7bc60deb84cec17028cd3f19812caba57",
+      "upstreamPath": "CHANGELOG.md",
+      "action": "relocated",
+      "path": "docs/upstream/v3.1.5/CHANGELOG.md",
+      "sizeBytes": 9175
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "eb344ffb4a41d6b17022d51b1fa592db335e6b42",
+      "upstreamPath": "CONTRIBUTING.md",
+      "action": "relocated",
+      "path": "docs/upstream/v3.1.5/CONTRIBUTING.md",
+      "sizeBytes": 3565
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "a432a6231bd99633130186559e2dcb877134eb4f",
+      "upstreamPath": "LICENSE",
+      "action": "relocated",
+      "path": "licenses/SoundVisualizer-LICENSE",
+      "sizeBytes": 1114
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "40f5e5f75df269372fbace6cc15b55d6cc72d559",
+      "upstreamPath": "README.md",
+      "action": "relocated",
+      "path": "docs/upstream/v3.1.5/README.md",
+      "sizeBytes": 116291
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e3aade8239a9e09d4012e6e7dce6468ccfa19377",
+      "upstreamPath": "README.tr.md",
+      "action": "relocated",
+      "path": "docs/upstream/v3.1.5/README.tr.md",
+      "sizeBytes": 125709
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ed9ebbe69f13ead51fa2ad5761ac9b4079152fce",
+      "upstreamPath": "ROADMAP.md",
+      "action": "relocated",
+      "path": "docs/upstream/v3.1.5/ROADMAP.md",
+      "sizeBytes": 291058
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d88185f2e6f641aafb5c45cadfa63ea1d9dc9550",
+      "upstreamPath": "assets/icon.svg",
+      "action": "imported",
+      "path": "assets/icon.svg",
+      "sizeBytes": 1749
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "a1eb962e6ff517cd6c20945558be04ae60032bc9",
+      "upstreamPath": "docs/BENCHMARKS.md",
+      "action": "relocated",
+      "path": "docs/upstream/v3.1.5/docs/BENCHMARKS.md",
+      "sizeBytes": 24393
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b973e6a13b1bd29c196c0797238561ac84d8d25c",
+      "upstreamPath": "docs/PLAN.md",
+      "action": "relocated",
+      "path": "docs/upstream/v3.1.5/docs/PLAN.md",
+      "sizeBytes": 53031
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "57b40c21d190d14d01c65ee370e651caa9ffd4ee",
+      "upstreamPath": "docs/screenshots/demo-bars.gif",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "637b5285c9bc45bd374f7e5a11292cd88f1be803",
+      "upstreamPath": "docs/screenshots/demo-circular.gif",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f36df888c744eafb44f37cfb82b65d850bbbd87c",
+      "upstreamPath": "docs/screenshots/demo-dnb.gif",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ed68340ff4814eb4348d5b7840eaec9a826892fa",
+      "upstreamPath": "docs/screenshots/demo-geometry.gif",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "008b437420de6cbbe8a5c56a217fc4441f4c2d5f",
+      "upstreamPath": "docs/screenshots/demo-milkdrop.gif",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f3b6c1baf18bd876da80e11a80506eb55fecf459",
+      "upstreamPath": "docs/screenshots/demo-mirror.gif",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "4078de5e274917b701d25c6743c29564345e7cac",
+      "upstreamPath": "docs/screenshots/demo-sunset.gif",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "6e51b1c5310e38a7614dbd8b835b35a608a05900",
+      "upstreamPath": "docs/screenshots/demo-tunnel.gif",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "802b2414fc6516363daf685b4cc85267a99281d2",
+      "upstreamPath": "docs/screenshots/demo-visualizer.gif",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "a4d884348088a3bd0facd6ff363d43c8544eba24",
+      "upstreamPath": "docs/screenshots/demo-wave.gif",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "fe06a1f7889cb155706ecd838a89fbfb0aa29f98",
+      "upstreamPath": "docs/screenshots/hero.webp",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "7ea62d722ff204ed98d358f8e6d86bb4fb324a37",
+      "upstreamPath": "docs/screenshots/modes-background.jpg",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "97beb8b51127cabdbf2478eaaa5c17411530d23a",
+      "upstreamPath": "docs/screenshots/modes-visualizer.jpg",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "0804e924b320fc25bedcdd20924c9012b342b315",
+      "upstreamPath": "docs/screenshots/panel-analysis.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "054ac75846ee474145f6ad305e7a0d78378dbc87",
+      "upstreamPath": "docs/screenshots/panel-clipdeck.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "63045e5019cab8b0f9c273864574be912caa003c",
+      "upstreamPath": "docs/screenshots/panel-control.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "09c4462ff4963925e37f493c74308d222a052320",
+      "upstreamPath": "docs/screenshots/panel-effects.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "cc8a4630347a9371386f3f8e5b7eed8fe3c90d2a",
+      "upstreamPath": "docs/screenshots/panel-geometry.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "68952eedf94a199cfd6a2c1818b9032c0856bf61",
+      "upstreamPath": "docs/screenshots/panel-layers.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "3df319fe248f648afb4164b4f3b9ef50eb8dbee0",
+      "upstreamPath": "docs/screenshots/panel-mapping.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "2bda1d8104fed6177d8f638511936aaebe03ee02",
+      "upstreamPath": "docs/screenshots/panel-mdedit.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b1105c3fd1e75d4137723cec27618cad25972be7",
+      "upstreamPath": "docs/screenshots/panel-milkdrop.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "48b4d5a9a5af4ad04d192564fb2ae6ccb0841301",
+      "upstreamPath": "docs/screenshots/panel-modulation.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e2b014511622524a18b907a9494585ea199c10c8",
+      "upstreamPath": "docs/screenshots/panel-output.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "6cbdc7e107290052a53ac445a0402027a47a5c18",
+      "upstreamPath": "docs/screenshots/panel-record.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "dd79f83fa0f6488175e9bfda9530d5d0f6150c6c",
+      "upstreamPath": "docs/screenshots/panel-scene.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5e1d5aca3f8110cb6536ab1b32427de73975d5b7",
+      "upstreamPath": "docs/screenshots/panel-studio.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "77b36f47cfed6cfd2d18eebbb57a1fdcf656c030",
+      "upstreamPath": "docs/screenshots/panel-templates.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "0c21219d242d7a5236484b7932b894b52c1fe4f9",
+      "upstreamPath": "docs/screenshots/panel-timeline.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "20d0c60b05b3b5fe5d70d80435c87688feb279a0",
+      "upstreamPath": "docs/screenshots/panel-transition.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "3c52aebbf39edf236cce7a05ead93b7e901182f6",
+      "upstreamPath": "docs/screenshots/scene-attractor.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "65c2c9dfdfc9168e4f6b5ee05648c796e16ac435",
+      "upstreamPath": "docs/screenshots/scene-aurora.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ea21541758288adae35e2ff5976d585797f07c4c",
+      "upstreamPath": "docs/screenshots/scene-broadcast-amber.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "32d5524dfbdba1c6d7c2e89e0c959aa001ffdbf0",
+      "upstreamPath": "docs/screenshots/scene-broadcast-label.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "52963a0d05c855816b05de26497aa05004396456",
+      "upstreamPath": "docs/screenshots/scene-broadcast-line.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "3b466c52df48f37c0ed4a5328e609099972ad95e",
+      "upstreamPath": "docs/screenshots/scene-broadcast-minimal.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "2fb72492442c36cc74eb507f41c2da1569899dd8",
+      "upstreamPath": "docs/screenshots/scene-broadcast-ring.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "30dc69e654e8e7ad8625404ecf0a98c4b4aa1d33",
+      "upstreamPath": "docs/screenshots/scene-broadcast-stage.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "560766840210b1367dc029806630fcd40a959bce",
+      "upstreamPath": "docs/screenshots/scene-caustics.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "685c63be4df7c99c6f07c2b9bf99b0c447d77315",
+      "upstreamPath": "docs/screenshots/scene-chladni.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b16a4c0603f8d3a5b2e25934f226f48723a07d95",
+      "upstreamPath": "docs/screenshots/scene-chroma.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "3a36e4d6b139e2f55a0eed4546c68ffaf86cecc8",
+      "upstreamPath": "docs/screenshots/scene-club-strobe.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5739e098369acf629ea2f4b8e4b3af44f79831c3",
+      "upstreamPath": "docs/screenshots/scene-dnb.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "bdb161a44e9c81cacaf91ca36d746a4807edc67a",
+      "upstreamPath": "docs/screenshots/scene-flowfield.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "cda3e3000f5e61c0a986eac6db8c426679c5a187",
+      "upstreamPath": "docs/screenshots/scene-gala.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5ef2fdc24d87caf0540d31ca2fa6089197f8846e",
+      "upstreamPath": "docs/screenshots/scene-galaxy.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "68ece61f9d760a67d626e8941d952d096a84c910",
+      "upstreamPath": "docs/screenshots/scene-klein.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "c9b987cff750471aed4fe3ac9c537d165473454d",
+      "upstreamPath": "docs/screenshots/scene-knot.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "144b1182c287e4d147d930fa5b31caca0c984fe7",
+      "upstreamPath": "docs/screenshots/scene-lorenz.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5ed366d0a2c20756182e32f12c7be18a565cef94",
+      "upstreamPath": "docs/screenshots/scene-milkdrop.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "c70c5f03a4fd5fb9b8b712d964a1b7b75c8b844a",
+      "upstreamPath": "docs/screenshots/scene-nowplaying.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "34ca12cbe135a6df1524328ae42710a7146dd147",
+      "upstreamPath": "docs/screenshots/scene-plasma.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "de9f9a15a6fd6cb1e232f4b150d20d172dc26704",
+      "upstreamPath": "docs/screenshots/scene-stained.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b0c12e54439d38b9ded441aca3ddf791b0846051",
+      "upstreamPath": "docs/screenshots/scene-supershape.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "4a8446d1c9c09e5d53fa8e2b606193ed1bf5da05",
+      "upstreamPath": "docs/screenshots/scene-synthwave.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "389fab782605ea056ec8a2c873c2491ab4a68cbf",
+      "upstreamPath": "docs/screenshots/scene-text.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "518877de2e883efccc9977eee4548d19942d2871",
+      "upstreamPath": "docs/screenshots/scene-tunnel.png",
+      "action": "excluded",
+      "reason": "Promotional documentation screenshots, not application assets."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "59028203c9c71030c079a68d4688a0ed0702a7a4",
+      "upstreamPath": "native/app-audio-helper/AppAudioHelper.csproj",
+      "action": "imported",
+      "path": "native/app-audio-helper/AppAudioHelper.csproj",
+      "sizeBytes": 1325
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "2757ab114e7d6b719dc746ec93c94d4b48dca990",
+      "upstreamPath": "native/app-audio-helper/Program.cs",
+      "action": "imported",
+      "path": "native/app-audio-helper/Program.cs",
+      "sizeBytes": 19683
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "2a46dec4438e85264ae2b3a5712cedd5771c89f3",
+      "upstreamPath": "native/dynamic-lighting/addon.cpp",
+      "action": "excluded",
+      "reason": "Excluded Windows Dynamic Lighting integration."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "affc0eeed746e36e8ab27cc4dc07dac511e28c84",
+      "upstreamPath": "native/dynamic-lighting/binding.gyp",
+      "action": "excluded",
+      "reason": "Excluded Windows Dynamic Lighting integration."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "93c76799b21fd75451beabeb6f29d2e297339615",
+      "upstreamPath": "native/smtc-helper/Program.cs",
+      "action": "imported",
+      "path": "native/smtc-helper/Program.cs",
+      "sizeBytes": 18412
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "031053d6164d0eba943299a394c9697de343e72d",
+      "upstreamPath": "native/smtc-helper/SmtcHelper.csproj",
+      "action": "imported",
+      "path": "native/smtc-helper/SmtcHelper.csproj",
+      "sizeBytes": 750
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "809368209a954cea399d1d63212aaacee57db833",
+      "upstreamPath": "package-lock.json",
+      "action": "imported",
+      "path": "package-lock.json",
+      "sizeBytes": 191800
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "3e49aafe123338e1f5ca9b67b01a252a0be6c229",
+      "upstreamPath": "package.json",
+      "action": "imported",
+      "path": "package.json",
+      "sizeBytes": 6250
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "12fe9a5d2b95e6e85d4b8350ef89804711cbe12f",
+      "upstreamPath": "scripts/after-pack.js",
+      "action": "excluded",
+      "reason": "Excluded identity/certificate, lighting, external-runtime or upstream release/unsupported-platform packaging action."
+    },
+    {
+      "mode": "100755",
+      "type": "blob",
+      "gitBlobSha1": "75e39d3ba7d1cc66b2845f022d97c49f96f1aa6d",
+      "upstreamPath": "scripts/appimage-update-info.sh",
+      "action": "excluded",
+      "reason": "Excluded identity/certificate, lighting, external-runtime or upstream release/unsupported-platform packaging action."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "849944b400d5add1cbe6b1e4bb498bb3befd71da",
+      "upstreamPath": "scripts/bench-lib.js",
+      "action": "imported",
+      "path": "scripts/bench-lib.js",
+      "sizeBytes": 8379
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5be3ca9c6a78b0abac6d93d418834aa935a63124",
+      "upstreamPath": "scripts/bench.js",
+      "action": "imported",
+      "path": "scripts/bench.js",
+      "sizeBytes": 18390
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e76daaba217c033b5b1dfec6f3191808badfc2d5",
+      "upstreamPath": "scripts/check-runtime.js",
+      "action": "imported",
+      "path": "scripts/check-runtime.js",
+      "sizeBytes": 4222
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "862814dfd267dc173c3f105e014b27b4da3e6c35",
+      "upstreamPath": "scripts/gen-icons.js",
+      "action": "imported",
+      "path": "scripts/gen-icons.js",
+      "sizeBytes": 4494
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "1d7f6e11fa3d1d3e612f900cca1cb11a54ffaa9e",
+      "upstreamPath": "scripts/installer.nsh",
+      "action": "excluded",
+      "reason": "Excluded identity/certificate, lighting, external-runtime or upstream release/unsupported-platform packaging action."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "34467d5fbf741c5bfed4cbdc67ecc432ac7a11c4",
+      "upstreamPath": "scripts/milkdrop-compile-rate.js",
+      "action": "imported",
+      "path": "scripts/milkdrop-compile-rate.js",
+      "sizeBytes": 10961
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "920beb42ea4fca769e4d9a2ff87c1a13d1fdb6e1",
+      "upstreamPath": "scripts/milkdrop-corpus.js",
+      "action": "imported",
+      "path": "scripts/milkdrop-corpus.js",
+      "sizeBytes": 2846
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "dbb9bb5790450ba17065c4fe1fb4b0d6e4517549",
+      "upstreamPath": "scripts/milkdrop-render-rate.js",
+      "action": "imported",
+      "path": "scripts/milkdrop-render-rate.js",
+      "sizeBytes": 22666
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "6b00256125d48af4540bbcc0c8a8c5de72f7ad0e",
+      "upstreamPath": "scripts/milkdrop-switch-cost.js",
+      "action": "imported",
+      "path": "scripts/milkdrop-switch-cost.js",
+      "sizeBytes": 21615
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "2b4d691fa6f3287a7c64057996be25e2491740bc",
+      "upstreamPath": "scripts/pack-mac.js",
+      "action": "excluded",
+      "reason": "Excluded identity/certificate, lighting, external-runtime or upstream release/unsupported-platform packaging action."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e59166c5b2a759d722cbb4972f7956fe030dfdbd",
+      "upstreamPath": "scripts/prepare-app-audio.js",
+      "action": "imported",
+      "path": "scripts/prepare-app-audio.js",
+      "sizeBytes": 2265
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b63fc12c7780d8c9f4f2b6acc349a7c91c5bde5c",
+      "upstreamPath": "scripts/prepare-identity.js",
+      "action": "excluded",
+      "reason": "Excluded identity/certificate, lighting, external-runtime or upstream release/unsupported-platform packaging action."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d62e0583139ca786794952e23d488deaad9dc4d7",
+      "upstreamPath": "scripts/prepare-lighting.js",
+      "action": "excluded",
+      "reason": "Excluded identity/certificate, lighting, external-runtime or upstream release/unsupported-platform packaging action."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "0d42da31f454643ac3f45220e5b349bb65d33fca",
+      "upstreamPath": "scripts/prepare-runtime.js",
+      "action": "excluded",
+      "reason": "Excluded identity/certificate, lighting, external-runtime or upstream release/unsupported-platform packaging action."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "19f976c5e1b948aaafde44449b6a2dac250660ed",
+      "upstreamPath": "scripts/prepare-smtc.js",
+      "action": "imported",
+      "path": "scripts/prepare-smtc.js",
+      "sizeBytes": 1531
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b865b9dbc1dd2d8a8f268e113cc59cb5872dc3b3",
+      "upstreamPath": "scripts/rebuild-audify.js",
+      "action": "imported",
+      "path": "scripts/rebuild-audify.js",
+      "sizeBytes": 2278
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "c52395ef8780286dc57dbbb8a6e028f35a1cc9fa",
+      "upstreamPath": "scripts/release-assets.js",
+      "action": "excluded",
+      "reason": "Excluded identity/certificate, lighting, external-runtime or upstream release/unsupported-platform packaging action."
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "0e2c5e20c84490be255348eda04b9b26a9f81d7e",
+      "upstreamPath": "scripts/start.js",
+      "action": "imported",
+      "path": "scripts/start.js",
+      "sizeBytes": 823
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f93dd00206fda4cafc493b24d2cc2b8e2f01147b",
+      "upstreamPath": "scripts/test.js",
+      "action": "imported",
+      "path": "scripts/test.js",
+      "sizeBytes": 7446
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d626770c97bfb6c83d85f850d2aaf5f27e354d3e",
+      "upstreamPath": "src/admin/admin.css",
+      "action": "imported",
+      "path": "src/admin/admin.css",
+      "sizeBytes": 75328
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f665b10ea37e12d1a4e8ba11f5144a58b97b9a75",
+      "upstreamPath": "src/admin/admin.js",
+      "action": "imported",
+      "path": "src/admin/admin.js",
+      "sizeBytes": 276451
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "6593bb2fc5227ad7e2c2c5d78c7860e157337a41",
+      "upstreamPath": "src/admin/analysis-panel.js",
+      "action": "imported",
+      "path": "src/admin/analysis-panel.js",
+      "sizeBytes": 11044
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "41ac26453ed2b2ab73d292e9df7b5c2a38355d01",
+      "upstreamPath": "src/admin/aspect-panel.js",
+      "action": "imported",
+      "path": "src/admin/aspect-panel.js",
+      "sizeBytes": 11818
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "747145753e970059c5437da200ea090645a5de2f",
+      "upstreamPath": "src/admin/autovj.js",
+      "action": "imported",
+      "path": "src/admin/autovj.js",
+      "sizeBytes": 29104
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "190e71b1a7dc298998b59e2ee203b5723538f9e8",
+      "upstreamPath": "src/admin/clipdeck-panel.js",
+      "action": "imported",
+      "path": "src/admin/clipdeck-panel.js",
+      "sizeBytes": 60093
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f308102355f445c52b942d4581a27a1abffcb9d4",
+      "upstreamPath": "src/admin/control.js",
+      "action": "imported",
+      "path": "src/admin/control.js",
+      "sizeBytes": 42860
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "65a8f527cfecc006a12c7f101c6cd8322ba5ed7b",
+      "upstreamPath": "src/admin/group-panel.js",
+      "action": "imported",
+      "path": "src/admin/group-panel.js",
+      "sizeBytes": 4919
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b8347c7c52d64d2f5e96bf327e1b591b1eca2b8e",
+      "upstreamPath": "src/admin/index.html",
+      "action": "imported",
+      "path": "src/admin/index.html",
+      "sizeBytes": 18226
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "825ad47be29690f0d5088cc038755034baabed78",
+      "upstreamPath": "src/admin/lighting-general.js",
+      "action": "imported",
+      "path": "src/admin/lighting-general.js",
+      "sizeBytes": 18544
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "0b372ad1fba2b4f7ba14b459709cfca1eaf40557",
+      "upstreamPath": "src/admin/logo-lib-ui.js",
+      "action": "imported",
+      "path": "src/admin/logo-lib-ui.js",
+      "sizeBytes": 9988
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "abfa64c82b0ade53e01ced9460ea9a05065cdfe3",
+      "upstreamPath": "src/admin/lyrics-lib-ui.js",
+      "action": "imported",
+      "path": "src/admin/lyrics-lib-ui.js",
+      "sizeBytes": 14556
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "42bab9d1e39736b59821f8def072c660df3a856d",
+      "upstreamPath": "src/admin/mapping-panel.js",
+      "action": "imported",
+      "path": "src/admin/mapping-panel.js",
+      "sizeBytes": 18574
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9a3e41578b93620b2c953dfd1df04c8ea75d476f",
+      "upstreamPath": "src/admin/mcp-panel.js",
+      "action": "imported",
+      "path": "src/admin/mcp-panel.js",
+      "sizeBytes": 9425
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "7347203cbb38071422e9f81a1d7bc457e5479986",
+      "upstreamPath": "src/admin/media-panel.js",
+      "action": "imported",
+      "path": "src/admin/media-panel.js",
+      "sizeBytes": 6736
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "23c2e49450836ed8f65c28c49f6fa83eb3c825b9",
+      "upstreamPath": "src/admin/milkdrop-editor.js",
+      "action": "imported",
+      "path": "src/admin/milkdrop-editor.js",
+      "sizeBytes": 24727
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ea0c3f5eec16ee876dae9da5a00f41eb069ecfc9",
+      "upstreamPath": "src/admin/milkdrop-gen.js",
+      "action": "imported",
+      "path": "src/admin/milkdrop-gen.js",
+      "sizeBytes": 16883
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5f86c629171a5fbd420df138dae5dc7f77e3c92a",
+      "upstreamPath": "src/admin/milkdrop-panel.js",
+      "action": "imported",
+      "path": "src/admin/milkdrop-panel.js",
+      "sizeBytes": 98185
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "3b14efe996b3063dcf69bf90d1ea8ff799b77493",
+      "upstreamPath": "src/admin/modulation-panel.js",
+      "action": "imported",
+      "path": "src/admin/modulation-panel.js",
+      "sizeBytes": 17100
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "25f8bf85378d2c9e394683c7499134cb0ce0f43f",
+      "upstreamPath": "src/admin/nowplaying-panel.js",
+      "action": "imported",
+      "path": "src/admin/nowplaying-panel.js",
+      "sizeBytes": 20744
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "52c1d9a1312a5282a80a743860b30d826d3d0311",
+      "upstreamPath": "src/admin/openrgb-panel.js",
+      "action": "imported",
+      "path": "src/admin/openrgb-panel.js",
+      "sizeBytes": 8527
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "aff2d39eac0ec251430d597cb2f02f3f24aa06a7",
+      "upstreamPath": "src/admin/perform-view.js",
+      "action": "imported",
+      "path": "src/admin/perform-view.js",
+      "sizeBytes": 10585
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "cca9c77f4193e7622607d25b2994d0b3578817eb",
+      "upstreamPath": "src/admin/preview.js",
+      "action": "imported",
+      "path": "src/admin/preview.js",
+      "sizeBytes": 15208
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "0b4df7a50a5573a481a67f3a2a534c75ab3ab7b0",
+      "upstreamPath": "src/admin/record-panel.js",
+      "action": "imported",
+      "path": "src/admin/record-panel.js",
+      "sizeBytes": 15335
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "163c1005d4068f99797b4ba2d49d609c06c62c82",
+      "upstreamPath": "src/admin/scene-panels.js",
+      "action": "imported",
+      "path": "src/admin/scene-panels.js",
+      "sizeBytes": 120850
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "2ee0efcd5858bd3edc91c2221dacfa28cd41f9cf",
+      "upstreamPath": "src/admin/scenegen.js",
+      "action": "imported",
+      "path": "src/admin/scenegen.js",
+      "sizeBytes": 14714
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "546fd3f72d73bf86513df3ba592977b365d72568",
+      "upstreamPath": "src/admin/settings.js",
+      "action": "imported",
+      "path": "src/admin/settings.js",
+      "sizeBytes": 933
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9ac7f375cb834d0e861ba94fb230b7a7fcaf1110",
+      "upstreamPath": "src/admin/stream.js",
+      "action": "imported",
+      "path": "src/admin/stream.js",
+      "sizeBytes": 13960
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "67a657292ad6e3cbd1356415ce4709178ebb9b6d",
+      "upstreamPath": "src/admin/studio.css",
+      "action": "imported",
+      "path": "src/admin/studio.css",
+      "sizeBytes": 38956
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5c377991bff00bc5ca1ecf7de8c28f1e0386fcfc",
+      "upstreamPath": "src/admin/studio.js",
+      "action": "imported",
+      "path": "src/admin/studio.js",
+      "sizeBytes": 37877
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d30499e2bd382e41b20e54eaaf7725e835d7f87b",
+      "upstreamPath": "src/admin/template-panel.js",
+      "action": "imported",
+      "path": "src/admin/template-panel.js",
+      "sizeBytes": 5504
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "83fe13278d26647d2aaadf0f5d74152a31e3fb97",
+      "upstreamPath": "src/admin/text-panel.js",
+      "action": "imported",
+      "path": "src/admin/text-panel.js",
+      "sizeBytes": 18385
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "c396c0078da2a22d29d146ecb5cefdd4ef4aebc2",
+      "upstreamPath": "src/admin/texture-panel.js",
+      "action": "imported",
+      "path": "src/admin/texture-panel.js",
+      "sizeBytes": 7229
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "54a5bb19b3679416e2ebd923576ed42880d9b074",
+      "upstreamPath": "src/admin/timeline-panel.js",
+      "action": "imported",
+      "path": "src/admin/timeline-panel.js",
+      "sizeBytes": 100326
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "45f98307a11c5952c704295ad15c00a315001132",
+      "upstreamPath": "src/admin/transition-panel.js",
+      "action": "imported",
+      "path": "src/admin/transition-panel.js",
+      "sizeBytes": 6104
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "14543ae6997413cc4ed83e262561280c84a1ccf5",
+      "upstreamPath": "src/admin/updates-panel.js",
+      "action": "imported",
+      "path": "src/admin/updates-panel.js",
+      "sizeBytes": 8159
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "a3708a11cfb0c81e0031daaecc8fc88217d8d6e3",
+      "upstreamPath": "src/exporter/exporter.js",
+      "action": "imported",
+      "path": "src/exporter/exporter.js",
+      "sizeBytes": 16137
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9f7ac8804e81253bdd59d9e1266385095f010494",
+      "upstreamPath": "src/exporter/index.html",
+      "action": "imported",
+      "path": "src/exporter/index.html",
+      "sizeBytes": 4698
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "bace78bb0e583bc5b4f59fc90a9cdc450bed3f73",
+      "upstreamPath": "src/main/app-capture.js",
+      "action": "imported",
+      "path": "src/main/app-capture.js",
+      "sizeBytes": 4198
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "2006d2713cd14f316afba9db905d4b8a9b588813",
+      "upstreamPath": "src/main/artnet.js",
+      "action": "imported",
+      "path": "src/main/artnet.js",
+      "sizeBytes": 7270
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "49db43f41566044c6722a0a384a5d61ddf5099e5",
+      "upstreamPath": "src/main/audio-frame.js",
+      "action": "imported",
+      "path": "src/main/audio-frame.js",
+      "sizeBytes": 5794
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "dc31440ed8655d04ae5cb54a22562f6cfd057d15",
+      "upstreamPath": "src/main/drum-hits.js",
+      "action": "imported",
+      "path": "src/main/drum-hits.js",
+      "sizeBytes": 2559
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "49f9ae66a063f8975d9a23c234ab892f3fa1fdd6",
+      "upstreamPath": "src/main/dynamic-lighting.js",
+      "action": "imported",
+      "path": "src/main/dynamic-lighting.js",
+      "sizeBytes": 7031
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5ac3510e759a361ff868d33f11e59fef48bf2852",
+      "upstreamPath": "src/main/fault-guard.js",
+      "action": "imported",
+      "path": "src/main/fault-guard.js",
+      "sizeBytes": 3016
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "8d1fa66d1dd0ee14c6ee6660b93c2e9bd8e90bef",
+      "upstreamPath": "src/main/instances.js",
+      "action": "imported",
+      "path": "src/main/instances.js",
+      "sizeBytes": 6524
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f4efd769c327628488b3812d6a4f1cde03b3c97a",
+      "upstreamPath": "src/main/lighting-identity.js",
+      "action": "imported",
+      "path": "src/main/lighting-identity.js",
+      "sizeBytes": 1136
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "4ac3f51752b97ee25786b826ceba091eab67ac9d",
+      "upstreamPath": "src/main/logo-library.js",
+      "action": "imported",
+      "path": "src/main/logo-library.js",
+      "sizeBytes": 11921
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d4ab09d7bc28521e536d102d5f44dc3f0d94154a",
+      "upstreamPath": "src/main/loopback-helper.js",
+      "action": "imported",
+      "path": "src/main/loopback-helper.js",
+      "sizeBytes": 14106
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b45f5dca40ead07065ea22d1d3127b8d42018231",
+      "upstreamPath": "src/main/lyrics-library.js",
+      "action": "imported",
+      "path": "src/main/lyrics-library.js",
+      "sizeBytes": 7935
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "440268d4cd62f21936d5264e5b7901ec3f718bd8",
+      "upstreamPath": "src/main/main.js",
+      "action": "imported",
+      "path": "src/main/main.js",
+      "sizeBytes": 356482
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d4e27b5e9c93c310b907c8f0b3d36e4a4d6891fd",
+      "upstreamPath": "src/main/mcp-server.js",
+      "action": "imported",
+      "path": "src/main/mcp-server.js",
+      "sizeBytes": 10850
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "1f1ef7603c76528bbd028a1413abff9ad04b5a63",
+      "upstreamPath": "src/main/mcp-stdio.js",
+      "action": "imported",
+      "path": "src/main/mcp-stdio.js",
+      "sizeBytes": 4951
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "48d51ec85434d68cfb6266c51b0179a65d1321f2",
+      "upstreamPath": "src/main/media-file.js",
+      "action": "imported",
+      "path": "src/main/media-file.js",
+      "sizeBytes": 4449
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "fa8b266b2cb954a312c567666fa0e20505fc3689",
+      "upstreamPath": "src/main/media-library.js",
+      "action": "imported",
+      "path": "src/main/media-library.js",
+      "sizeBytes": 2215
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "05fc872e7eb30b5d241081bbcc711b173c3d3b37",
+      "upstreamPath": "src/main/media-session.js",
+      "action": "imported",
+      "path": "src/main/media-session.js",
+      "sizeBytes": 15682
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "196c1bf7733720478477d5823955bd5175bd62be",
+      "upstreamPath": "src/main/milkdrop-import.js",
+      "action": "imported",
+      "path": "src/main/milkdrop-import.js",
+      "sizeBytes": 23980
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "87495a75b8234de31be849184a033db40f6ecc66",
+      "upstreamPath": "src/main/milkdrop-sprite-files.js",
+      "action": "imported",
+      "path": "src/main/milkdrop-sprite-files.js",
+      "sizeBytes": 4032
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "82ec1b6afe60f329a35a335c5b35a4f52044a099",
+      "upstreamPath": "src/main/milkdrop-textures.js",
+      "action": "imported",
+      "path": "src/main/milkdrop-textures.js",
+      "sizeBytes": 6052
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "62f34c83e417b32de11d38a795fb030667f4c6e0",
+      "upstreamPath": "src/main/milkdrop-thumbs.js",
+      "action": "imported",
+      "path": "src/main/milkdrop-thumbs.js",
+      "sizeBytes": 10132
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "40527577d14b71fe7caa94f459c7d14b2676f07f",
+      "upstreamPath": "src/main/native-audio.js",
+      "action": "imported",
+      "path": "src/main/native-audio.js",
+      "sizeBytes": 18991
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "3c7fda921a4472ea2d8f3d11d3cb11acd9915f24",
+      "upstreamPath": "src/main/nav-guard.js",
+      "action": "imported",
+      "path": "src/main/nav-guard.js",
+      "sizeBytes": 2194
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "951d8d3c258022999f3357324d1aa37852c0d964",
+      "upstreamPath": "src/main/openrgb.js",
+      "action": "imported",
+      "path": "src/main/openrgb.js",
+      "sizeBytes": 12577
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b598323c622158ee35e080ae341c2e80ad7ddf09",
+      "upstreamPath": "src/main/osc-out.js",
+      "action": "imported",
+      "path": "src/main/osc-out.js",
+      "sizeBytes": 28651
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "74020d792926df173ff5db62739797193b162c69",
+      "upstreamPath": "src/main/osc-query.js",
+      "action": "imported",
+      "path": "src/main/osc-query.js",
+      "sizeBytes": 11692
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "76c54991707cb5f667c9e375f5525ab19640a244",
+      "upstreamPath": "src/main/osc-server.js",
+      "action": "imported",
+      "path": "src/main/osc-server.js",
+      "sizeBytes": 6620
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "486a970cb6e54da405ce80b754f2b64819c7a5f1",
+      "upstreamPath": "src/main/preload-admin.js",
+      "action": "imported",
+      "path": "src/main/preload-admin.js",
+      "sizeBytes": 14342
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "6e0ae63d94a493f2633fed306cb8b0d38e9d8975",
+      "upstreamPath": "src/main/preload-exporter.js",
+      "action": "imported",
+      "path": "src/main/preload-exporter.js",
+      "sizeBytes": 1488
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "dcc065e76cfd9a39a0fe8d37d425dc227a2c1e8b",
+      "upstreamPath": "src/main/preload-thumbs.js",
+      "action": "imported",
+      "path": "src/main/preload-thumbs.js",
+      "sizeBytes": 937
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5d2939d61c955173322619ef4a731d9fe59e33b7",
+      "upstreamPath": "src/main/preload-visualizer.js",
+      "action": "imported",
+      "path": "src/main/preload-visualizer.js",
+      "sizeBytes": 5365
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9c47685cac9449aa58c8052c1550a6bf3fc120ca",
+      "upstreamPath": "src/main/presets-store.js",
+      "action": "imported",
+      "path": "src/main/presets-store.js",
+      "sizeBytes": 13800
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "7a02f72b82d68ee9335c4bf1a3e515e4d105c2fd",
+      "upstreamPath": "src/main/settings-guard.js",
+      "action": "imported",
+      "path": "src/main/settings-guard.js",
+      "sizeBytes": 4004
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "dcef3f771625142d5ea6388ede8767aa13c22487",
+      "upstreamPath": "src/main/stream-server.js",
+      "action": "imported",
+      "path": "src/main/stream-server.js",
+      "sizeBytes": 35664
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5730f0da7f8de5ee8e1e35b2aea8664ac20ef4c7",
+      "upstreamPath": "src/main/texture-share.js",
+      "action": "imported",
+      "path": "src/main/texture-share.js",
+      "sizeBytes": 9576
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ae9bddd06e36da1e73579ec28cf535c5b8a42f53",
+      "upstreamPath": "src/main/update-install.js",
+      "action": "imported",
+      "path": "src/main/update-install.js",
+      "sizeBytes": 5150
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "a338ea2a2b787b9e684a6a08c6414a2887f98816",
+      "upstreamPath": "src/main/updater.js",
+      "action": "imported",
+      "path": "src/main/updater.js",
+      "sizeBytes": 6310
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "67cd98e43541e1456e4dce385d25ff672cbe6d7b",
+      "upstreamPath": "src/main/video-decode.js",
+      "action": "imported",
+      "path": "src/main/video-decode.js",
+      "sizeBytes": 2434
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "62c164af056d834c6528c5e782cfa2f55969ebdd",
+      "upstreamPath": "src/main/zip-reader.js",
+      "action": "imported",
+      "path": "src/main/zip-reader.js",
+      "sizeBytes": 9404
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f88ac3535820f3971fb9cbc667f10e0317b26b59",
+      "upstreamPath": "src/shared/adaptive-theme.js",
+      "action": "imported",
+      "path": "src/shared/adaptive-theme.js",
+      "sizeBytes": 18708
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "7873e2a881863186406887b06e59c344164c05aa",
+      "upstreamPath": "src/shared/analysis.js",
+      "action": "imported",
+      "path": "src/shared/analysis.js",
+      "sizeBytes": 31264
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "54586ca7e2a1e27a0a78685fe088386ffa60ca19",
+      "upstreamPath": "src/shared/app-audio.js",
+      "action": "imported",
+      "path": "src/shared/app-audio.js",
+      "sizeBytes": 8863
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "36fd756995a6504177d3cf8be11b8cda69d45772",
+      "upstreamPath": "src/shared/aspect.js",
+      "action": "imported",
+      "path": "src/shared/aspect.js",
+      "sizeBytes": 14623
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "56f9dd00f934045c88521c60670a5e9d22a360df",
+      "upstreamPath": "src/shared/audio-devices.js",
+      "action": "imported",
+      "path": "src/shared/audio-devices.js",
+      "sizeBytes": 4205
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5cfb36c9ff262d9b00e33a0b40712e510f5f9826",
+      "upstreamPath": "src/shared/audio-tags.js",
+      "action": "imported",
+      "path": "src/shared/audio-tags.js",
+      "sizeBytes": 2981
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "4916d73dd8868d013736674f72d2feb0079f06d1",
+      "upstreamPath": "src/shared/autovj.js",
+      "action": "imported",
+      "path": "src/shared/autovj.js",
+      "sizeBytes": 18219
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "adcc3f82c5120ad02233f8fdf6e0a532f913e15a",
+      "upstreamPath": "src/shared/clipdeck.js",
+      "action": "imported",
+      "path": "src/shared/clipdeck.js",
+      "sizeBytes": 22905
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9f14c7901b843a7716a72a3d94f4874cffd7c8be",
+      "upstreamPath": "src/shared/defaults.js",
+      "action": "imported",
+      "path": "src/shared/defaults.js",
+      "sizeBytes": 66723
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b3f1d36aa29d5150e3366e77b3163bfe07eadd9c",
+      "upstreamPath": "src/shared/demo-audio.js",
+      "action": "imported",
+      "path": "src/shared/demo-audio.js",
+      "sizeBytes": 5364
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "dbf3e2d743247abb3dd7ed1aa0fdce8a0d226aae",
+      "upstreamPath": "src/shared/display-match.js",
+      "action": "imported",
+      "path": "src/shared/display-match.js",
+      "sizeBytes": 4158
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "0794c904ca8af782d98aef8cd8aa7fe4e6926fc7",
+      "upstreamPath": "src/shared/formulas-extra.js",
+      "action": "imported",
+      "path": "src/shared/formulas-extra.js",
+      "sizeBytes": 32523
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "8e88b28d3d25103f129355d65db8eeef14cbce42",
+      "upstreamPath": "src/shared/formulas.js",
+      "action": "imported",
+      "path": "src/shared/formulas.js",
+      "sizeBytes": 24010
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "49d1546e69730260325f90e3cabef05c9fba64f6",
+      "upstreamPath": "src/shared/gif-anim.js",
+      "action": "imported",
+      "path": "src/shared/gif-anim.js",
+      "sizeBytes": 2902
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "861873d3cf55b7afc3c40bc0c685d3d44cfd9b06",
+      "upstreamPath": "src/shared/i18n.js",
+      "action": "imported",
+      "path": "src/shared/i18n.js",
+      "sizeBytes": 297502
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "1a3b3900e30e0e61a54be433d9178b36781077d1",
+      "upstreamPath": "src/shared/icons.js",
+      "action": "imported",
+      "path": "src/shared/icons.js",
+      "sizeBytes": 18791
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ed27e36256c7ec0618cde8c056ac6d25b97cab1b",
+      "upstreamPath": "src/shared/late-event.js",
+      "action": "imported",
+      "path": "src/shared/late-event.js",
+      "sizeBytes": 1871
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "1ff2b6899fd30ab65381b1bad98e81c5a4bfc921",
+      "upstreamPath": "src/shared/lighting-render.js",
+      "action": "imported",
+      "path": "src/shared/lighting-render.js",
+      "sizeBytes": 27086
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "0e14c857307546a55908b2e3c6bf10e55a38b0cd",
+      "upstreamPath": "src/shared/logo-runtime.js",
+      "action": "imported",
+      "path": "src/shared/logo-runtime.js",
+      "sizeBytes": 2628
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f085b098dfcb0568d445d2f013849852c1671fff",
+      "upstreamPath": "src/shared/lyrics-clock.js",
+      "action": "imported",
+      "path": "src/shared/lyrics-clock.js",
+      "sizeBytes": 5676
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "925e23605f3484215d484c122b7302540d77cdb9",
+      "upstreamPath": "src/shared/lyrics-sync.js",
+      "action": "imported",
+      "path": "src/shared/lyrics-sync.js",
+      "sizeBytes": 10985
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "376d764196470a63b6e7e104ddfb782dc6052991",
+      "upstreamPath": "src/shared/lyrics.js",
+      "action": "imported",
+      "path": "src/shared/lyrics.js",
+      "sizeBytes": 8269
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "cb53b454be407ffdc2d2a4e0f915eee66ef42b33",
+      "upstreamPath": "src/shared/mcp.js",
+      "action": "imported",
+      "path": "src/shared/mcp.js",
+      "sizeBytes": 137820
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "30ba4b44ad54d97465bf79cce865bc4924ffdefd",
+      "upstreamPath": "src/shared/media-url.js",
+      "action": "imported",
+      "path": "src/shared/media-url.js",
+      "sizeBytes": 2580
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "888829a59f24e1409da7434f79e96dd9b5761f5a",
+      "upstreamPath": "src/shared/milkdrop-audio.js",
+      "action": "imported",
+      "path": "src/shared/milkdrop-audio.js",
+      "sizeBytes": 30351
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5bb3cadfb59f688156784dc27ad3c2776e418f76",
+      "upstreamPath": "src/shared/milkdrop-cycle.js",
+      "action": "imported",
+      "path": "src/shared/milkdrop-cycle.js",
+      "sizeBytes": 26572
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ba28d07690acbba7d73cb7c00176f010b6e82f5c",
+      "upstreamPath": "src/shared/milkdrop-edit.js",
+      "action": "imported",
+      "path": "src/shared/milkdrop-edit.js",
+      "sizeBytes": 19940
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d6ab5868a50f272848f29097f5ad66a33800bd40",
+      "upstreamPath": "src/shared/milkdrop-generator.js",
+      "action": "imported",
+      "path": "src/shared/milkdrop-generator.js",
+      "sizeBytes": 47474
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "8963799d20a2ad44f6318125482dc301da52327b",
+      "upstreamPath": "src/shared/milkdrop-hlsl.js",
+      "action": "imported",
+      "path": "src/shared/milkdrop-hlsl.js",
+      "sizeBytes": 25825
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5fef6ca4e8e69359adcab75eb711d4ad1147084d",
+      "upstreamPath": "src/shared/milkdrop-library.js",
+      "action": "imported",
+      "path": "src/shared/milkdrop-library.js",
+      "sizeBytes": 12864
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "1c414b6b80ccc5862e3986438b40674eb293723e",
+      "upstreamPath": "src/shared/milkdrop-mashup.js",
+      "action": "imported",
+      "path": "src/shared/milkdrop-mashup.js",
+      "sizeBytes": 16550
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "fe52a03d4c1d31054f7304ae5122487d3a262895",
+      "upstreamPath": "src/shared/milkdrop-shader.js",
+      "action": "imported",
+      "path": "src/shared/milkdrop-shader.js",
+      "sizeBytes": 110596
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9a444acdbc9825d5e88869fbb74c01cbdadf5c4a",
+      "upstreamPath": "src/shared/milkdrop-sprites.js",
+      "action": "imported",
+      "path": "src/shared/milkdrop-sprites.js",
+      "sizeBytes": 21334
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "56a3c816443faaa155078a68c692a50df8bbaa38",
+      "upstreamPath": "src/shared/milkdrop.js",
+      "action": "imported",
+      "path": "src/shared/milkdrop.js",
+      "sizeBytes": 152191
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "05161666c3a2639a7d4515fb6348437c0e7a1098",
+      "upstreamPath": "src/shared/mode-catalog.js",
+      "action": "imported",
+      "path": "src/shared/mode-catalog.js",
+      "sizeBytes": 20135
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "446deaa20d2c07a143b964d843a10c3834fa57e2",
+      "upstreamPath": "src/shared/modulation.js",
+      "action": "imported",
+      "path": "src/shared/modulation.js",
+      "sizeBytes": 19234
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f0f166b06388b8d3658a451933d21bcde1c68b86",
+      "upstreamPath": "src/shared/nowplaying.js",
+      "action": "imported",
+      "path": "src/shared/nowplaying.js",
+      "sizeBytes": 10818
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "266b1c29b4749933d03500d20d6835b43d4df8c7",
+      "upstreamPath": "src/shared/onset.js",
+      "action": "imported",
+      "path": "src/shared/onset.js",
+      "sizeBytes": 7106
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "4f7783b09638a94170c7a7470c3650b16a59fd8d",
+      "upstreamPath": "src/shared/openrgb-protocol.js",
+      "action": "imported",
+      "path": "src/shared/openrgb-protocol.js",
+      "sizeBytes": 10756
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "48a0de4e7cafd1a1822659cb913fce78b5ab0f13",
+      "upstreamPath": "src/shared/osc-mdns.js",
+      "action": "imported",
+      "path": "src/shared/osc-mdns.js",
+      "sizeBytes": 4537
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "fef59aba51c13fed8be41537afbd6b7b80f46bdf",
+      "upstreamPath": "src/shared/osc-tree.js",
+      "action": "imported",
+      "path": "src/shared/osc-tree.js",
+      "sizeBytes": 19056
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "8e92d15eb2e90551d1938c9ad9e6be4d054dcb17",
+      "upstreamPath": "src/shared/presets-milkdrop.js",
+      "action": "imported",
+      "path": "src/shared/presets-milkdrop.js",
+      "sizeBytes": 21716
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5ffceea3a65e97c4f640e8f23d4669485c9cf1db",
+      "upstreamPath": "src/shared/presets-shaders.js",
+      "action": "imported",
+      "path": "src/shared/presets-shaders.js",
+      "sizeBytes": 34155
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ad2c3036b2f3c39fee71db2e85fdd9faa1d73adc",
+      "upstreamPath": "src/shared/presets.js",
+      "action": "imported",
+      "path": "src/shared/presets.js",
+      "sizeBytes": 25076
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9d58f1c173e65f3adcac68a125f66a5728905364",
+      "upstreamPath": "src/shared/recorder.js",
+      "action": "imported",
+      "path": "src/shared/recorder.js",
+      "sizeBytes": 5299
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "6e0b90ce29704942cd97fefdf015a1ac8acef082",
+      "upstreamPath": "src/shared/shared-texture.js",
+      "action": "imported",
+      "path": "src/shared/shared-texture.js",
+      "sizeBytes": 4079
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "40484cbe318593c1b977b9822844287cb9411f84",
+      "upstreamPath": "src/shared/showclock.js",
+      "action": "imported",
+      "path": "src/shared/showclock.js",
+      "sizeBytes": 3356
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "94231604ce4d1bda5a0ff6e79231ba1b687b4f4c",
+      "upstreamPath": "src/shared/solids.js",
+      "action": "imported",
+      "path": "src/shared/solids.js",
+      "sizeBytes": 18259
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "65b9e6f133aeddc03e4f515898e892bd44540153",
+      "upstreamPath": "src/shared/spectrum.js",
+      "action": "imported",
+      "path": "src/shared/spectrum.js",
+      "sizeBytes": 12957
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "11b6feca932f6b53b72bb74fa83d4d2748d42eca",
+      "upstreamPath": "src/shared/stereo-bands.js",
+      "action": "imported",
+      "path": "src/shared/stereo-bands.js",
+      "sizeBytes": 8160
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "993d19d37ace70d746bdb8bd40554b04c4d77c55",
+      "upstreamPath": "src/shared/templates.js",
+      "action": "imported",
+      "path": "src/shared/templates.js",
+      "sizeBytes": 48883
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "6d2b67529e8acf4bd213d6e7a249545abd9942da",
+      "upstreamPath": "src/shared/tempo.js",
+      "action": "imported",
+      "path": "src/shared/tempo.js",
+      "sizeBytes": 8594
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "6f7f564b0762d93b28542e170157eed723ec34f5",
+      "upstreamPath": "src/shared/timeline-edit.js",
+      "action": "imported",
+      "path": "src/shared/timeline-edit.js",
+      "sizeBytes": 14121
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9dd4f48071105c77cbe70ab2f6d924a06770a928",
+      "upstreamPath": "src/shared/timeline.js",
+      "action": "imported",
+      "path": "src/shared/timeline.js",
+      "sizeBytes": 21651
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "958b5afc9492ed0d9910a2e4fcf027922ea93fe1",
+      "upstreamPath": "src/shared/transition.js",
+      "action": "imported",
+      "path": "src/shared/transition.js",
+      "sizeBytes": 20174
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "51298ebc56319b1e05a93659b13458972ddc0ae5",
+      "upstreamPath": "src/shared/warp.js",
+      "action": "imported",
+      "path": "src/shared/warp.js",
+      "sizeBytes": 10740
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "1dcdfc0f11d3065b571750d294a33d600b6dbfb0",
+      "upstreamPath": "src/thumbs/index.html",
+      "action": "imported",
+      "path": "src/thumbs/index.html",
+      "sizeBytes": 1232
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f075daae1da5cbeac4c530dc304e8cc1ef8daa06",
+      "upstreamPath": "src/thumbs/thumbs.js",
+      "action": "imported",
+      "path": "src/thumbs/thumbs.js",
+      "sizeBytes": 5334
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b1333c121e8708b9c653196078d16d1632196804",
+      "upstreamPath": "src/visualizer/audio.js",
+      "action": "imported",
+      "path": "src/visualizer/audio.js",
+      "sizeBytes": 10189
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f55b5798cda148ab141010e3c3597f7861ec515a",
+      "upstreamPath": "src/visualizer/gif-player.js",
+      "action": "imported",
+      "path": "src/visualizer/gif-player.js",
+      "sizeBytes": 3914
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "52c6b0b7061bef196ecfb256c877665303e6195e",
+      "upstreamPath": "src/visualizer/index.html",
+      "action": "imported",
+      "path": "src/visualizer/index.html",
+      "sizeBytes": 4522
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d749e373ae6fc04cb80a118cd39c0bc161afda9c",
+      "upstreamPath": "src/visualizer/layers.js",
+      "action": "imported",
+      "path": "src/visualizer/layers.js",
+      "sizeBytes": 101116
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "7e3b068da33f59717050e5c83760f5ff43100b1e",
+      "upstreamPath": "src/visualizer/mapper.js",
+      "action": "imported",
+      "path": "src/visualizer/mapper.js",
+      "sizeBytes": 15423
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b09dab6308908d30efe4db853906159f9fd2eb97",
+      "upstreamPath": "src/visualizer/modes/backgrounds-extra.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/backgrounds-extra.js",
+      "sizeBytes": 16507
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "8df0c49053059c66572294ff8e06372f578c44a1",
+      "upstreamPath": "src/visualizer/modes/backgrounds-gen.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/backgrounds-gen.js",
+      "sizeBytes": 30534
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "70499e1767ed9bc9cbbcad8641a9d5d56bbb0fa9",
+      "upstreamPath": "src/visualizer/modes/backgrounds-gen2.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/backgrounds-gen2.js",
+      "sizeBytes": 36037
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "fb8633cc393f0bade045824689e80102b59d1452",
+      "upstreamPath": "src/visualizer/modes/backgrounds.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/backgrounds.js",
+      "sizeBytes": 24871
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "87e8c566b515f00e9f4320fbf24cc6833748e60f",
+      "upstreamPath": "src/visualizer/modes/bars.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/bars.js",
+      "sizeBytes": 5121
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ad30f5963a98693c625fb1f38b05a0305ffd9ba1",
+      "upstreamPath": "src/visualizer/modes/blocks.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/blocks.js",
+      "sizeBytes": 4179
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "aaeb3c4de5f80dbdb472a6dcb5c01029eea5f6ab",
+      "upstreamPath": "src/visualizer/modes/centerbars.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/centerbars.js",
+      "sizeBytes": 2801
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "db59ba6f7eab539c65b0b504497b1d6a2b3b3103",
+      "upstreamPath": "src/visualizer/modes/circular.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/circular.js",
+      "sizeBytes": 3102
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "4d773686439827e12f845805325013c5c9a68627",
+      "upstreamPath": "src/visualizer/modes/dots.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/dots.js",
+      "sizeBytes": 2968
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "0ab93e0030d1b8a06493b8b0b2e42b5bb4047ddf",
+      "upstreamPath": "src/visualizer/modes/extras.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/extras.js",
+      "sizeBytes": 39582
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "15b577c853d06f43f7b90c9fd2a494fed20e86a6",
+      "upstreamPath": "src/visualizer/modes/generative.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/generative.js",
+      "sizeBytes": 50477
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d043cce470b65c405f990dc54c75b01075e24ceb",
+      "upstreamPath": "src/visualizer/modes/generative2.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/generative2.js",
+      "sizeBytes": 47921
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "6204fb5f281beeeabb2162aa0fb7ea8b97074eb8",
+      "upstreamPath": "src/visualizer/modes/geometry3d.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/geometry3d.js",
+      "sizeBytes": 21303
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d9621e646c18d4764366b51c200408039ebfbfad",
+      "upstreamPath": "src/visualizer/modes/glow.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/glow.js",
+      "sizeBytes": 2646
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "97cdedbdcdbc07a2a129fb03c113e518898c8fe0",
+      "upstreamPath": "src/visualizer/modes/gradient.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/gradient.js",
+      "sizeBytes": 12584
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b7d2710a8983c2e44e3bccf05654c2e2ef1964fa",
+      "upstreamPath": "src/visualizer/modes/media.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/media.js",
+      "sizeBytes": 20897
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "0740a4766e784c07b70bd9b0bf38a1c47379410c",
+      "upstreamPath": "src/visualizer/modes/milkdrop.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/milkdrop.js",
+      "sizeBytes": 305265
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e7ea00c452d915eea2b1fb83bbd281910e6a0cbb",
+      "upstreamPath": "src/visualizer/modes/nowplaying.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/nowplaying.js",
+      "sizeBytes": 23154
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "454163834a74de6c378bee5d35d04b073a1ad95e",
+      "upstreamPath": "src/visualizer/modes/orb.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/orb.js",
+      "sizeBytes": 5093
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5e4e03e14ecc2b496ef25205e3a8db1eb492c69b",
+      "upstreamPath": "src/visualizer/modes/particles.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/particles.js",
+      "sizeBytes": 4291
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "4eb81b81926b4364c8704f4e52dcc892bcee8b68",
+      "upstreamPath": "src/visualizer/modes/radialwave.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/radialwave.js",
+      "sizeBytes": 3829
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "3351381b2963ddbf2d447b98bb4c062bfa9e68d4",
+      "upstreamPath": "src/visualizer/modes/ribbon.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/ribbon.js",
+      "sizeBytes": 3561
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "fdfd5c84b3979dd30432945e730b17862006f769",
+      "upstreamPath": "src/visualizer/modes/round-image.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/round-image.js",
+      "sizeBytes": 8630
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "39b0bada55e3d4779ee0c7083a8fcac87d6ca37c",
+      "upstreamPath": "src/visualizer/modes/shaderhost.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/shaderhost.js",
+      "sizeBytes": 27103
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "90102c03db6715f43aa30bbd640fcfdf3247ef3d",
+      "upstreamPath": "src/visualizer/modes/spectrogram.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/spectrogram.js",
+      "sizeBytes": 3549
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "504ccda89e0df61ddc4a6b2572dd58089b1aa9a4",
+      "upstreamPath": "src/visualizer/modes/sprites.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/sprites.js",
+      "sizeBytes": 9784
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b40f3ebd9413f19c78a01ea2266b3a1e8b0e5b78",
+      "upstreamPath": "src/visualizer/modes/starburst.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/starburst.js",
+      "sizeBytes": 3542
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "8d501ecd34b5125b0cd57e5438265cbeeaeec7b0",
+      "upstreamPath": "src/visualizer/modes/terrain.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/terrain.js",
+      "sizeBytes": 3582
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "47378d71641022dc1edbe61c5f97f7cdbc10d520",
+      "upstreamPath": "src/visualizer/modes/text.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/text.js",
+      "sizeBytes": 19547
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "7cf45538d78a0dd18d9580e254f659d0099f470c",
+      "upstreamPath": "src/visualizer/modes/tunnel.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/tunnel.js",
+      "sizeBytes": 4326
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "53fce48c161b57b68b7da9ede6d44bea71a09620",
+      "upstreamPath": "src/visualizer/modes/wave.js",
+      "action": "imported",
+      "path": "src/visualizer/modes/wave.js",
+      "sizeBytes": 3607
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "36d883a89cdfc8c5e0910aea1386a9a4e3ac0885",
+      "upstreamPath": "src/visualizer/postfx-extra.js",
+      "action": "imported",
+      "path": "src/visualizer/postfx-extra.js",
+      "sizeBytes": 21407
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "cd8ddb9654f85961cc029d6b456669ca58e5e064",
+      "upstreamPath": "src/visualizer/postfx.js",
+      "action": "imported",
+      "path": "src/visualizer/postfx.js",
+      "sizeBytes": 28446
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5130bad489ffa681d61dffba89afa575af650178",
+      "upstreamPath": "src/visualizer/visualizer.css",
+      "action": "imported",
+      "path": "src/visualizer/visualizer.css",
+      "sizeBytes": 5146
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "dab3781884957fd253923c2e1c9f2bccf7c15013",
+      "upstreamPath": "src/visualizer/visualizer.js",
+      "action": "imported",
+      "path": "src/visualizer/visualizer.js",
+      "sizeBytes": 39398
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "94fdf04dac35ae2d4514862051310157e176ff01",
+      "upstreamPath": "src/web/overlay-diag.js",
+      "action": "imported",
+      "path": "src/web/overlay-diag.js",
+      "sizeBytes": 12669
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "492b4c399082b76eada10abdcb2ccb6950dc7e73",
+      "upstreamPath": "src/web/overlay.html",
+      "action": "imported",
+      "path": "src/web/overlay.html",
+      "sizeBytes": 7283
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "75c2f0724f9be48514ef56841ad960a3af67cdc3",
+      "upstreamPath": "src/web/remote.html",
+      "action": "imported",
+      "path": "src/web/remote.html",
+      "sizeBytes": 10134
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b826ea4569985a99b727bb4c4a3e5971f6b8ed4b",
+      "upstreamPath": "src/web/remote.js",
+      "action": "imported",
+      "path": "src/web/remote.js",
+      "sizeBytes": 14835
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "42a078dad37198d0049964db204025a906e23841",
+      "upstreamPath": "src/web/web-shim.js",
+      "action": "imported",
+      "path": "src/web/web-shim.js",
+      "sizeBytes": 15970
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e5254c6521022c4b7e3cc6756ad815b9c50b8715",
+      "upstreamPath": "tests/adaptive-theme.test.js",
+      "action": "imported",
+      "path": "tests/adaptive-theme.test.js",
+      "sizeBytes": 16465
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b1f5434dde267acbdacafc57fe98290273a949a5",
+      "upstreamPath": "tests/admin-columns.test.js",
+      "action": "imported",
+      "path": "tests/admin-columns.test.js",
+      "sizeBytes": 5925
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "2c02892ea55a7e2ae515f64546de7af1762c0886",
+      "upstreamPath": "tests/admin-sections-scroll.test.js",
+      "action": "imported",
+      "path": "tests/admin-sections-scroll.test.js",
+      "sizeBytes": 19158
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "c8963ae4c82585dac81cdf1ff558001448fea358",
+      "upstreamPath": "tests/admin-templates-reset.test.js",
+      "action": "imported",
+      "path": "tests/admin-templates-reset.test.js",
+      "sizeBytes": 1626
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ac46869b16943b7a75c289028d2ce7b37d754504",
+      "upstreamPath": "tests/analysis.test.js",
+      "action": "imported",
+      "path": "tests/analysis.test.js",
+      "sizeBytes": 21398
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "1bc1975f7b81cd08c75c3055131a3401f3f5f590",
+      "upstreamPath": "tests/app-audio.test.js",
+      "action": "imported",
+      "path": "tests/app-audio.test.js",
+      "sizeBytes": 12937
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "87fd2b01e45940c3284fcf95816535cdf9a12adb",
+      "upstreamPath": "tests/appimage-update-info.test.js",
+      "action": "imported",
+      "path": "tests/appimage-update-info.test.js",
+      "sizeBytes": 2555
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "1cf59de0cdd8d975494c5d5b45f97ddc03ad1594",
+      "upstreamPath": "tests/aspect-i18n.test.js",
+      "action": "imported",
+      "path": "tests/aspect-i18n.test.js",
+      "sizeBytes": 7269
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d2667c26214db33d328c29ccdafae99732b1395f",
+      "upstreamPath": "tests/aspect.test.js",
+      "action": "imported",
+      "path": "tests/aspect.test.js",
+      "sizeBytes": 12610
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "fdd78f066f310f6b5ea758aa06095d2e6cfb7b65",
+      "upstreamPath": "tests/audio-devices.test.js",
+      "action": "imported",
+      "path": "tests/audio-devices.test.js",
+      "sizeBytes": 5915
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "42a8908ba5690a695ee7071208c4bfe636adf6cf",
+      "upstreamPath": "tests/audio-stereo.test.js",
+      "action": "imported",
+      "path": "tests/audio-stereo.test.js",
+      "sizeBytes": 17757
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "dd1815465f4307e46a322f82d3bf7765c5735eb6",
+      "upstreamPath": "tests/audio-tags.test.js",
+      "action": "imported",
+      "path": "tests/audio-tags.test.js",
+      "sizeBytes": 2518
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "efe0087c4ea2b4509f20503fe38978754666afbe",
+      "upstreamPath": "tests/audit-695.test.js",
+      "action": "imported",
+      "path": "tests/audit-695.test.js",
+      "sizeBytes": 4619
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9d87ed4eda17e1cce03b0c81f952c70fb07c438d",
+      "upstreamPath": "tests/automation-hardware.test.js",
+      "action": "imported",
+      "path": "tests/automation-hardware.test.js",
+      "sizeBytes": 4248
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "db32ad452b92041779bd09ddadc9e20a1c672e9b",
+      "upstreamPath": "tests/autovj-backgrounds.test.js",
+      "action": "imported",
+      "path": "tests/autovj-backgrounds.test.js",
+      "sizeBytes": 10466
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "901639ecb10eebc898131faa1de17e66a9d67096",
+      "upstreamPath": "tests/autovj-custom.test.js",
+      "action": "imported",
+      "path": "tests/autovj-custom.test.js",
+      "sizeBytes": 6586
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "18bbfa2616edb2bb06c3413b0f8bed6588d6d992",
+      "upstreamPath": "tests/autovj.test.js",
+      "action": "imported",
+      "path": "tests/autovj.test.js",
+      "sizeBytes": 16123
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "c951b3d89b9468930fed327b04925c1d0c078d71",
+      "upstreamPath": "tests/background-color-mode.test.js",
+      "action": "imported",
+      "path": "tests/background-color-mode.test.js",
+      "sizeBytes": 9055
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "220f1cd66a1fd7e8a3858381079f5b3af46ab248",
+      "upstreamPath": "tests/bench-lib.test.js",
+      "action": "imported",
+      "path": "tests/bench-lib.test.js",
+      "sizeBytes": 4613
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "c9f0c27dda63506dec374bbede0889331c9ca0c1",
+      "upstreamPath": "tests/cam-relay-idle.test.js",
+      "action": "imported",
+      "path": "tests/cam-relay-idle.test.js",
+      "sizeBytes": 2765
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "39feea4d4564f5cdb69cf775e9946c744752ba2b",
+      "upstreamPath": "tests/capture-restart.test.js",
+      "action": "imported",
+      "path": "tests/capture-restart.test.js",
+      "sizeBytes": 7895
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9041b56de81ac3ccad20df5e8225c1c119b65cc5",
+      "upstreamPath": "tests/card-templates.test.js",
+      "action": "imported",
+      "path": "tests/card-templates.test.js",
+      "sizeBytes": 7587
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "084b8359c4ac68e2fcc3ccd94e2ea1add729e062",
+      "upstreamPath": "tests/clipdeck-cd2.test.js",
+      "action": "imported",
+      "path": "tests/clipdeck-cd2.test.js",
+      "sizeBytes": 11625
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "3f43873cc3268bee1db23affe3e345c52ce22bcc",
+      "upstreamPath": "tests/clipdeck-grid.test.js",
+      "action": "imported",
+      "path": "tests/clipdeck-grid.test.js",
+      "sizeBytes": 10669
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9f1ca7e737b7700ead7300361611f608a4bb1828",
+      "upstreamPath": "tests/clipdeck-media.test.js",
+      "action": "imported",
+      "path": "tests/clipdeck-media.test.js",
+      "sizeBytes": 10902
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "50208b3856e00d6a5ffb4f1669051b3f83f9fb1d",
+      "upstreamPath": "tests/clipdeck.test.js",
+      "action": "imported",
+      "path": "tests/clipdeck.test.js",
+      "sizeBytes": 18518
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9719f91440856a9fe4b140fbfa961f411f0f8fe1",
+      "upstreamPath": "tests/color-links.test.js",
+      "action": "imported",
+      "path": "tests/color-links.test.js",
+      "sizeBytes": 3583
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "519d5afee1f3c455e3a347254e3df89e3a2f97fe",
+      "upstreamPath": "tests/config-patch.test.js",
+      "action": "imported",
+      "path": "tests/config-patch.test.js",
+      "sizeBytes": 7425
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "340bfad6063cf3742924bbba20cd30bda88a5640",
+      "upstreamPath": "tests/config.test.js",
+      "action": "imported",
+      "path": "tests/config.test.js",
+      "sizeBytes": 13321
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "220c8728e366e2cce771fe4ef0b9759e9ee8e922",
+      "upstreamPath": "tests/context-loss-surfaces.test.js",
+      "action": "imported",
+      "path": "tests/context-loss-surfaces.test.js",
+      "sizeBytes": 6832
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "8bebc81bb5061019bd014a637cc6024168d1906f",
+      "upstreamPath": "tests/copyright-headers.test.js",
+      "action": "imported",
+      "path": "tests/copyright-headers.test.js",
+      "sizeBytes": 2199
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "324b0c37a4b1f91bf24948e9425b41df7689b9d2",
+      "upstreamPath": "tests/demo-audio.test.js",
+      "action": "imported",
+      "path": "tests/demo-audio.test.js",
+      "sizeBytes": 14199
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e15dcf2ba3ce47fad387548915f01e13b1b882f2",
+      "upstreamPath": "tests/display-match.test.js",
+      "action": "imported",
+      "path": "tests/display-match.test.js",
+      "sizeBytes": 4830
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "bac338d53db1cbf75406d34393aff071140453ab",
+      "upstreamPath": "tests/display-selection.test.js",
+      "action": "imported",
+      "path": "tests/display-selection.test.js",
+      "sizeBytes": 2180
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ab37cd3b4fe42ac8e0db60d4cb2bb0071f46a842",
+      "upstreamPath": "tests/drum-hits.test.js",
+      "action": "imported",
+      "path": "tests/drum-hits.test.js",
+      "sizeBytes": 1851
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "157e1d00b30a87814c1e5bb507758edaf8c09b08",
+      "upstreamPath": "tests/dynamic-theme-preview-update.test.js",
+      "action": "imported",
+      "path": "tests/dynamic-theme-preview-update.test.js",
+      "sizeBytes": 6195
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "c05a0ef3603a20dc68045a13cba93cf6ea506ec8",
+      "upstreamPath": "tests/export-quit.test.js",
+      "action": "imported",
+      "path": "tests/export-quit.test.js",
+      "sizeBytes": 3383
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5f627a3bad3e722059dd0e4617f860f98698b166",
+      "upstreamPath": "tests/external-review-v2.test.js",
+      "action": "imported",
+      "path": "tests/external-review-v2.test.js",
+      "sizeBytes": 20338
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "1948131990932f6f70367b7b3e752ab00d209c97",
+      "upstreamPath": "tests/external-review-v3.test.js",
+      "action": "imported",
+      "path": "tests/external-review-v3.test.js",
+      "sizeBytes": 15838
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ccfcc4a9ee3e230512bcd1b6ab70091d26f2afe9",
+      "upstreamPath": "tests/external-review-v4.test.js",
+      "action": "imported",
+      "path": "tests/external-review-v4.test.js",
+      "sizeBytes": 7291
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "0ff04f646c915b4c38cdc98767e7a4a2b3e2dac8",
+      "upstreamPath": "tests/external-review.test.js",
+      "action": "imported",
+      "path": "tests/external-review.test.js",
+      "sizeBytes": 40622
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "6806863337912f87c31754a964e6a08906b8ea4c",
+      "upstreamPath": "tests/fault-guard.test.js",
+      "action": "imported",
+      "path": "tests/fault-guard.test.js",
+      "sizeBytes": 4160
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "0e6c1cefa06555280cb844329b77402da6ac1d0b",
+      "upstreamPath": "tests/fixtures-lighting.json",
+      "action": "imported",
+      "path": "tests/fixtures-lighting.json",
+      "sizeBytes": 5629
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "0aec492e9861cc700cc701f32377b016a39bdc9b",
+      "upstreamPath": "tests/fixtures/release-latest.json",
+      "action": "imported",
+      "path": "tests/fixtures/release-latest.json",
+      "sizeBytes": 3863
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "248bb47364011a4579be2e89ddea69b6905f9f6d",
+      "upstreamPath": "tests/floating-pip-ui.test.js",
+      "action": "imported",
+      "path": "tests/floating-pip-ui.test.js",
+      "sizeBytes": 2950
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e2c87de44af104dc1f455f00aa82e9a9e7f0cc70",
+      "upstreamPath": "tests/formulas-health.test.js",
+      "action": "imported",
+      "path": "tests/formulas-health.test.js",
+      "sizeBytes": 8156
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e55a7702a0f2837ed32e3c62b258cb1ef89eddb5",
+      "upstreamPath": "tests/formulas.test.js",
+      "action": "imported",
+      "path": "tests/formulas.test.js",
+      "sizeBytes": 13408
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "99d1aeeeb1501bb9799b71931fa7baa34c23736b",
+      "upstreamPath": "tests/general-check.test.js",
+      "action": "imported",
+      "path": "tests/general-check.test.js",
+      "sizeBytes": 7981
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "74018e006612b00cd5dd419b1c95aec19746c92c",
+      "upstreamPath": "tests/gif-anim.test.js",
+      "action": "imported",
+      "path": "tests/gif-anim.test.js",
+      "sizeBytes": 2109
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f35cbc955217c7d5bb7993f2d5baa01024c10d7a",
+      "upstreamPath": "tests/hardening-pre-315.test.js",
+      "action": "imported",
+      "path": "tests/hardening-pre-315.test.js",
+      "sizeBytes": 6389
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "565f906d591722c8dc553e75d5c7eb3c45f47eeb",
+      "upstreamPath": "tests/helpers/openrgb-server.js",
+      "action": "imported",
+      "path": "tests/helpers/openrgb-server.js",
+      "sizeBytes": 5756
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d33a130c96fc25824e4da85a890d43f394d19f5d",
+      "upstreamPath": "tests/i18n-main-messages.test.js",
+      "action": "imported",
+      "path": "tests/i18n-main-messages.test.js",
+      "sizeBytes": 3680
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "11e29f726927941604f915a134003b9ef504e8c6",
+      "upstreamPath": "tests/i18n.test.js",
+      "action": "imported",
+      "path": "tests/i18n.test.js",
+      "sizeBytes": 14287
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b84deb031e19a17991a26edd0df5dd925914239a",
+      "upstreamPath": "tests/id-collision.test.js",
+      "action": "imported",
+      "path": "tests/id-collision.test.js",
+      "sizeBytes": 2746
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ab4b4ccf9e62e3cfaa187b8df657c4269f9ec299",
+      "upstreamPath": "tests/import-fuzz.test.js",
+      "action": "imported",
+      "path": "tests/import-fuzz.test.js",
+      "sizeBytes": 8106
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "69240dfb87bb5c9cbb1f32fc16589d59d9876dff",
+      "upstreamPath": "tests/instances-wiring.test.js",
+      "action": "imported",
+      "path": "tests/instances-wiring.test.js",
+      "sizeBytes": 10525
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "801484329994023080f93e22743f8113a8639ecd",
+      "upstreamPath": "tests/instances.test.js",
+      "action": "imported",
+      "path": "tests/instances.test.js",
+      "sizeBytes": 7821
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "dff92cd5ae5296756ba543ccdba74804de913366",
+      "upstreamPath": "tests/keep-awake.test.js",
+      "action": "imported",
+      "path": "tests/keep-awake.test.js",
+      "sizeBytes": 4722
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "34d97c271d92c397072756b53254b582ac12673f",
+      "upstreamPath": "tests/layer-cover.test.js",
+      "action": "imported",
+      "path": "tests/layer-cover.test.js",
+      "sizeBytes": 7281
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f4f5e1bef063e6d6e76f77e96aa789cbfc271f33",
+      "upstreamPath": "tests/layer-draw-error.test.js",
+      "action": "imported",
+      "path": "tests/layer-draw-error.test.js",
+      "sizeBytes": 5381
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "4f2764f0babe6ff1873392fce0b0e87fb5b58749",
+      "upstreamPath": "tests/layer-fx-alpha.test.js",
+      "action": "imported",
+      "path": "tests/layer-fx-alpha.test.js",
+      "sizeBytes": 2980
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "798516a3a1b9a93935aa3db364ad07e792a750c3",
+      "upstreamPath": "tests/layers-config-cost.test.js",
+      "action": "imported",
+      "path": "tests/layers-config-cost.test.js",
+      "sizeBytes": 7741
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f484ac2525eb8459c810cd6a9a39579f0aeb2730",
+      "upstreamPath": "tests/layers-panel-ui.test.js",
+      "action": "imported",
+      "path": "tests/layers-panel-ui.test.js",
+      "sizeBytes": 35399
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "2dcbaf8c1fd816efa6ef3c69da0bffe217bbd653",
+      "upstreamPath": "tests/layers-transition.test.js",
+      "action": "imported",
+      "path": "tests/layers-transition.test.js",
+      "sizeBytes": 7384
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "1b49ce9327516fbba3b2e8c17d065acba034d9fb",
+      "upstreamPath": "tests/layers-webgl-fallback.test.js",
+      "action": "imported",
+      "path": "tests/layers-webgl-fallback.test.js",
+      "sizeBytes": 10529
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e0f56a7532091dba670cc3032b367461d66182ff",
+      "upstreamPath": "tests/layers.test.js",
+      "action": "imported",
+      "path": "tests/layers.test.js",
+      "sizeBytes": 21879
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "3f8c808b926a3b38c1bac21d137046d394f7d342",
+      "upstreamPath": "tests/library-duplicates.test.js",
+      "action": "imported",
+      "path": "tests/library-duplicates.test.js",
+      "sizeBytes": 5139
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e1f7f078f849af41b03ce2aa2deb24e8192a3856",
+      "upstreamPath": "tests/lighting-general-panel.test.js",
+      "action": "imported",
+      "path": "tests/lighting-general-panel.test.js",
+      "sizeBytes": 4973
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "692293119963d2478ea46c9b5b3fea10f2f54141",
+      "upstreamPath": "tests/lighting-render.test.js",
+      "action": "imported",
+      "path": "tests/lighting-render.test.js",
+      "sizeBytes": 5388
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "c11eb280db8dff74f0baf3f4fdfe13c035861df2",
+      "upstreamPath": "tests/live-refresh.test.js",
+      "action": "imported",
+      "path": "tests/live-refresh.test.js",
+      "sizeBytes": 5506
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "cabcba1224d00af1b3250532273c41de037735b0",
+      "upstreamPath": "tests/logo-lib-ui.test.js",
+      "action": "imported",
+      "path": "tests/logo-lib-ui.test.js",
+      "sizeBytes": 5241
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5425bc523a288694d8420c65608ebb5a8f23e821",
+      "upstreamPath": "tests/logo-library.test.js",
+      "action": "imported",
+      "path": "tests/logo-library.test.js",
+      "sizeBytes": 4338
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "37da119257d50d4bce066aeb898b24da2934adc0",
+      "upstreamPath": "tests/lyrics-clock.test.js",
+      "action": "imported",
+      "path": "tests/lyrics-clock.test.js",
+      "sizeBytes": 7341
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "6c1037f92fb47b0185b961a2359b7e85e803ff0d",
+      "upstreamPath": "tests/lyrics-library.test.js",
+      "action": "imported",
+      "path": "tests/lyrics-library.test.js",
+      "sizeBytes": 4279
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "09d10ea61929b57c2174bed160feaf933390a91a",
+      "upstreamPath": "tests/lyrics-sync.test.js",
+      "action": "imported",
+      "path": "tests/lyrics-sync.test.js",
+      "sizeBytes": 10149
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "2153725b2b120a1dfdc370fd7f6854fcf37cdab3",
+      "upstreamPath": "tests/lyrics.test.js",
+      "action": "imported",
+      "path": "tests/lyrics.test.js",
+      "sizeBytes": 9859
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "23e063b2722bcd6bb757bab957d4c49b78332465",
+      "upstreamPath": "tests/mcp-config-validation.test.js",
+      "action": "imported",
+      "path": "tests/mcp-config-validation.test.js",
+      "sizeBytes": 5205
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "62104ac51cfe496d509ab99a64da75a2f53d1d89",
+      "upstreamPath": "tests/mcp-coverage.test.js",
+      "action": "imported",
+      "path": "tests/mcp-coverage.test.js",
+      "sizeBytes": 12071
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "824ba420dd25b7dea6ce6140bc69fe7cf22fb832",
+      "upstreamPath": "tests/mcp-modes.test.js",
+      "action": "imported",
+      "path": "tests/mcp-modes.test.js",
+      "sizeBytes": 12439
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "a2b3c8da08b7a6632f00944d6ff88f43d9924f7f",
+      "upstreamPath": "tests/media-file.test.js",
+      "action": "imported",
+      "path": "tests/media-file.test.js",
+      "sizeBytes": 4793
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "0e817bbb52723ee765005d4e18a8960d2e7b361b",
+      "upstreamPath": "tests/media-layers.test.js",
+      "action": "imported",
+      "path": "tests/media-layers.test.js",
+      "sizeBytes": 3851
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "05306049e3c4fcf12dcdbbc18336b39aa208b0db",
+      "upstreamPath": "tests/media-session.test.js",
+      "action": "imported",
+      "path": "tests/media-session.test.js",
+      "sizeBytes": 5658
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "74987ee8cc4265314e7d94e93008dee1f5a4cc1c",
+      "upstreamPath": "tests/media-url.test.js",
+      "action": "imported",
+      "path": "tests/media-url.test.js",
+      "sizeBytes": 2641
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ffdb006bd1cc0f42d6d60f6b449b13687bb6f31e",
+      "upstreamPath": "tests/milkdrop-aa-line.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-aa-line.test.js",
+      "sizeBytes": 10721
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "50aa62ea6f9c583f37b82e5ea370aa887516e41a",
+      "upstreamPath": "tests/milkdrop-aspect.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-aspect.test.js",
+      "sizeBytes": 5027
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "267de04333504fb660d6a9672a8675854cf8bb73",
+      "upstreamPath": "tests/milkdrop-audio.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-audio.test.js",
+      "sizeBytes": 4923
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "a49bfdf8aef0313921da2babf4d5fd4cb3976af4",
+      "upstreamPath": "tests/milkdrop-axis.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-axis.test.js",
+      "sizeBytes": 7700
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "8667bc1c701598600a0bed6b1bdb62266bbb982f",
+      "upstreamPath": "tests/milkdrop-bands.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-bands.test.js",
+      "sizeBytes": 14499
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "8e079e46c0794ca1ecaa3754aac799d488080acb",
+      "upstreamPath": "tests/milkdrop-bars.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-bars.test.js",
+      "sizeBytes": 11289
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5bf9aa23dff1c41eb70e91f1545cab8addf68138",
+      "upstreamPath": "tests/milkdrop-blend.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-blend.test.js",
+      "sizeBytes": 13897
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "274c600953c31516f7de705655300117ad3338d8",
+      "upstreamPath": "tests/milkdrop-block-reset.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-block-reset.test.js",
+      "sizeBytes": 9288
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d58f3ee5955f2cf34a0c87709361e68efd42c7fd",
+      "upstreamPath": "tests/milkdrop-blur-edge.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-blur-edge.test.js",
+      "sizeBytes": 4545
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ccc88487646514552849b6e2583eb37d8c4b3cd3",
+      "upstreamPath": "tests/milkdrop-blur-levels.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-blur-levels.test.js",
+      "sizeBytes": 5810
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b8ffb5880aa263efde64a98dc2f4dbdd81e548ce",
+      "upstreamPath": "tests/milkdrop-blur-source.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-blur-source.test.js",
+      "sizeBytes": 4113
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "24373cb36b92ad1001428d25ce77e15dbfce207d",
+      "upstreamPath": "tests/milkdrop-border.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-border.test.js",
+      "sizeBytes": 6787
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "8e5839d99bdc474709fb37ac597734cbaf14bb3f",
+      "upstreamPath": "tests/milkdrop-buffer-format.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-buffer-format.test.js",
+      "sizeBytes": 7360
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "40e1239f9f2b6b2d092bce22818acd8d8b057580",
+      "upstreamPath": "tests/milkdrop-color-norm.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-color-norm.test.js",
+      "sizeBytes": 6794
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "801165616aa215f4bb3b114d27120779f6366f70",
+      "upstreamPath": "tests/milkdrop-compile-gaps.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-compile-gaps.test.js",
+      "sizeBytes": 17495
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f2e11e23988d7e063f03f9f93b292da211b8a47f",
+      "upstreamPath": "tests/milkdrop-context-loss.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-context-loss.test.js",
+      "sizeBytes": 13104
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "11c2b5703e7478044b3babffc72ecfea7dbac2e9",
+      "upstreamPath": "tests/milkdrop-control.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-control.test.js",
+      "sizeBytes": 8768
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9dc0b5b9605950e915d1a4807153ff7217b33273",
+      "upstreamPath": "tests/milkdrop-cycle.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-cycle.test.js",
+      "sizeBytes": 12248
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "79c7e87dc8c027afb3f41d728835e955150687e8",
+      "upstreamPath": "tests/milkdrop-dispose.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-dispose.test.js",
+      "sizeBytes": 5111
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "22df38d76e6c718d9b5fbd41ad1a2addce141d18",
+      "upstreamPath": "tests/milkdrop-edit.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-edit.test.js",
+      "sizeBytes": 9273
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e499c72e233a0be44097e22e08bcf83779d48ce8",
+      "upstreamPath": "tests/milkdrop-editor-panel.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-editor-panel.test.js",
+      "sizeBytes": 6892
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ffd6f1559f0794a7db56b081d2b4492e5a063919",
+      "upstreamPath": "tests/milkdrop-eq-fastpath.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-eq-fastpath.test.js",
+      "sizeBytes": 8101
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "a7ada87446279993db2b8711493f9333a4d4bebf",
+      "upstreamPath": "tests/milkdrop-fidelity-comp.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-fidelity-comp.test.js",
+      "sizeBytes": 28396
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "35d7a7866c073c71d77633c5e3d0eeb92132c1e6",
+      "upstreamPath": "tests/milkdrop-fidelity.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-fidelity.test.js",
+      "sizeBytes": 15828
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "4de551371388b18c4bb96aec2b89f6e0f993d949",
+      "upstreamPath": "tests/milkdrop-fixed-warp.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-fixed-warp.test.js",
+      "sizeBytes": 4567
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "39816b421922aed7c7e47983d0af9e07f5066f9c",
+      "upstreamPath": "tests/milkdrop-flash-limit.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-flash-limit.test.js",
+      "sizeBytes": 9263
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "06aa40d9d8420589d893750b34112ce9c25d7629",
+      "upstreamPath": "tests/milkdrop-frame-reset.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-frame-reset.test.js",
+      "sizeBytes": 4791
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d473cd4054f50c54c0fd7e11356aba5b2604d893",
+      "upstreamPath": "tests/milkdrop-gen-panel.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-gen-panel.test.js",
+      "sizeBytes": 12107
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ef9052145e4d79066a68b6f0644b83b783c30a6a",
+      "upstreamPath": "tests/milkdrop-generator.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-generator.test.js",
+      "sizeBytes": 26552
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "050594e574319270cafb2074bdfbfe0855001686",
+      "upstreamPath": "tests/milkdrop-hlsl.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-hlsl.test.js",
+      "sizeBytes": 5304
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "2d9efce361843a584012eee8d1994b192f130131",
+      "upstreamPath": "tests/milkdrop-hue-shader.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-hue-shader.test.js",
+      "sizeBytes": 9350
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e1ba8ed341ad3b1dd8eb3b59ec429cb48d3c4bed",
+      "upstreamPath": "tests/milkdrop-import.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-import.test.js",
+      "sizeBytes": 33971
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9fa9afd69c0b5cd9a91893ddd9de886a52bbf054",
+      "upstreamPath": "tests/milkdrop-library.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-library.test.js",
+      "sizeBytes": 33086
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f85e02fcc023564ad27d1674dda415e70f89a645",
+      "upstreamPath": "tests/milkdrop-lights.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-lights.test.js",
+      "sizeBytes": 15861
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "a4994481d3584286f9a325b5727919a49fd2c896",
+      "upstreamPath": "tests/milkdrop-line-passes.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-line-passes.test.js",
+      "sizeBytes": 5110
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "60732fa33e291542b7ac78e40652ad6d6f3e0ce8",
+      "upstreamPath": "tests/milkdrop-list-window.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-list-window.test.js",
+      "sizeBytes": 6109
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "57c4e3782f40fbd3dbc780df36a5895f4fd00432",
+      "upstreamPath": "tests/milkdrop-mashup-panel.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-mashup-panel.test.js",
+      "sizeBytes": 12822
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "31da878a1538771695111d8b7a0bbfc44e7f3f3b",
+      "upstreamPath": "tests/milkdrop-mashup.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-mashup.test.js",
+      "sizeBytes": 16846
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "6bc5e171774f2867a463c9b4da3132c5485246db",
+      "upstreamPath": "tests/milkdrop-md2-eel.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-md2-eel.test.js",
+      "sizeBytes": 19208
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ebb79b1b22724ac2681f6b8f6a591b03c93d8e92",
+      "upstreamPath": "tests/milkdrop-md2-frontend.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-md2-frontend.test.js",
+      "sizeBytes": 6989
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "37fe3615a29b59b9f1ac1b388539ee34f99b897f",
+      "upstreamPath": "tests/milkdrop-md2-read.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-md2-read.test.js",
+      "sizeBytes": 8322
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5d68dd06e7ced98569bef240b63222313ac3124b",
+      "upstreamPath": "tests/milkdrop-md2-scope.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-md2-scope.test.js",
+      "sizeBytes": 12817
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "1b3728eb8d4e4dcf247f8657dcdecfc8718356ef",
+      "upstreamPath": "tests/milkdrop-md3-double.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-md3-double.test.js",
+      "sizeBytes": 4657
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "cb5c2d38d313393cd89b00330e6b0fccb198bc9f",
+      "upstreamPath": "tests/milkdrop-md3.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-md3.test.js",
+      "sizeBytes": 11607
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9843afe4c166e43dc12b6b2e7b626fed4066a021",
+      "upstreamPath": "tests/milkdrop-monitor.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-monitor.test.js",
+      "sizeBytes": 5134
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9442c5a4e01e1809ff9f1dc7708c510414431c95",
+      "upstreamPath": "tests/milkdrop-motion-vectors.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-motion-vectors.test.js",
+      "sizeBytes": 6998
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "2f2bf0b862cf8a08d95bdac593f5e9fa253e6356",
+      "upstreamPath": "tests/milkdrop-motion.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-motion.test.js",
+      "sizeBytes": 3382
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9f52602d2f600b61c7b223befab846e268259330",
+      "upstreamPath": "tests/milkdrop-noise.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-noise.test.js",
+      "sizeBytes": 9252
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b3b7f50624c13f1fed7c16988eaa4fbfa62c8146",
+      "upstreamPath": "tests/milkdrop-orientation.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-orientation.test.js",
+      "sizeBytes": 4651
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "de88453d2c500156d8089d721f36fc75005e6120",
+      "upstreamPath": "tests/milkdrop-outline.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-outline.test.js",
+      "sizeBytes": 7191
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e634158ba58b9c4602ecc297ebe1bbe84c28d603",
+      "upstreamPath": "tests/milkdrop-panel.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-panel.test.js",
+      "sizeBytes": 6231
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "62157646a5709e1abab07eec39112d93e78176bb",
+      "upstreamPath": "tests/milkdrop-params.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-params.test.js",
+      "sizeBytes": 3876
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "610a61d723087ed03d0724f7235889a66fa4e1eb",
+      "upstreamPath": "tests/milkdrop-prefetch.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-prefetch.test.js",
+      "sizeBytes": 10176
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b7a645d7ef04c94bfb27f9fa439b195a9cab7618",
+      "upstreamPath": "tests/milkdrop-quality.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-quality.test.js",
+      "sizeBytes": 9970
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "4843c334ab383792bdbfb0c52b79ad4923463bed",
+      "upstreamPath": "tests/milkdrop-rating.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-rating.test.js",
+      "sizeBytes": 11369
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e3f66837fc8e23f8281ce1e4de6799e43251931f",
+      "upstreamPath": "tests/milkdrop-reduce-motion.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-reduce-motion.test.js",
+      "sizeBytes": 18066
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "7ac795ba08631854b3aa414399d787d3b9e62f72",
+      "upstreamPath": "tests/milkdrop-renderers.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-renderers.test.js",
+      "sizeBytes": 1632
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "17c524102fad419321ef564458c95116ec059646",
+      "upstreamPath": "tests/milkdrop-samplers.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-samplers.test.js",
+      "sizeBytes": 5664
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "8e5f7096d9b646f05d3826be5646d615770e8674",
+      "upstreamPath": "tests/milkdrop-scene-gate.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-scene-gate.test.js",
+      "sizeBytes": 685
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9afd7ae27d2692aaa0e90547ceb70b9f4e0d98b4",
+      "upstreamPath": "tests/milkdrop-scene-state.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-scene-state.test.js",
+      "sizeBytes": 3007
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d3c00e276c39f898b74e8e325c71d6b449ae5aa0",
+      "upstreamPath": "tests/milkdrop-screens.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-screens.test.js",
+      "sizeBytes": 11959
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "c86a402ef84b570856fa1c81217eef1661eaa216",
+      "upstreamPath": "tests/milkdrop-shader.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-shader.test.js",
+      "sizeBytes": 36349
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "cfadb2a6ddec93de5201b73d4f7303f691cbe3d7",
+      "upstreamPath": "tests/milkdrop-shape-texture.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-shape-texture.test.js",
+      "sizeBytes": 7919
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "3ea95aa7473860966b3370f9f059117d29a6c68c",
+      "upstreamPath": "tests/milkdrop-shapes.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-shapes.test.js",
+      "sizeBytes": 3234
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5e38ff8ad5044667a5288b08ff0e99d890ba24a9",
+      "upstreamPath": "tests/milkdrop-smooth-wave.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-smooth-wave.test.js",
+      "sizeBytes": 12664
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "4abef4e21e9b6cd9d1ed2d53fceb367ce9acb09d",
+      "upstreamPath": "tests/milkdrop-spectrum.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-spectrum.test.js",
+      "sizeBytes": 7775
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "224d4bb339ba12aed7d8a96d7be251ad2b4b4bcb",
+      "upstreamPath": "tests/milkdrop-sprite-files.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-sprite-files.test.js",
+      "sizeBytes": 4822
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e338bae98decc9a3a1a6c953ceb2c44f4308517c",
+      "upstreamPath": "tests/milkdrop-sprites-engine.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-sprites-engine.test.js",
+      "sizeBytes": 11645
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f0b5ed8f3c016fd097dbc4fabfb934ab8a1e328d",
+      "upstreamPath": "tests/milkdrop-sprites-wiring.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-sprites-wiring.test.js",
+      "sizeBytes": 6037
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "46a6f596fd0a91242c6b2d17e0d173ad13da2cb0",
+      "upstreamPath": "tests/milkdrop-sprites.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-sprites.test.js",
+      "sizeBytes": 16668
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "8217296cd9ee497e8c58e1c65243e47cb21afb93",
+      "upstreamPath": "tests/milkdrop-stars.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-stars.test.js",
+      "sizeBytes": 4583
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "84a6beeda5815c37876d855105b9c5f7ea75e4ac",
+      "upstreamPath": "tests/milkdrop-switch-async.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-switch-async.test.js",
+      "sizeBytes": 8964
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b6531466739d2d25eccd412cd18d679bfd7319ab",
+      "upstreamPath": "tests/milkdrop-texture-surfaces.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-texture-surfaces.test.js",
+      "sizeBytes": 20708
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "4267acb8e9f817fb02e4299339215e80cfa64f11",
+      "upstreamPath": "tests/milkdrop-textures.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-textures.test.js",
+      "sizeBytes": 7831
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "1e8277462a24e5ea1d80e3217b2258ad0b3e6ee2",
+      "upstreamPath": "tests/milkdrop-thumbs.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-thumbs.test.js",
+      "sizeBytes": 32908
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "76b6e79826acdb8d3fe06968ccf6992ab383140d",
+      "upstreamPath": "tests/milkdrop-time.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-time.test.js",
+      "sizeBytes": 3724
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e58255ace46cbebc13f7fde90f3f7706fbd8058d",
+      "upstreamPath": "tests/milkdrop-timing.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-timing.test.js",
+      "sizeBytes": 16181
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "70440497c1f60abd1b360938f48981d250ccef3a",
+      "upstreamPath": "tests/milkdrop-track-advance.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-track-advance.test.js",
+      "sizeBytes": 7405
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "4f218bec5fb963ac8258ff08fd565470234361bc",
+      "upstreamPath": "tests/milkdrop-vol.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-vol.test.js",
+      "sizeBytes": 5836
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "07c942b748ec1205c97759edce8e87a50c561879",
+      "upstreamPath": "tests/milkdrop-warp.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-warp.test.js",
+      "sizeBytes": 5959
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "06ee1ef56b265b7cb568943a26f4d923721e4caf",
+      "upstreamPath": "tests/milkdrop-wave-align.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-wave-align.test.js",
+      "sizeBytes": 20402
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ff6e1ccf13bf4f172f7d00e35197394613a03e5b",
+      "upstreamPath": "tests/milkdrop-wave-modes.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-wave-modes.test.js",
+      "sizeBytes": 19052
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "403d2c4a9b91d1d5df1dbeeed54e9d8c75d1173f",
+      "upstreamPath": "tests/milkdrop-wave-smoothing.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-wave-smoothing.test.js",
+      "sizeBytes": 12909
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "a270b65e6fbd4e6165bbcb5b9564357a9e8224d1",
+      "upstreamPath": "tests/milkdrop-waves.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop-waves.test.js",
+      "sizeBytes": 13388
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ac2f18ce1d4a0f90e964c18c717f3e7f82704d47",
+      "upstreamPath": "tests/milkdrop.test.js",
+      "action": "imported",
+      "path": "tests/milkdrop.test.js",
+      "sizeBytes": 24467
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "3ef7e694cdc12bcfc19e3dfac3264af16ad8872e",
+      "upstreamPath": "tests/mode-catalog.test.js",
+      "action": "imported",
+      "path": "tests/mode-catalog.test.js",
+      "sizeBytes": 11938
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "c0532ed7aa1cf289d9d4ba008b9e90da583e579d",
+      "upstreamPath": "tests/mode-frame-allocs.test.js",
+      "action": "imported",
+      "path": "tests/mode-frame-allocs.test.js",
+      "sizeBytes": 1884
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e59d16890eda9d0f6c45036932eb8f56e26ee066",
+      "upstreamPath": "tests/modulation.test.js",
+      "action": "imported",
+      "path": "tests/modulation.test.js",
+      "sizeBytes": 18269
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "0b68bcbb0105fda00faac738abac5df03c45970b",
+      "upstreamPath": "tests/native-audio-runner.test.js",
+      "action": "imported",
+      "path": "tests/native-audio-runner.test.js",
+      "sizeBytes": 5262
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "a97cd871d6755a113d9346a6a3c2748fd9d17396",
+      "upstreamPath": "tests/nowplaying-cover-platform.test.js",
+      "action": "imported",
+      "path": "tests/nowplaying-cover-platform.test.js",
+      "sizeBytes": 7589
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "003746d51ff0b75a4147d0c0dfa537ed21e60413",
+      "upstreamPath": "tests/nowplaying-open.test.js",
+      "action": "imported",
+      "path": "tests/nowplaying-open.test.js",
+      "sizeBytes": 6696
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b483604060f797047a9b7c7a34c9bbe0761a8fb4",
+      "upstreamPath": "tests/nowplaying.test.js",
+      "action": "imported",
+      "path": "tests/nowplaying.test.js",
+      "sizeBytes": 9383
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "026241de6b2c9f21d0e3cd5aac7b68ee380de1c6",
+      "upstreamPath": "tests/onset.test.js",
+      "action": "imported",
+      "path": "tests/onset.test.js",
+      "sizeBytes": 5980
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b31671a66fda3959393772dec1d9d418830a9dc3",
+      "upstreamPath": "tests/openrgb-client.test.js",
+      "action": "imported",
+      "path": "tests/openrgb-client.test.js",
+      "sizeBytes": 10455
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "3adb256b64e7e18ac04f3aa1cbf72188638a57b5",
+      "upstreamPath": "tests/openrgb-protocol.test.js",
+      "action": "imported",
+      "path": "tests/openrgb-protocol.test.js",
+      "sizeBytes": 10981
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f7ea51abc9e034fd52ecd229624efdf6759dbda9",
+      "upstreamPath": "tests/openrgb-sync.test.js",
+      "action": "imported",
+      "path": "tests/openrgb-sync.test.js",
+      "sizeBytes": 4282
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5c7ea8c9dcfc4c042d54b7c4274d703573048243",
+      "upstreamPath": "tests/osc-in.test.js",
+      "action": "imported",
+      "path": "tests/osc-in.test.js",
+      "sizeBytes": 17844
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f38aa0f07a2f5d22d7ae2e2f2fb33408400a184b",
+      "upstreamPath": "tests/osc-out.test.js",
+      "action": "imported",
+      "path": "tests/osc-out.test.js",
+      "sizeBytes": 25250
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "856c136838db632fb1b5e6d9bfc47e21f2ac8e6c",
+      "upstreamPath": "tests/osc-release-review.test.js",
+      "action": "imported",
+      "path": "tests/osc-release-review.test.js",
+      "sizeBytes": 6102
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "823dd2cfe3c61e8208cb9f4aa73d2ec74e37af16",
+      "upstreamPath": "tests/overlay-diag.test.js",
+      "action": "imported",
+      "path": "tests/overlay-diag.test.js",
+      "sizeBytes": 8854
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "28873235510d34f6558d61db715f2a38a1247ba4",
+      "upstreamPath": "tests/overlay-media.test.js",
+      "action": "imported",
+      "path": "tests/overlay-media.test.js",
+      "sizeBytes": 6835
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "bdc015452b9ad2ec67a112a0df7a4e553753dfa8",
+      "upstreamPath": "tests/platform-packaging.test.js",
+      "action": "imported",
+      "path": "tests/platform-packaging.test.js",
+      "sizeBytes": 10815
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f5aaf5059865056fa7051c0cfc6a17d84b782ca1",
+      "upstreamPath": "tests/presets-milkdrop.test.js",
+      "action": "imported",
+      "path": "tests/presets-milkdrop.test.js",
+      "sizeBytes": 6719
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "bdc53540dc426e0e52543746593937c15be4973a",
+      "upstreamPath": "tests/presets-scale.test.js",
+      "action": "imported",
+      "path": "tests/presets-scale.test.js",
+      "sizeBytes": 27183
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "e493ab95666715fb584c69ed762aff4c03c45242",
+      "upstreamPath": "tests/renderer-scripts.test.js",
+      "action": "imported",
+      "path": "tests/renderer-scripts.test.js",
+      "sizeBytes": 3465
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "17e6e2e8c730924626e33366c21a31d0549dc023",
+      "upstreamPath": "tests/review-pass.test.js",
+      "action": "imported",
+      "path": "tests/review-pass.test.js",
+      "sizeBytes": 3146
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "6469564c90b3c53815606275612171e35ac40053",
+      "upstreamPath": "tests/round-image-glow.test.js",
+      "action": "imported",
+      "path": "tests/round-image-glow.test.js",
+      "sizeBytes": 7270
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5df2fa9f2ff33b416a1eb405ce0f27064207b1c0",
+      "upstreamPath": "tests/screenshots.test.js",
+      "action": "imported",
+      "path": "tests/screenshots.test.js",
+      "sizeBytes": 6624
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "70f5c9ecef9d42cff68c9a1116a6065e8ed1239b",
+      "upstreamPath": "tests/settings-guard.test.js",
+      "action": "imported",
+      "path": "tests/settings-guard.test.js",
+      "sizeBytes": 4808
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b9939b21688a7591f426ccd83aa9b674f8a9be55",
+      "upstreamPath": "tests/settings-updates-library-scroll.test.js",
+      "action": "imported",
+      "path": "tests/settings-updates-library-scroll.test.js",
+      "sizeBytes": 3800
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "06aab867fcf71cc9a22da4a0910cece4d97424d0",
+      "upstreamPath": "tests/shader-control-decls.test.js",
+      "action": "imported",
+      "path": "tests/shader-control-decls.test.js",
+      "sizeBytes": 2237
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "2e78f7b475fb3a21a690d54e1a1b137625fdc277",
+      "upstreamPath": "tests/shared-texture.test.js",
+      "action": "imported",
+      "path": "tests/shared-texture.test.js",
+      "sizeBytes": 5748
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "980701fe55c8f5d9a4db53e979b9ac1ecc6579a3",
+      "upstreamPath": "tests/showclock.test.js",
+      "action": "imported",
+      "path": "tests/showclock.test.js",
+      "sizeBytes": 4500
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "2cebaf879b38bb281adc100af28b15e56ec2a4da",
+      "upstreamPath": "tests/shutdown.test.js",
+      "action": "imported",
+      "path": "tests/shutdown.test.js",
+      "sizeBytes": 7279
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5f64a209c56da43579abc84368616116dfa986e1",
+      "upstreamPath": "tests/smoke-settings.test.js",
+      "action": "imported",
+      "path": "tests/smoke-settings.test.js",
+      "sizeBytes": 2418
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "5bec660d99f50636f6ff40e833250be8d24b8f93",
+      "upstreamPath": "tests/solids.test.js",
+      "action": "imported",
+      "path": "tests/solids.test.js",
+      "sizeBytes": 6882
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "ae8adce819aef83c11373112fb8873fb3f67c97d",
+      "upstreamPath": "tests/source-parses.test.js",
+      "action": "imported",
+      "path": "tests/source-parses.test.js",
+      "sizeBytes": 2386
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "92513fec8ea3e78611a0438dae17b2903bd2f6bf",
+      "upstreamPath": "tests/spectrum.test.js",
+      "action": "imported",
+      "path": "tests/spectrum.test.js",
+      "sizeBytes": 12803
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "fdea7dc0a0992d7ce878a62fe6b6ddf6d15aba4d",
+      "upstreamPath": "tests/stabilize-small.test.js",
+      "action": "imported",
+      "path": "tests/stabilize-small.test.js",
+      "sizeBytes": 4441
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "675ea3829f7d4cdf64378cbfbc68f2624f86deb3",
+      "upstreamPath": "tests/stack-global-controls.test.js",
+      "action": "imported",
+      "path": "tests/stack-global-controls.test.js",
+      "sizeBytes": 22334
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "2108ca31034c8329ebf5afa5dbf952056ba4ced6",
+      "upstreamPath": "tests/stereo-bands.test.js",
+      "action": "imported",
+      "path": "tests/stereo-bands.test.js",
+      "sizeBytes": 14347
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "fdecd6c037c79a159d9f0bfea64a731db6e03b2f",
+      "upstreamPath": "tests/stream-origin.test.js",
+      "action": "imported",
+      "path": "tests/stream-origin.test.js",
+      "sizeBytes": 7561
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d48b5bcddb5d2f3756d38e8ba51dc6759df16fc2",
+      "upstreamPath": "tests/templates.test.js",
+      "action": "imported",
+      "path": "tests/templates.test.js",
+      "sizeBytes": 10117
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "9e186bcf2bc589e38dc6c3f1d0208561621ecfb9",
+      "upstreamPath": "tests/tempo.test.js",
+      "action": "imported",
+      "path": "tests/tempo.test.js",
+      "sizeBytes": 7769
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "30f2c56b11c93bc9b4e08ac2a01aa9c232b95868",
+      "upstreamPath": "tests/text-scroll.test.js",
+      "action": "imported",
+      "path": "tests/text-scroll.test.js",
+      "sizeBytes": 10730
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "c17ddba6f8fb8fe97fc58e1e4722a41eec264b0f",
+      "upstreamPath": "tests/timeline-deck-stability.test.js",
+      "action": "imported",
+      "path": "tests/timeline-deck-stability.test.js",
+      "sizeBytes": 11552
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "0a82d1797a9f9f19bbb53486876211ea5a6518b0",
+      "upstreamPath": "tests/timeline-edit.test.js",
+      "action": "imported",
+      "path": "tests/timeline-edit.test.js",
+      "sizeBytes": 19223
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d13e8c303e12f98f71adcc669493db4650669292",
+      "upstreamPath": "tests/timeline-tl2.test.js",
+      "action": "imported",
+      "path": "tests/timeline-tl2.test.js",
+      "sizeBytes": 20015
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "f5ea5cde2e848f85115cce3722efc37d255c258a",
+      "upstreamPath": "tests/timeline.test.js",
+      "action": "imported",
+      "path": "tests/timeline.test.js",
+      "sizeBytes": 18295
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "15912cda6bb7cc2637e08bd16b595f86038e5fff",
+      "upstreamPath": "tests/trail-fade.test.js",
+      "action": "imported",
+      "path": "tests/trail-fade.test.js",
+      "sizeBytes": 2054
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "d49709f39668043451009a583e7b87d6e2aa275c",
+      "upstreamPath": "tests/transition.test.js",
+      "action": "imported",
+      "path": "tests/transition.test.js",
+      "sizeBytes": 9818
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "dce4cdb90b60644a4b1102359a71654d4bb6e401",
+      "upstreamPath": "tests/transparency.test.js",
+      "action": "imported",
+      "path": "tests/transparency.test.js",
+      "sizeBytes": 13807
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "18af0666835ffa0cc5c1351c63d563e3cdfafe81",
+      "upstreamPath": "tests/ui-icons.test.js",
+      "action": "imported",
+      "path": "tests/ui-icons.test.js",
+      "sizeBytes": 7103
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "07e4c6f1231d98422fda33bf6c37fc840ca2e5ac",
+      "upstreamPath": "tests/update-install.test.js",
+      "action": "imported",
+      "path": "tests/update-install.test.js",
+      "sizeBytes": 9672
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "b7bb5c7e2c5890b05a5e5c241a2e1b05b909a9b8",
+      "upstreamPath": "tests/updater.test.js",
+      "action": "imported",
+      "path": "tests/updater.test.js",
+      "sizeBytes": 8339
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "39a5d1409f46095e4409f3ae81dd19c345bd2448",
+      "upstreamPath": "tests/video-decode.test.js",
+      "action": "imported",
+      "path": "tests/video-decode.test.js",
+      "sizeBytes": 5065
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "bca7d9b0040633ed0bbe37a2ae62d3e7512bd14a",
+      "upstreamPath": "tests/warp.test.js",
+      "action": "imported",
+      "path": "tests/warp.test.js",
+      "sizeBytes": 11289
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "3d3edf08f0ce1af5f12bac954c0f8447897befd1",
+      "upstreamPath": "tests/web-overlay.test.js",
+      "action": "imported",
+      "path": "tests/web-overlay.test.js",
+      "sizeBytes": 5111
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "2f2adc531732015f92bfb00471f91941571e5d97",
+      "upstreamPath": "tests/webgl-dispose.test.js",
+      "action": "imported",
+      "path": "tests/webgl-dispose.test.js",
+      "sizeBytes": 3835
+    },
+    {
+      "mode": "100644",
+      "type": "blob",
+      "gitBlobSha1": "8b496b4f5ef390dea49decc311898e085af8461c",
+      "upstreamPath": "tests/zip-reader.test.js",
+      "action": "imported",
+      "path": "tests/zip-reader.test.js",
+      "sizeBytes": 8375
+    }
+  ],
+  "lockDependencyGraphSha256": "dee2e52411c7a103a73beb14f644862bd3842accc9babf54ea1c0e925b0e2bc4",
+  "boundaryChanges": [
+    {
+      "path": "package.json",
+      "change": "modified",
+      "reason": "Phase identity; no install lifecycle; guarded runtime/build entry; Windows NSIS without identity, certificate or lighting packaging."
+    },
+    {
+      "path": "package-lock.json",
+      "change": "removed",
+      "reason": "Replaced by pinned pnpm lock generated with preinstalled package manager, lifecycle/hooks disabled; no ambiguous second active lock."
+    },
+    {
+      "path": "src/main/main.js",
+      "change": "modified",
+      "reason": "Enforce all IPC roles/schemas, broker resources/dialogs/protocols, transactional imports, local-only permissions and staged exports; retain local audio/render delivery. Stage 6: real-window localization corrections and test-only IPC rejection diagnostics; protected rendering core unchanged."
+    },
+    {
+      "path": "src/main/updater.js",
+      "change": "removed",
+      "reason": "Legacy release checking is replaced by a disabled state until the trusted updater exists."
+    },
+    {
+      "path": "src/main/update-install.js",
+      "change": "removed",
+      "reason": "Legacy downloader/installer execution is not shipped."
+    },
+    {
+      "path": "scripts/start.js",
+      "change": "removed",
+      "reason": "Old launcher bypassed the guarded package entry; package scripts use the Phase gate."
+    },
+    {
+      "path": "scripts/rebuild-audify.js",
+      "change": "modified",
+      "reason": "Stage 4: unconditional guard; no direct dotnet/PATH, dependency execution or automatic native/icon build. See BUILD_PREPARATION.md."
+    },
+    {
+      "path": "scripts/prepare-smtc.js",
+      "change": "modified",
+      "reason": "Stage 4: unconditional guard; no direct dotnet/PATH, dependency execution or automatic native/icon build. See BUILD_PREPARATION.md."
+    },
+    {
+      "path": "scripts/prepare-app-audio.js",
+      "change": "modified",
+      "reason": "Stage 4: unconditional guard; no direct dotnet/PATH, dependency execution or automatic native/icon build. See BUILD_PREPARATION.md."
+    },
+    {
+      "path": ".gitignore",
+      "change": "modified",
+      "reason": "Keep local environment and signing material out of Git; retain upstream ignores."
+    },
+    {
+      "path": "src/main/preload-admin.js",
+      "change": "modified",
+      "reason": "Remove excluded integration commands/events from exposed renderer APIs."
+    },
+    {
+      "path": "src/main/preload-visualizer.js",
+      "change": "modified",
+      "reason": "Remove excluded integration commands/events from exposed renderer APIs."
+    },
+    {
+      "path": "src/shared/defaults.js",
+      "change": "modified",
+      "reason": "Remove default integration configuration and secrets without changing visual/audio parameters."
+    },
+    {
+      "path": "src/admin/admin.js",
+      "change": "modified",
+      "reason": "Remove integration cards, controls, polling and startup; preserve local timeline/clipdeck/tempo/studio. Stage 6: real-window localization corrections and test-only IPC rejection diagnostics; protected rendering core unchanged. Design 1.2: scoped admin UI integration; original visualizer core unchanged."
+    },
+    {
+      "path": "src/admin/index.html",
+      "change": "modified",
+      "reason": "Unlink removed UI modules and load the pure config policy. Stage 6: real-window localization corrections and test-only IPC rejection diagnostics; protected rendering core unchanged. Design 1.2: scoped admin UI integration; original visualizer core unchanged."
+    },
+    {
+      "path": "src/admin/scene-panels.js",
+      "change": "modified",
+      "reason": "Remove only the Art-Net panel; retain layers, effects and geometry controls. Design 1.2: scoped admin UI integration; original visualizer core unchanged."
+    },
+    {
+      "path": "src/admin/autovj.js",
+      "change": "modified",
+      "reason": "Remove OSC beat/clock forwarding while retaining local tempo.update, bars, scene scheduling and UI."
+    },
+    {
+      "path": "src/visualizer/visualizer.js",
+      "change": "modified",
+      "reason": "Delete OSC telemetry and hardware-lighting palette sampling only. Keep audio.update, draw pipeline, mdMonitor/mdPreset and meter fields."
+    },
+    {
+      "path": "src/main/mcp-server.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/main/mcp-stdio.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/main/osc-server.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/main/osc-out.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/main/osc-query.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/main/openrgb.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/main/artnet.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/main/dynamic-lighting.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/main/lighting-identity.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/main/texture-share.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/shared/mcp.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/shared/osc-tree.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/shared/osc-mdns.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/shared/openrgb-protocol.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/shared/lighting-render.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/shared/shared-texture.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/admin/mcp-panel.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/admin/control.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/admin/stream.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/admin/openrgb-panel.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/admin/lighting-general.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/admin/texture-panel.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/web/overlay-diag.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/web/overlay.html",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/web/remote.html",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/web/remote.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/web/web-shim.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/admin/clipdeck-panel.js",
+      "change": "modified",
+      "reason": "Redirect only the shared local action dispatcher; action implementations preserved verbatim."
+    },
+    {
+      "path": "src/main/stream-server.js",
+      "change": "removed",
+      "reason": "HTTP/WebSocket server and camera relay implementation removed."
+    },
+    {
+      "path": "src/visualizer/modes/media.js",
+      "change": "modified",
+      "reason": "Remove browser/camera relay, IPC frame pumping and HTTP media URL routing; keep local file video processing and drawing."
+    },
+    {
+      "path": "src/main/native-audio.js",
+      "change": "modified",
+      "reason": "Only bundled Electron self runner; no findNode/PATH/external runtime; sanitized child environment. Binary frame parser unchanged."
+    },
+    {
+      "path": "src/main/app-capture.js",
+      "change": "modified",
+      "reason": "Only packaged per-app helper, no development or shell/PATH discovery; sanitized spawn environment."
+    },
+    {
+      "path": "src/main/media-session.js",
+      "change": "modified",
+      "reason": "Native-only SMTC; remove embedded PowerShell and fallback, bound retries. Metadata state/anchor parser retained."
+    },
+    {
+      "path": "src/main/instances.js",
+      "change": "modified",
+      "reason": "Route IPC-reachable local filesystem access through the Phase broker; preserve rendering/audio source."
+    },
+    {
+      "path": "src/main/logo-library.js",
+      "change": "modified",
+      "reason": "Broker file access and validate image metadata before import; all library changes participate in transactions."
+    },
+    {
+      "path": "src/main/lyrics-library.js",
+      "change": "modified",
+      "reason": "Route IPC-reachable local filesystem access through the Phase broker; preserve rendering/audio source."
+    },
+    {
+      "path": "src/main/media-file.js",
+      "change": "modified",
+      "reason": "Route IPC-reachable local filesystem access through the Phase broker; preserve rendering/audio source."
+    },
+    {
+      "path": "src/main/milkdrop-import.js",
+      "change": "modified",
+      "reason": "Bounded reads/image metadata, reject incomplete/invalid plans, stage all changes through import transaction."
+    },
+    {
+      "path": "src/main/milkdrop-sprite-files.js",
+      "change": "modified",
+      "reason": "Route IPC-reachable local filesystem access through the Phase broker; preserve rendering/audio source."
+    },
+    {
+      "path": "src/main/milkdrop-textures.js",
+      "change": "modified",
+      "reason": "Route IPC-reachable local filesystem access through the Phase broker; preserve rendering/audio source."
+    },
+    {
+      "path": "src/main/milkdrop-thumbs.js",
+      "change": "modified",
+      "reason": "Route IPC-reachable local filesystem access through the Phase broker; preserve rendering/audio source."
+    },
+    {
+      "path": "src/main/presets-store.js",
+      "change": "modified",
+      "reason": "Validate entire preset batch before staging and defer cache publication until commit."
+    },
+    {
+      "path": "src/main/settings-guard.js",
+      "change": "modified",
+      "reason": "Route IPC-reachable local filesystem access through the Phase broker; preserve rendering/audio source."
+    },
+    {
+      "path": "src/main/video-decode.js",
+      "change": "modified",
+      "reason": "Route IPC-reachable local filesystem access through the Phase broker; preserve rendering/audio source."
+    },
+    {
+      "path": "src/main/zip-reader.js",
+      "change": "modified",
+      "reason": "Attributed compatibility facade for Phase bounded ZIP/ZIP64 reader; no upstream parser executed."
+    },
+    {
+      "path": "scripts/gen-icons.js",
+      "change": "modified",
+      "reason": "Stage 4: unconditional guard; no direct dotnet/PATH, dependency execution or automatic native/icon build. See BUILD_PREPARATION.md."
+    },
+    {
+      "path": "src/admin/admin.css",
+      "change": "modified",
+      "reason": "Stage 5: Russian UI, user-content exclusions and Phase branding; protected rendering/audio core unchanged. See RUSSIAN_INTERFACE.md."
+    },
+    {
+      "path": "src/admin/group-panel.js",
+      "change": "modified",
+      "reason": "Stage 5: Russian UI, user-content exclusions and Phase branding; protected rendering/audio core unchanged. See RUSSIAN_INTERFACE.md."
+    },
+    {
+      "path": "src/admin/logo-lib-ui.js",
+      "change": "modified",
+      "reason": "Stage 5: Russian UI, user-content exclusions and Phase branding; protected rendering/audio core unchanged. See RUSSIAN_INTERFACE.md."
+    },
+    {
+      "path": "src/admin/media-panel.js",
+      "change": "modified",
+      "reason": "Stage 5: Russian UI, user-content exclusions and Phase branding; protected rendering/audio core unchanged. See RUSSIAN_INTERFACE.md."
+    },
+    {
+      "path": "src/admin/milkdrop-editor.js",
+      "change": "modified",
+      "reason": "Stage 5: Russian UI, user-content exclusions and Phase branding; protected rendering/audio core unchanged. See RUSSIAN_INTERFACE.md."
+    },
+    {
+      "path": "src/admin/milkdrop-gen.js",
+      "change": "modified",
+      "reason": "Stage 5: Russian UI, user-content exclusions and Phase branding; protected rendering/audio core unchanged. See RUSSIAN_INTERFACE.md."
+    },
+    {
+      "path": "src/admin/milkdrop-panel.js",
+      "change": "modified",
+      "reason": "Stage 5: Russian UI, user-content exclusions and Phase branding; protected rendering/audio core unchanged. See RUSSIAN_INTERFACE.md."
+    },
+    {
+      "path": "src/admin/nowplaying-panel.js",
+      "change": "modified",
+      "reason": "Stage 5: Russian UI, user-content exclusions and Phase branding; protected rendering/audio core unchanged. See RUSSIAN_INTERFACE.md."
+    },
+    {
+      "path": "src/admin/scenegen.js",
+      "change": "modified",
+      "reason": "Stage 5: Russian UI, user-content exclusions and Phase branding; protected rendering/audio core unchanged. See RUSSIAN_INTERFACE.md."
+    },
+    {
+      "path": "src/admin/studio.js",
+      "change": "modified",
+      "reason": "Stage 5: Russian UI, user-content exclusions and Phase branding; protected rendering/audio core unchanged. See RUSSIAN_INTERFACE.md. Design 1.2: scoped admin UI integration; original visualizer core unchanged."
+    },
+    {
+      "path": "src/admin/updates-panel.js",
+      "change": "modified",
+      "reason": "Stage 5: Russian UI, user-content exclusions and Phase branding; protected rendering/audio core unchanged. See RUSSIAN_INTERFACE.md."
+    },
+    {
+      "path": "src/exporter/index.html",
+      "change": "modified",
+      "reason": "Stage 5: Russian UI, user-content exclusions and Phase branding; protected rendering/audio core unchanged. See RUSSIAN_INTERFACE.md."
+    },
+    {
+      "path": "src/shared/i18n.js",
+      "change": "modified",
+      "reason": "Stage 5: Russian UI, user-content exclusions and Phase branding; protected rendering/audio core unchanged. See RUSSIAN_INTERFACE.md. Stage 6: real-window localization corrections and test-only IPC rejection diagnostics; protected rendering core unchanged."
+    },
+    {
+      "path": "src/thumbs/index.html",
+      "change": "modified",
+      "reason": "Stage 5: Russian UI, user-content exclusions and Phase branding; protected rendering/audio core unchanged. See RUSSIAN_INTERFACE.md."
+    },
+    {
+      "path": "src/admin/timeline-panel.js",
+      "change": "modified",
+      "reason": "Stage 5: Russian UI and preservation of user-defined names. See RUSSIAN_INTERFACE.md."
+    },
+    {
+      "path": "src/admin/preview.js",
+      "change": "modified",
+      "reason": " Design 1.2: scoped admin UI integration; original visualizer core unchanged."
+    },
+    {
+      "path": "src/admin/transition-panel.js",
+      "change": "modified",
+      "reason": "Design revision 1.3: explain visual scene transitions without changing transition logic."
+    },
+    {
+      "path": "src/shared/icons.js",
+      "change": "modified",
+      "reason": "Design revision 1.3: all 119 UI glyphs redrawn as minimal Phase Flow contours; SVG/canvas/masks use the same geometry."
+    },
+    {
+      "path": "src/shared/presets-shaders.js",
+      "change": "modified",
+      "reason": "Design revision 1.3: add two independently selectable local GLSL presets; all original shader bodies/controls remain."
+    },
+    {
+      "path": "src/visualizer/modes/shaderhost.js",
+      "change": "modified",
+      "reason": "Revision 1.4: use compositor dimensions, removing a second renderScale multiplication for background shaders."
+    },
+    {
+      "path": "native/app-audio-helper/Program.cs",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "native/smtc-helper/Program.cs",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/analysis-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/aspect-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/lyrics-lib-ui.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/mapping-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/modulation-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/perform-view.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/record-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/settings.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/studio.css",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/template-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/text-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/exporter/exporter.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/audio-frame.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/drum-hits.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/fault-guard.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/loopback-helper.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/media-library.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/nav-guard.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/preload-exporter.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/preload-thumbs.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/adaptive-theme.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/analysis.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/app-audio.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/aspect.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/audio-devices.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/audio-tags.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/autovj.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/clipdeck.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/demo-audio.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/display-match.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/formulas-extra.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/formulas.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/gif-anim.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/late-event.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/logo-runtime.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/lyrics-clock.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/lyrics-sync.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/lyrics.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/media-url.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop-audio.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop-cycle.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop-edit.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop-generator.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop-hlsl.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop-library.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop-mashup.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop-shader.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop-sprites.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/mode-catalog.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/modulation.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/nowplaying.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/onset.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/presets-milkdrop.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/presets.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/recorder.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/showclock.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/solids.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/spectrum.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/stereo-bands.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/templates.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/tempo.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/timeline-edit.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/timeline.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/transition.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/warp.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/thumbs/thumbs.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/audio.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/gif-player.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/index.html",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/layers.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/mapper.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/backgrounds-extra.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/backgrounds-gen.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/backgrounds-gen2.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/backgrounds.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/bars.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/blocks.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/centerbars.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/circular.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/dots.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/extras.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/generative.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/generative2.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/geometry3d.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/glow.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/gradient.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/milkdrop.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/nowplaying.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/orb.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/particles.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/radialwave.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/ribbon.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/round-image.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/spectrogram.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/sprites.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/starburst.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/terrain.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/text.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/tunnel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/wave.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/postfx-extra.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/postfx.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/visualizer.css",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/bench-lib.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/bench.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/check-runtime.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/milkdrop-compile-rate.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/milkdrop-corpus.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/milkdrop-render-rate.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/milkdrop-switch-cost.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/test.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "native/app-audio-helper/AppAudioHelper.csproj",
+      "change": "modified",
+      "reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    }
+  ],
+  "originalLockDependencyGraphSha256": "21458807a59de135ecfe53ff96da2d5903be8178271fd1de599c354824b9c2eb",
+  "priorApprovedDependencyGraphSha256": "acddb3ad8e5409df8cfbd9d5c3d113571838ff56021e6a29db3a406b669fa2d8",
+  "approvedDependencyLockSha256": "7cba23e37f52fb87dc5e69892e95948a775af5616bf00f7a01eed6dfe685bb6d",
+  "approvedWorkspaceSha256": "b851ddaf3ea9b29ca59b58e0f52600ea6cee6a97c687185f3c76426ed9a2b495"
+}

@@ -1,0 +1,923 @@
+{
+  "schemaVersion": 1,
+  "upstreamRepository": "CaYatur/SoundVisualizer",
+  "upstreamCommit": "f74f2a3ff48fea363952289e37875c8ec9efb998",
+  "path": "src/main/main.js",
+  "capturedAt": "2026-10-26",
+  "scope": "129 literal ipcMain.on/handle registrations in this source file. Static regex extraction; not a whole-program proof. Dynamic registration, other files, main-to-renderer events, protocols, workers and preload surfaces require separate review.",
+  "classificationStatus": "Proposed disposition for Phase 1.0; not implemented; all retained routes require sender/schema/resource-budget review.",
+  "extractionRegex": "ipcMain\\.(handle|on)\\(\\s*['\"]([^'\"]+)['\"]",
+  "counts": {
+    "retain-harden": 74,
+    "replace-update-protocol": 6,
+    "replace-with-diagnostics": 1,
+    "remove": 29,
+    "retain-split-consumers": 2,
+    "defer": 17
+  },
+  "registrations": [
+    {
+      "kind": "on",
+      "channel": "ui-language",
+      "line": 70,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L70"
+    },
+    {
+      "kind": "on",
+      "channel": "confirm-close-approved",
+      "line": 529,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L529"
+    },
+    {
+      "kind": "handle",
+      "channel": "updates:state",
+      "line": 1500,
+      "disposition": "replace-update-protocol",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1500"
+    },
+    {
+      "kind": "handle",
+      "channel": "updates:check",
+      "line": 1501,
+      "disposition": "replace-update-protocol",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1501"
+    },
+    {
+      "kind": "handle",
+      "channel": "updates:skip",
+      "line": 1502,
+      "disposition": "replace-update-protocol",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1502"
+    },
+    {
+      "kind": "handle",
+      "channel": "updates:open",
+      "line": 1513,
+      "disposition": "replace-update-protocol",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1513"
+    },
+    {
+      "kind": "handle",
+      "channel": "updates:download",
+      "line": 1594,
+      "disposition": "replace-update-protocol",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1594"
+    },
+    {
+      "kind": "handle",
+      "channel": "updates:install",
+      "line": 1596,
+      "disposition": "replace-update-protocol",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1596"
+    },
+    {
+      "kind": "handle",
+      "channel": "get-displays",
+      "line": 1636,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1636"
+    },
+    {
+      "kind": "handle",
+      "channel": "get-output-devices",
+      "line": 1639,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1639"
+    },
+    {
+      "kind": "handle",
+      "channel": "app-audio:list",
+      "line": 1643,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1643"
+    },
+    {
+      "kind": "handle",
+      "channel": "app-audio:status",
+      "line": 1646,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1646"
+    },
+    {
+      "kind": "handle",
+      "channel": "diagnose-audio",
+      "line": 1651,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1651"
+    },
+    {
+      "kind": "handle",
+      "channel": "repair-audio",
+      "line": 1681,
+      "disposition": "replace-with-diagnostics",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1681"
+    },
+    {
+      "kind": "handle",
+      "channel": "get-settings",
+      "line": 1730,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1730"
+    },
+    {
+      "kind": "handle",
+      "channel": "floating:toggle",
+      "line": 1906,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1906"
+    },
+    {
+      "kind": "handle",
+      "channel": "floating:is-open",
+      "line": 1911,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1911"
+    },
+    {
+      "kind": "handle",
+      "channel": "floating:snap",
+      "line": 1912,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1912"
+    },
+    {
+      "kind": "handle",
+      "channel": "floating:size",
+      "line": 1913,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1913"
+    },
+    {
+      "kind": "on",
+      "channel": "floating:close",
+      "line": 1914,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1914"
+    },
+    {
+      "kind": "on",
+      "channel": "floating:snap",
+      "line": 1915,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1915"
+    },
+    {
+      "kind": "on",
+      "channel": "floating:size",
+      "line": 1916,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1916"
+    },
+    {
+      "kind": "on",
+      "channel": "visualizer:geometry-lock",
+      "line": 1971,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1971"
+    },
+    {
+      "kind": "handle",
+      "channel": "visualizer:geometry-lock-get",
+      "line": 1978,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1978"
+    },
+    {
+      "kind": "handle",
+      "channel": "open-visualizer",
+      "line": 1981,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1981"
+    },
+    {
+      "kind": "handle",
+      "channel": "close-visualizer",
+      "line": 1986,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1986"
+    },
+    {
+      "kind": "on",
+      "channel": "show-clock",
+      "line": 1996,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L1996"
+    },
+    {
+      "kind": "handle",
+      "channel": "visualizer-open-displays",
+      "line": 2001,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2001"
+    },
+    {
+      "kind": "handle",
+      "channel": "visualizer-is-open",
+      "line": 2003,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2003"
+    },
+    {
+      "kind": "handle",
+      "channel": "get-visualizer-status",
+      "line": 2007,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2007"
+    },
+    {
+      "kind": "handle",
+      "channel": "mcp:status",
+      "line": 2234,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2234"
+    },
+    {
+      "kind": "on",
+      "channel": "mcp:live",
+      "line": 2235,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2235"
+    },
+    {
+      "kind": "on",
+      "channel": "update-config",
+      "line": 2237,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2237"
+    },
+    {
+      "kind": "on",
+      "channel": "patch-config",
+      "line": 2241,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2241"
+    },
+    {
+      "kind": "on",
+      "channel": "lyrics-clock",
+      "line": 2343,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2343"
+    },
+    {
+      "kind": "handle",
+      "channel": "instances:status",
+      "line": 2428,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2428"
+    },
+    {
+      "kind": "handle",
+      "channel": "settings-conflict:resolve",
+      "line": 2435,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2435"
+    },
+    {
+      "kind": "on",
+      "channel": "preview:subscribe",
+      "line": 2471,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2471"
+    },
+    {
+      "kind": "handle",
+      "channel": "request-config",
+      "line": 2479,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2479"
+    },
+    {
+      "kind": "handle",
+      "channel": "lighting:scan",
+      "line": 2487,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2487"
+    },
+    {
+      "kind": "handle",
+      "channel": "lighting:availability",
+      "line": 2490,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2490"
+    },
+    {
+      "kind": "handle",
+      "channel": "lighting:apply",
+      "line": 2491,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2491"
+    },
+    {
+      "kind": "handle",
+      "channel": "lighting:identity-status",
+      "line": 2492,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2492"
+    },
+    {
+      "kind": "handle",
+      "channel": "lighting:open-settings",
+      "line": 2493,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2493"
+    },
+    {
+      "kind": "handle",
+      "channel": "file:export-json",
+      "line": 2498,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2498"
+    },
+    {
+      "kind": "handle",
+      "channel": "file:import-json",
+      "line": 2513,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2513"
+    },
+    {
+      "kind": "on",
+      "channel": "md-live",
+      "line": 2569,
+      "disposition": "retain-split-consumers",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2569"
+    },
+    {
+      "kind": "on",
+      "channel": "audio-meter",
+      "line": 2574,
+      "disposition": "retain-split-consumers",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2574"
+    },
+    {
+      "kind": "on",
+      "channel": "visualizer-message",
+      "line": 2602,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2602"
+    },
+    {
+      "kind": "handle",
+      "channel": "cam-relay-claim",
+      "line": 2609,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2609"
+    },
+    {
+      "kind": "on",
+      "channel": "cam-relay-release",
+      "line": 2610,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2610"
+    },
+    {
+      "kind": "on",
+      "channel": "cam-frame",
+      "line": 2611,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2611"
+    },
+    {
+      "kind": "on",
+      "channel": "cam-status",
+      "line": 2617,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2617"
+    },
+    {
+      "kind": "on",
+      "channel": "report-audio-devices",
+      "line": 2623,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2623"
+    },
+    {
+      "kind": "handle",
+      "channel": "presets:list",
+      "line": 2691,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2691"
+    },
+    {
+      "kind": "handle",
+      "channel": "presets:head",
+      "line": 2700,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2700"
+    },
+    {
+      "kind": "handle",
+      "channel": "presets:since",
+      "line": 2701,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2701"
+    },
+    {
+      "kind": "handle",
+      "channel": "presets:save",
+      "line": 2719,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2719"
+    },
+    {
+      "kind": "handle",
+      "channel": "presets:delete",
+      "line": 2724,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2724"
+    },
+    {
+      "kind": "handle",
+      "channel": "presets:save-many",
+      "line": 2731,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2731"
+    },
+    {
+      "kind": "handle",
+      "channel": "presets:import-milk",
+      "line": 2744,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2744"
+    },
+    {
+      "kind": "handle",
+      "channel": "record:save",
+      "line": 2837,
+      "disposition": "defer",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2837"
+    },
+    {
+      "kind": "handle",
+      "channel": "record:snapshot",
+      "line": 2866,
+      "disposition": "defer",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2866"
+    },
+    {
+      "kind": "handle",
+      "channel": "snapshot:save",
+      "line": 2870,
+      "disposition": "defer",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2870"
+    },
+    {
+      "kind": "handle",
+      "channel": "presets:open-folder",
+      "line": 2874,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2874"
+    },
+    {
+      "kind": "handle",
+      "channel": "presets:import-text",
+      "line": 2880,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L2880"
+    },
+    {
+      "kind": "on",
+      "channel": "nowplaying:subscribe",
+      "line": 3414,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3414"
+    },
+    {
+      "kind": "handle",
+      "channel": "nowplaying:status",
+      "line": 3419,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3419"
+    },
+    {
+      "kind": "handle",
+      "channel": "nowplaying:current",
+      "line": 3420,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3420"
+    },
+    {
+      "kind": "handle",
+      "channel": "stream:status",
+      "line": 3422,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3422"
+    },
+    {
+      "kind": "handle",
+      "channel": "stream:sync",
+      "line": 3423,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3423"
+    },
+    {
+      "kind": "handle",
+      "channel": "stream:new-token",
+      "line": 3424,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3424"
+    },
+    {
+      "kind": "handle",
+      "channel": "stream:lan-address",
+      "line": 3425,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3425"
+    },
+    {
+      "kind": "handle",
+      "channel": "stream:open",
+      "line": 3426,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3426"
+    },
+    {
+      "kind": "handle",
+      "channel": "osc:status",
+      "line": 3432,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3432"
+    },
+    {
+      "kind": "handle",
+      "channel": "osc:sync",
+      "line": 3433,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3433"
+    },
+    {
+      "kind": "handle",
+      "channel": "artnet:status",
+      "line": 3434,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3434"
+    },
+    {
+      "kind": "handle",
+      "channel": "artnet:sync",
+      "line": 3435,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3435"
+    },
+    {
+      "kind": "handle",
+      "channel": "oscout:status",
+      "line": 3436,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3436"
+    },
+    {
+      "kind": "handle",
+      "channel": "oscout:sync",
+      "line": 3437,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3437"
+    },
+    {
+      "kind": "on",
+      "channel": "tempo:beat",
+      "line": 3456,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3456"
+    },
+    {
+      "kind": "on",
+      "channel": "tempo:clock",
+      "line": 3463,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3463"
+    },
+    {
+      "kind": "on",
+      "channel": "osc-hit",
+      "line": 3472,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3472"
+    },
+    {
+      "kind": "handle",
+      "channel": "openrgb:status",
+      "line": 3478,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3478"
+    },
+    {
+      "kind": "handle",
+      "channel": "openrgb:sync",
+      "line": 3479,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3479"
+    },
+    {
+      "kind": "handle",
+      "channel": "openrgb:rescan",
+      "line": 3482,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3482"
+    },
+    {
+      "kind": "handle",
+      "channel": "texture:status",
+      "line": 3487,
+      "disposition": "defer",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3487"
+    },
+    {
+      "kind": "handle",
+      "channel": "texture:sync",
+      "line": 3488,
+      "disposition": "defer",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3488"
+    },
+    {
+      "kind": "handle",
+      "channel": "texture:senders",
+      "line": 3489,
+      "disposition": "defer",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3489"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:pick-textures",
+      "line": 3515,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3515"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:textures",
+      "line": 3553,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3553"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:texture",
+      "line": 3555,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3555"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:library-pick",
+      "line": 3584,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3584"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:library-discover",
+      "line": 3611,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3611"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:library-rescan",
+      "line": 3634,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3634"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:library-import",
+      "line": 3647,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3647"
+    },
+    {
+      "kind": "on",
+      "channel": "thumbs:ready",
+      "line": 3768,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3768"
+    },
+    {
+      "kind": "on",
+      "channel": "thumbs:done",
+      "line": 3804,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3804"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:thumbs",
+      "line": 3866,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3866"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:pick-sprites",
+      "line": 3982,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3982"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:sprites",
+      "line": 3995,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L3995"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:sprite",
+      "line": 4000,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4000"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:sprite-image",
+      "line": 4002,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4002"
+    },
+    {
+      "kind": "handle",
+      "channel": "logo-lib:list",
+      "line": 4022,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4022"
+    },
+    {
+      "kind": "handle",
+      "channel": "logo-lib:read",
+      "line": 4023,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4023"
+    },
+    {
+      "kind": "handle",
+      "channel": "logo-lib:remove",
+      "line": 4035,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4035"
+    },
+    {
+      "kind": "handle",
+      "channel": "lyrics-lib:list",
+      "line": 4051,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4051"
+    },
+    {
+      "kind": "handle",
+      "channel": "lyrics-lib:snapshot",
+      "line": 4052,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4052"
+    },
+    {
+      "kind": "handle",
+      "channel": "lyrics-lib:read",
+      "line": 4053,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4053"
+    },
+    {
+      "kind": "handle",
+      "channel": "lyrics-lib:remove",
+      "line": 4054,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4054"
+    },
+    {
+      "kind": "handle",
+      "channel": "lyrics-lib:update",
+      "line": 4059,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4059"
+    },
+    {
+      "kind": "handle",
+      "channel": "lyrics-lib:import",
+      "line": 4076,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4076"
+    },
+    {
+      "kind": "handle",
+      "channel": "logo-lib:import",
+      "line": 4099,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4099"
+    },
+    {
+      "kind": "handle",
+      "channel": "media-lib:list",
+      "line": 4118,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4118"
+    },
+    {
+      "kind": "handle",
+      "channel": "media-lib:remove",
+      "line": 4125,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4125"
+    },
+    {
+      "kind": "handle",
+      "channel": "media-lib:import",
+      "line": 4126,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4126"
+    },
+    {
+      "kind": "handle",
+      "channel": "media:pick-video",
+      "line": 4148,
+      "disposition": "retain-harden",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4148"
+    },
+    {
+      "kind": "on",
+      "channel": "report-video-devices",
+      "line": 4166,
+      "disposition": "remove",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4166"
+    },
+    {
+      "kind": "handle",
+      "channel": "export:gpu-available",
+      "line": 4287,
+      "disposition": "defer",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4287"
+    },
+    {
+      "kind": "handle",
+      "channel": "export:pick-audio",
+      "line": 4289,
+      "disposition": "defer",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4289"
+    },
+    {
+      "kind": "handle",
+      "channel": "export:pick-output",
+      "line": 4302,
+      "disposition": "defer",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4302"
+    },
+    {
+      "kind": "handle",
+      "channel": "export:start",
+      "line": 4458,
+      "disposition": "defer",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4458"
+    },
+    {
+      "kind": "handle",
+      "channel": "export:cancel",
+      "line": 4473,
+      "disposition": "defer",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4473"
+    },
+    {
+      "kind": "handle",
+      "channel": "export:frame",
+      "line": 4479,
+      "disposition": "defer",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4479"
+    },
+    {
+      "kind": "on",
+      "channel": "export:ready",
+      "line": 4517,
+      "disposition": "defer",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4517"
+    },
+    {
+      "kind": "on",
+      "channel": "export:progress",
+      "line": 4520,
+      "disposition": "defer",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4520"
+    },
+    {
+      "kind": "on",
+      "channel": "export:finish",
+      "line": 4529,
+      "disposition": "defer",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4529"
+    },
+    {
+      "kind": "on",
+      "channel": "export:cancelled",
+      "line": 4536,
+      "disposition": "defer",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4536"
+    },
+    {
+      "kind": "on",
+      "channel": "export:error",
+      "line": 4537,
+      "disposition": "defer",
+      "sourceUrl": "https://github.com/CaYatur/SoundVisualizer/blob/f74f2a3ff48fea363952289e37875c8ec9efb998/src/main/main.js#L4537"
+    }
+  ]
+}

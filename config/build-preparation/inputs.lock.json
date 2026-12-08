@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-10-27",
+  "baseCommit": "e07404d24a714f4b813da5fd39728685e81be15e",
+  "platform": "win32",
+  "arch": "x64",
+  "executionAuthorized": false,
+  "inputsReady": false,
+  "npm": {
+    "lock": "pnpm-lock.yaml",
+    "sha256": "7cba23e37f52fb87dc5e69892e95948a775af5616bf00f7a01eed6dfe685bb6d",
+    "inventory": "docs/development/dependency-lock-inventory.json",
+    "inventorySha256": "cc4af4f4b3e2b463f18039a6527b42f356c0de0a5edcc55ec2aa1ff83c7c8cdc",
+    "packageManager": "pnpm@11.25.0",
+    "count": 360,
+    "lifecycle": false,
+    "networkDuringBuild": false
+  },
+  "tools": {
+    "node": {
+      "version": "24.19.0",
+      "sha256": "3602f2bb1a10f2cbab4c36886218a33c1ab3db87290e73b033c46c77147d0237",
+      "kind": "preinstalled trusted Windows Node.exe; build machine only"
+    },
+    "pnpm": {
+      "version": "11.25.0",
+      "entrySha256": "67b035e322203961795e8e34ca63a08c37a4386eda94107fb3d28f3246d882ad",
+      "kind": "preinstalled trusted pnpm; entire tool tree receipt required on isolated builder",
+      "receipt": "config/build-preparation/pnpm-tool-receipt.json",
+      "receiptSha256": "55f5506dc135d8258621af0a76ef19d69580e237f2d896295f5f22bfb07de507",
+      "fileCount": 451
+    },
+    "dotnet": {
+      "version": "8.0.427",
+      "runtime": "8.0.33",
+      "windowsRef": "10.0.19041.56",
+      "target": "net8.0-windows10.0.19041.0",
+      "rid": "win-x64",
+      "restoreGraphVerified": false
+    }
+  },
+  "audio": {
+    "mode": "fixed N-API 10 prebuilt from audify@1.10.1 release",
+    "fallback": "none; CMake/source route requires a separate pinned recipe if runtime rejects prebuilt",
+    "runtimeProcess": "bundled Electron RunAsNode; stdout PCM contract unchanged",
+    "doNotDisableRunAsNodeFuse": true
+  },
+  "builder": {
+    "version": "26.15.3",
+    "toolsets": {
+      "nsis": "1.2.1",
+      "winCodeSign": "1.1.0"
+    },
+    "toolsetCompatibility": "not-run; modern wrappers listed as beta in the pinned builder schema",
+    "inputsMayNotDownloadImplicitly": true
+  },
+  "inputs": [
+    {
+      "id": "electron-win-x64",
+      "url": "https://github.com/electron/electron/releases/download/v43.8.3/electron-v43.8.3-win32-x64.zip",
+      "digest": {
+        "algorithm": "sha256",
+        "encoding": "hex",
+        "value": "98efbd2d1c7bd44150c0aa800cd9ac5fefcefd2d44fd94958a95d6744d86c6de"
+      },
+      "version": "43.8.3",
+      "provenance": "checksums.json inside SRI-pinned electron@43.8.3 npm archive",
+      "scope": "internal"
+    },
+    {
+      "id": "audify-win-x64-napi10",
+      "url": "https://github.com/almoghamdani/audify/releases/download/v1.10.1/audify-v1.10.1-napi-v10-win32-x64.tar.gz",
+      "digest": {
+        "algorithm": "sha256",
+        "encoding": "hex",
+        "value": "c74af26385f5551d88eb9613f805105ca4678fe2e5ab451602d431286d478bb8"
+      },
+      "version": "1.10.1",
+      "provenance": "GitHub release API digest; archive/member hashes checked as data only",
+      "scope": "internal",
+      "members": [
+        {
+          "name": "build/Release/audify.node",
+          "type": "0",
+          "size": 162816,
+          "sha256": "ba9be079733bf4fc5958bcc898124757d1342805d43fd9fdf1fdfb57c3bdc2b2",
+          "peMachine": 34404
+        },
+        {
+          "name": "build/Release/opus.dll",
+          "type": "0",
+          "size": 454656,
+          "sha256": "f89de06563f996693b3de3185939fb12fa61f02b1d33ab556cd774105d21c13d",
+          "peMachine": 34404
+        },
+        {
+          "name": "build/Release/rtaudio.dll",
+          "type": "0",
+          "size": 219136,
+          "sha256": "0d5b3cf7c40dbcc6d4688977ed3e3f57b255a71e590fe750759516c7563d9b1d",
+          "peMachine": 34404
+        }
+      ],
+      "napi": 10
+    },
+    {
+      "id": "dotnet-sdk-win-x64",
+      "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.427/dotnet-sdk-8.0.427-win-x64.zip",
+      "digest": {
+        "algorithm": "sha512",
+        "encoding": "hex",
+        "value": "a4dd6eb2bf2a2f6fb10997d3e044a229b23ad96a5c86d20494687e34ee73b537d7bd14488ce14cded6917f6778da4d66360e2734020b7ef487d0f29ab144489d"
+      },
+      "version": "8.0.427",
+      "provenance": "Microsoft .NET 8 release metadata; SDK metadata read by HTTP Range, complete SDK not fetched",
+      "scope": "internal"
+    },
+    {
+      "id": "ffmpeg-ffmpeg-win32-x64.gz",
+      "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffmpeg-win32-x64.gz",
+      "digest": {
+        "algorithm": "sha256",
+        "encoding": "hex",
+        "value": "8883a3dffbd0a16cf4ef95206ea05283f78908dbfb118f73c83f4951dcc06d77"
+      },
+      "version": "b6.1.1",
+      "provenance": "GitHub release API digest; payload not downloaded",
+      "size": 29581307,
+      "scope": "internal",
+      "kind": "archive"
+    },
+    {
+      "id": "ffmpeg-ffmpeg-win32-x64",
+      "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffmpeg-win32-x64",
+      "digest": {
+        "algorithm": "sha256",
+        "encoding": "hex",
+        "value": "04e1307997530f9cf2fe35cba2ca7e8875ca91da02f89d6c7243df819c94ad00"
+      },
+      "version": "b6.1.1",
+      "provenance": "GitHub release API digest; payload not downloaded",
+      "size": 82797568,
+      "scope": "internal",
+      "kind": "expanded"
+    },
+    {
+      "id": "ffmpeg-win32-x64.README",
+      "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/win32-x64.README",
+      "digest": {
+        "algorithm": "sha256",
+        "encoding": "hex",
+        "value": "a636a7183c58006351acbaf35303c0ed85c6e1320fd4e80de453ba6157de6311"
+      },
+      "version": "b6.1.1",
+      "provenance": "GitHub release API digest; payload not downloaded",
+      "size": 39494,
+      "scope": "internal",
+      "kind": "notice"
+    },
+    {
+      "id": "ffmpeg-win32-x64.LICENSE",
+      "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/win32-x64.LICENSE",
+      "digest": {
+        "algorithm": "sha256",
+        "encoding": "hex",
+        "value": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+      },
+      "version": "b6.1.1",
+      "provenance": "GitHub release API digest; payload not downloaded",
+      "size": 35147,
+      "scope": "internal",
+      "kind": "notice"
+    },
+    {
+      "id": "nuget-microsoft.windows.sdk.net.ref",
+      "version": "10.0.19041.56",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.net.ref/10.0.19041.56/microsoft.windows.sdk.net.ref.10.0.19041.56.nupkg",
+      "digest": {
+        "algorithm": "sha512",
+        "encoding": "base64",
+        "value": "s3ZqfV9sY1k+SsFuEzJ9c20deuLVKW60BhU4I/jHktb9CRlCq37EwmvqYf68OeNiUW+tQdSpSxYVhM7CDbzl4A=="
+      },
+      "size": 9403477,
+      "scope": "native-restore",
+      "provenance": "https://api.nuget.org/v3/catalog0/data/2024.11.12.02.18.52/microsoft.windows.sdk.net.ref.10.0.19041.56.json",
+      "metadataDependencyGroupsHaveNoDependencies": true
+    },
+    {
+      "id": "nuget-microsoft.net.illink.tasks",
+      "version": "8.0.33",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.net.illink.tasks/8.0.33/microsoft.net.illink.tasks.8.0.33.nupkg",
+      "digest": {
+        "algorithm": "sha512",
+        "encoding": "base64",
+        "value": "vtHOb5B7NHm4HenhxTYi2TP18wvKCSYknMmS1fKTKW8xWPYkzc240HocCrSckaBFIjwkSj1bA5VsfPJF7emexQ=="
+      },
+      "size": 1442636,
+      "scope": "native-restore",
+      "provenance": "https://api.nuget.org/v3/catalog0/data/2026.10.25.18.16.23/microsoft.net.illink.tasks.8.0.33.json",
+      "metadataDependencyGroupsHaveNoDependencies": true
+    },
+    {
+      "id": "nuget-microsoft.netcore.app.runtime.win-x64",
+      "version": "8.0.33",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.win-x64/8.0.33/microsoft.netcore.app.runtime.win-x64.8.0.33.nupkg",
+      "digest": {
+        "algorithm": "sha512",
+        "encoding": "base64",
+        "value": "sK+4Xj/iglM4b1QnXeOzdJlQ3pFNKRJntXfzbryAGcAIzrL4BTicSV9m7C/iPvx+tHOPJzMGsafj1e1q5pfuIA=="
+      },
+      "size": 36218190,
+      "scope": "native-restore",
+      "provenance": "https://api.nuget.org/v3/catalog0/data/2026.10.25.17.58.34/microsoft.netcore.app.runtime.win-x64.8.0.33.json",
+      "metadataDependencyGroupsHaveNoDependencies": true
+    },
+    {
+      "id": "nuget-microsoft.netcore.app.host.win-x64",
+      "version": "8.0.33",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.host.win-x64/8.0.33/microsoft.netcore.app.host.win-x64.8.0.33.nupkg",
+      "digest": {
+        "algorithm": "sha512",
+        "encoding": "base64",
+        "value": "bYAkgv8g2GYhHg2u1GP1t2bFix6iDccWH/twjmjh89Bl+4auwlEhuzx9CFP3ae5EFhAsC7GXclZSuUUrom1/gQ=="
+      },
+      "size": 5478860,
+      "scope": "native-restore",
+      "provenance": "https://api.nuget.org/v3/catalog0/data/2026.10.25.18.20.47/microsoft.netcore.app.host.win-x64.8.0.33.json",
+      "metadataDependencyGroupsHaveNoDependencies": true
+    },
+    {
+      "id": "nuget-microsoft.netcore.app.ref",
+      "version": "8.0.33",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.ref/8.0.33/microsoft.netcore.app.ref.8.0.33.nupkg",
+      "digest": {
+        "algorithm": "sha512",
+        "encoding": "base64",
+        "value": "sT+TrpGAW5ohk1RNlNS+c7QI33CMS/paqBA++RpBvQhBe5RK4qCeYGVQwIvSjb/v/Rh4E8Qv3T8iyacXeomHGA=="
+      },
+      "size": 6767520,
+      "scope": "native-restore",
+      "provenance": "https://api.nuget.org/v3/catalog0/data/2026.10.25.18.10.43/microsoft.netcore.app.ref.8.0.33.json",
+      "metadataDependencyGroupsHaveNoDependencies": true
+    },
+    {
+      "id": "7zip",
+      "url": "https://github.com/electron-userland/electron-builder-binaries/releases/download/7zip@1.0.0/7zip-win-x64.tar.gz",
+      "digest": {
+        "algorithm": "sha256",
+        "encoding": "hex",
+        "value": "be071f15bd6da2f78fe81c6ddef2009b0c4d8a51f36b780cb806c7e6df95e1b3"
+      },
+      "version": "7zip@1.0.0",
+      "scope": "internal",
+      "provenance": "SRI-pinned app-builder-lib@26.15.3 toolsets source; modern wrapper toolsets explicitly selected, not compatibility-tested"
+    },
+    {
+      "id": "nsis",
+      "url": "https://github.com/electron-userland/electron-builder-binaries/releases/download/nsis@1.2.1/nsis-bundle-3.12.tar.gz",
+      "digest": {
+        "algorithm": "sha256",
+        "encoding": "hex",
+        "value": "56997fdefe25e7928a1a68b4583d08b240b66cf660234053b20131a74cc082f4"
+      },
+      "version": "nsis@1.2.1",
+      "scope": "installer",
+      "provenance": "SRI-pinned app-builder-lib@26.15.3 toolsets source; modern wrapper toolsets explicitly selected, not compatibility-tested"
+    },
+    {
+      "id": "rcedit",
+      "url": "https://github.com/electron-userland/electron-builder-binaries/releases/download/win-codesign@1.1.0/rcedit-windows-2_0_0.zip",
+      "digest": {
+        "algorithm": "sha256",
+        "encoding": "hex",
+        "value": "c66591ebe0919c60231f0bf79ff223e6504bfa69bc13edc1fa8bfc6177b73402"
+      },
+      "version": "win-codesign@1.1.0",
+      "scope": "internal",
+      "provenance": "SRI-pinned app-builder-lib@26.15.3 toolsets source; modern wrapper toolsets explicitly selected, not compatibility-tested"
+    },
+    {
+      "id": "windows-signing-kits",
+      "url": "https://github.com/electron-userland/electron-builder-binaries/releases/download/win-codesign@1.1.0/windows-kits-bundle-10_0_26100_0.zip",
+      "digest": {
+        "algorithm": "sha256",
+        "encoding": "hex",
+        "value": "284f18a2fde66e6ecfbefc3065926c9bfdf641761a9e6cd2bd26e18d1e328bf7"
+      },
+      "version": "win-codesign@1.1.0",
+      "scope": "installer",
+      "provenance": "SRI-pinned app-builder-lib@26.15.3 toolsets source; modern wrapper toolsets explicitly selected, not compatibility-tested"
+    }
+  ],
+  "blockers": [
+    "No permission to execute foreign code",
+    "Offline npm/native/tool cache not hydrated and verified",
+    "NuGet assets/lock graph not generated by the pinned SDK; offline bootstrap and receipt required",
+    "Approved isolated builder environment/tool tree receipt missing",
+    "Approved internal-only packaging profile not generated; checked-in startup/build guards remain unconditional",
+    "Native/Electron/ASAR/tar compatibility not exercised",
+    "Redistribution notices/corresponding FFmpeg source and signing not completed for release"
+  ]
+}

@@ -1,0 +1,1244 @@
+{
+  "date": "2026-10-27",
+  "source": "src/main/phase-ipc.js",
+  "status": "static-policy-tested; runtime-not-run",
+  "commands": [
+    {
+      "kind": "on",
+      "channel": "ui-language",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "confirm-close-approved",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "updates:state",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "updates:check",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "updates:skip",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "updates:download",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "updates:install",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "updates:open",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "get-displays",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "get-output-devices",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "app-audio:list",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "app-audio:status",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "diagnose-audio",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "repair-audio",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "get-settings",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "instances:status",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "floating:toggle",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "floating:is-open",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "floating:snap",
+      "roles": [
+        "admin",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "floating:size",
+      "roles": [
+        "admin",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "floating:snap",
+      "roles": [
+        "admin",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "floating:size",
+      "roles": [
+        "admin",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "floating:close",
+      "roles": [
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "visualizer:geometry-lock",
+      "roles": [
+        "admin",
+        "visualizer",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "visualizer:geometry-lock-get",
+      "roles": [
+        "admin",
+        "visualizer",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "open-visualizer",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "close-visualizer",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "show-clock",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "visualizer-open-displays",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "visualizer-is-open",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "get-visualizer-status",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "update-config",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 16777216,
+      "perSecond": 60,
+      "burst": 120,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "patch-config",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 16777216,
+      "perSecond": 60,
+      "burst": 120,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "lyrics-clock",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "settings-conflict:resolve",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "preview:subscribe",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "nowplaying:subscribe",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "request-config",
+      "roles": [
+        "visualizer",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "file:export-json",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 16777216,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "file:import-json",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "md-live",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "audio-meter",
+      "roles": [
+        "visualizer",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "visualizer-message",
+      "roles": [
+        "visualizer",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "report-audio-devices",
+      "roles": [
+        "admin",
+        "visualizer",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "report-video-devices",
+      "roles": [
+        "admin",
+        "visualizer",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "presets:list",
+      "roles": [
+        "admin",
+        "visualizer",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "presets:head",
+      "roles": [
+        "admin",
+        "visualizer",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "presets:since",
+      "roles": [
+        "admin",
+        "visualizer",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "presets:save",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 524288,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "presets:delete",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "presets:save-many",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 67108864,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "presets:import-milk",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "presets:import-text",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:pick-textures",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:pick-sprites",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:library-discover",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "logo-lib:import",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "media-lib:import",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "lyrics-lib:import",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "media:pick-video",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "export:pick-audio",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "presets:open-folder",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "record:save",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 268435456,
+      "perSecond": 2,
+      "burst": 2,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "record:snapshot",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 67108864,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "snapshot:save",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 67108864,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:textures",
+      "roles": [
+        "admin",
+        "visualizer",
+        "floating",
+        "thumbs",
+        "exporter"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:texture",
+      "roles": [
+        "admin",
+        "visualizer",
+        "floating",
+        "thumbs",
+        "exporter"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 256,
+      "burst": 512,
+      "inFlight": 32,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:library-pick",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:library-rescan",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:library-import",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "thumbs:ready",
+      "roles": [
+        "thumbs"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "thumbs:done",
+      "roles": [
+        "thumbs"
+      ],
+      "maxBytes": 4194304,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:thumbs",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:sprites",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:sprite",
+      "roles": [
+        "admin",
+        "visualizer",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "milkdrop:sprite-image",
+      "roles": [
+        "admin",
+        "visualizer",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "logo-lib:list",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "media-lib:list",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "lyrics-lib:list",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "nowplaying:status",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "lyrics-lib:snapshot",
+      "roles": [
+        "admin",
+        "visualizer",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "nowplaying:current",
+      "roles": [
+        "admin",
+        "visualizer",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "logo-lib:read",
+      "roles": [
+        "admin",
+        "visualizer",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "lyrics-lib:read",
+      "roles": [
+        "admin",
+        "visualizer",
+        "floating"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "logo-lib:remove",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "media-lib:remove",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "lyrics-lib:remove",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "lyrics-lib:update",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 4194304,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "export:gpu-available",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "export:cancel",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "export:pick-output",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "group": "interaction",
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "export:start",
+      "roles": [
+        "admin"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 1,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "handle",
+      "channel": "export:frame",
+      "roles": [
+        "exporter"
+      ],
+      "maxBytes": 134217728,
+      "perSecond": 240,
+      "burst": 240,
+      "inFlight": 1,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "export:ready",
+      "roles": [
+        "exporter"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "export:progress",
+      "roles": [
+        "exporter"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "export:finish",
+      "roles": [
+        "exporter"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "export:cancelled",
+      "roles": [
+        "exporter"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    },
+    {
+      "kind": "on",
+      "channel": "export:error",
+      "roles": [
+        "exporter"
+      ],
+      "maxBytes": 65536,
+      "perSecond": 120,
+      "burst": 240,
+      "inFlight": 8,
+      "schema": "Executable predicate in phase-ipc.js; tested without loading application"
+    }
+  ]
+}

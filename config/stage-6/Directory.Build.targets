@@ -1,0 +1,4 @@
+<Project>
+  <!-- Local test COPY only, after the explicit authorization in execution-scope.json.
+       native/Directory.Build.targets in the source repository remains blocked. -->
+</Project>

@@ -1,0 +1,1724 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-10-27",
+  "baseCommit": "620faf4b598b8ccbc6aecdbaf030dd870c7f47b0",
+  "changes": [
+    {
+      "path": "src/main/main.js",
+      "change": "modified",
+      "reason": "Remove MCP/OSC/network/RGB/texture services, startup/shutdown/IPC/relay consumers and embedded network automation. Preserve local audio, preview, lyrics, md-follow and sprite delivery."
+    },
+    {
+      "path": "src/main/preload-admin.js",
+      "change": "modified",
+      "reason": "Remove excluded integration commands/events from exposed renderer APIs."
+    },
+    {
+      "path": "src/main/preload-visualizer.js",
+      "change": "modified",
+      "reason": "Remove excluded integration commands/events from exposed renderer APIs."
+    },
+    {
+      "path": "src/shared/defaults.js",
+      "change": "modified",
+      "reason": "Remove default integration configuration and secrets without changing visual/audio parameters."
+    },
+    {
+      "path": "src/admin/admin.js",
+      "change": "modified",
+      "reason": "Remove integration cards, controls, polling and startup; preserve local timeline/clipdeck/tempo/studio."
+    },
+    {
+      "path": "src/admin/index.html",
+      "change": "modified",
+      "reason": "Unlink removed UI modules and load the pure config policy."
+    },
+    {
+      "path": "src/admin/scene-panels.js",
+      "change": "modified",
+      "reason": "Remove only the Art-Net panel; retain layers, effects and geometry controls."
+    },
+    {
+      "path": "src/admin/autovj.js",
+      "change": "modified",
+      "reason": "Remove OSC beat/clock forwarding while retaining local tempo.update, bars, scene scheduling and UI."
+    },
+    {
+      "path": "src/visualizer/visualizer.js",
+      "change": "modified",
+      "reason": "Delete OSC telemetry and hardware-lighting palette sampling only. Keep audio.update, draw pipeline, mdMonitor/mdPreset and meter fields."
+    },
+    {
+      "path": "src/main/mcp-server.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/main/mcp-stdio.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/main/osc-server.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/main/osc-out.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/main/osc-query.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/main/openrgb.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/main/artnet.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/main/dynamic-lighting.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/main/lighting-identity.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/main/texture-share.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/shared/mcp.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/shared/osc-tree.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/shared/osc-mdns.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/shared/openrgb-protocol.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/shared/lighting-render.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/shared/shared-texture.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/admin/mcp-panel.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/admin/control.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/admin/stream.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/admin/openrgb-panel.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/admin/lighting-general.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/admin/texture-panel.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/web/overlay-diag.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/web/overlay.html",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/web/remote.html",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/web/remote.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/web/web-shim.js",
+      "change": "removed",
+      "reason": "Excluded integration implementation or remote browser surface."
+    },
+    {
+      "path": "src/admin/clipdeck-panel.js",
+      "change": "modified",
+      "reason": "Redirect only the shared local action dispatcher; action implementations preserved verbatim."
+    },
+    {
+      "path": "src/main/stream-server.js",
+      "change": "removed",
+      "reason": "HTTP/WebSocket server and camera relay implementation removed."
+    },
+    {
+      "path": "src/visualizer/modes/media.js",
+      "change": "modified",
+      "reason": "Remove browser/camera relay, IPC frame pumping and HTTP media URL routing; keep local file video processing and drawing."
+    },
+    {
+      "path": "src/admin/transition-panel.js",
+      "change": "modified",
+      "reason": "Design revision 1.3: explain visual scene transitions without changing transition logic."
+    },
+    {
+      "path": "src/shared/icons.js",
+      "change": "modified",
+      "reason": "Design revision 1.3: all 119 UI glyphs redrawn as minimal Phase Flow contours; SVG/canvas/masks use the same geometry."
+    },
+    {
+      "path": "src/shared/presets-shaders.js",
+      "change": "modified",
+      "reason": "Design revision 1.3: add two independently selectable local GLSL presets; all original shader bodies/controls remain."
+    },
+    {
+      "path": "src/visualizer/modes/shaderhost.js",
+      "change": "modified",
+      "reason": "Revision 1.4: use compositor dimensions, removing a second renderScale multiplication for background shaders."
+    },
+    {
+      "path": "src/admin/milkdrop-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.4: built-in preset tooltip identifies the function; preset authors retained."
+    },
+    {
+      "path": "native/app-audio-helper/Program.cs",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "native/smtc-helper/Program.cs",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/admin.css",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/analysis-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/aspect-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/group-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/logo-lib-ui.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/lyrics-lib-ui.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/mapping-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/media-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/milkdrop-editor.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/milkdrop-gen.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/modulation-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/nowplaying-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/perform-view.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/preview.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/record-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/scenegen.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/settings.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/studio.css",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/studio.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/template-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/text-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/timeline-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/admin/updates-panel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/exporter/exporter.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/exporter/index.html",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/app-capture.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/audio-frame.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/drum-hits.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/fault-guard.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/instances.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/logo-library.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/loopback-helper.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/lyrics-library.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/media-file.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/media-library.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/media-session.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/milkdrop-import.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/milkdrop-sprite-files.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/milkdrop-textures.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/milkdrop-thumbs.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/native-audio.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/nav-guard.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/preload-exporter.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/preload-thumbs.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/presets-store.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/settings-guard.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/video-decode.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/main/zip-reader.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/adaptive-theme.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/analysis.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/app-audio.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/aspect.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/audio-devices.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/audio-tags.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/autovj.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/clipdeck.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/demo-audio.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/display-match.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/formulas-extra.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/formulas.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/gif-anim.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/i18n.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/late-event.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/logo-runtime.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/lyrics-clock.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/lyrics-sync.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/lyrics.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/media-url.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop-audio.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop-cycle.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop-edit.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop-generator.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop-hlsl.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop-library.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop-mashup.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop-shader.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop-sprites.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/milkdrop.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/mode-catalog.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/modulation.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/nowplaying.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/onset.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/presets-milkdrop.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/presets.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/recorder.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/showclock.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/solids.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/spectrum.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/stereo-bands.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/templates.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/tempo.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/timeline-edit.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/timeline.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/transition.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/shared/warp.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/thumbs/index.html",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/thumbs/thumbs.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/audio.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/gif-player.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/index.html",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/layers.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/mapper.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/backgrounds-extra.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/backgrounds-gen.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/backgrounds-gen2.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/backgrounds.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/bars.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/blocks.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/centerbars.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/circular.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/dots.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/extras.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/generative.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/generative2.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/geometry3d.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/glow.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/gradient.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/milkdrop.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/nowplaying.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/orb.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/particles.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/radialwave.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/ribbon.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/round-image.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/spectrogram.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/sprites.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/starburst.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/terrain.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/text.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/tunnel.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/modes/wave.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/postfx-extra.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/postfx.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "src/visualizer/visualizer.css",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/bench-lib.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/bench.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/check-runtime.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/gen-icons.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/milkdrop-compile-rate.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/milkdrop-corpus.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/milkdrop-render-rate.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/milkdrop-switch-cost.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/prepare-app-audio.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/prepare-smtc.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/rebuild-audify.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "scripts/test.js",
+      "change": "modified",
+      "reason": "Revision 1.5: English comments and canonical English captions; copyright, identifiers and mathematical operations retained. Comment/AST and shader algorithm checks recorded separately."
+    },
+    {
+      "path": "native/app-audio-helper/AppAudioHelper.csproj",
+      "change": "modified",
+      "reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "package.json",
+      "change": "modified",
+      "reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    }
+  ],
+  "approvedProtectedEdits": [
+    {
+      "path": "src/visualizer/visualizer.js",
+      "afterGitBlobSha1": "5bee3d8c53e8ebe0fa7d06c99e6bf257bf8e506b",
+      "reason": "Delete OSC telemetry and hardware-lighting palette sampling only. Keep audio.update, draw pipeline, mdMonitor/mdPreset and meter fields.",
+      "previousApprovedGitBlobSha1": "5b68a1701de8d4a5fe1b101ab5bc4570e57fa2f0",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/visualizer/modes/media.js",
+      "afterGitBlobSha1": "321832c7a28502c48f38927aecc587195ab890a9",
+      "reason": "Remove browser/camera relay, IPC frame pumping and HTTP media URL routing; keep local file video processing and drawing.",
+      "previousApprovedGitBlobSha1": "321832c7a28502c48f38927aecc587195ab890a9",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/main/native-audio.js",
+      "afterGitBlobSha1": "3425c646703538f5295fb95738b01cca5b633651",
+      "reason": "Only bundled Electron self runner; no findNode/PATH/external runtime; sanitized child environment. Binary frame parser unchanged.",
+      "previousApprovedGitBlobSha1": "3425c646703538f5295fb95738b01cca5b633651",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/main/app-capture.js",
+      "afterGitBlobSha1": "31dc804ead254c13c0628c7a98b8cb9534b76151",
+      "reason": "Only packaged per-app helper, no development or shell/PATH discovery; sanitized spawn environment.",
+      "previousApprovedGitBlobSha1": "31dc804ead254c13c0628c7a98b8cb9534b76151",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/admin/preview.js",
+      "afterGitBlobSha1": "616180a9b6caf83ef44f139f174e1debca8618ea",
+      "reason": "Design 1.2, user-authorized six-stage implementation 2026-10-27: admin preview constructor uses PhaseLayerPreview.Stack; setPaused updates thumbnail labels. Output renderer, audio.update, modulation and stack.draw unchanged. Covered-layer capture is confined to the admin subclass. Validated in docs/design/validation/runtime.json.",
+      "previousApprovedGitBlobSha1": "99b89348a8a41b5ab9f10d3dfd6ead3587130817",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/shared/presets-shaders.js",
+      "afterGitBlobSha1": "ea766d809f9444100a032f2717e698e3c49e7ec3",
+      "localChannelReason": "Append independent HAL optics shaders. Existing algorithms verified by design.test.cjs.",
+      "reason": "Revision 1.4: compatible NMS name plus separate star/nebula resources; original pre-Phase shader definitions retained.",
+      "previousApprovedGitBlobSha1": "81f7345a039e776cb77e27ebd289ba8a25625c7c",
+      "revision15Reason": "Revision 1.5: reworked Phase Flowing Light; NMS speed limits 5; old shader algorithms preserved; English metadata/comments.",
+      "revision16Reason": "Revision 1.6: Flowing Light speed maximum 5; existing shader mathematics retained; English source comments."
+    },
+    {
+      "path": "src/visualizer/modes/shaderhost.js",
+      "afterGitBlobSha1": "7f9cb13ff8491afcb6abf404d19c847390baaf2c",
+      "reason": "Revision 1.4: use compositor dimensions, removing a second renderScale multiplication for background shaders.",
+      "previousApprovedGitBlobSha1": "7f9cb13ff8491afcb6abf404d19c847390baaf2c",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/defaults.js",
+      "afterGitBlobSha1": "759a4dc64e6e9efb203507363a7bef310e2916ae",
+      "reason": "Revision 1.4: default static text PHASE; existing saved user text and upstream notices retained."
+    },
+    {
+      "path": "native/app-audio-helper/Program.cs",
+      "afterGitBlobSha1": "c4fbc5af21f6989360a85d52becc233b4f85aea6",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "d6a02f9b2bfd41d437546fb6f1d7425d1c8fc82d",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/main/audio-frame.js",
+      "afterGitBlobSha1": "89ddb5b6ea4e26bc7200c7317c8ae9deb09a67c5",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "89ddb5b6ea4e26bc7200c7317c8ae9deb09a67c5",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/main/loopback-helper.js",
+      "afterGitBlobSha1": "9937aaea52de2e7214a989802101ca770dfa2aa4",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "9937aaea52de2e7214a989802101ca770dfa2aa4",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/analysis.js",
+      "afterGitBlobSha1": "26c41bd3108848ba8eb89f02be8974d40021caa3",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "26c41bd3108848ba8eb89f02be8974d40021caa3",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/app-audio.js",
+      "afterGitBlobSha1": "386acf8fa15e29476a72a4f87f49bbbbcfacb559",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "386acf8fa15e29476a72a4f87f49bbbbcfacb559",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/aspect.js",
+      "afterGitBlobSha1": "d6272ed17dacc6c28d0931944ffa8f55d8dc025d",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "d6272ed17dacc6c28d0931944ffa8f55d8dc025d",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/audio-devices.js",
+      "afterGitBlobSha1": "90c882e5850da6bca7405b7534d77688e44be67b",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "90c882e5850da6bca7405b7534d77688e44be67b",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/audio-tags.js",
+      "afterGitBlobSha1": "788cd86155d0c91b62b8ca23ad32d8c75c52e492",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "17af44085de6bb147290eca2e20164e448420268",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/shared/autovj.js",
+      "afterGitBlobSha1": "1f1475c38fb699605725fbfd3bbcd216581fc9e1",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "1f1475c38fb699605725fbfd3bbcd216581fc9e1",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/clipdeck.js",
+      "afterGitBlobSha1": "2e995a404b310ac16c9975e0b482b15bb7479daf",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "2e995a404b310ac16c9975e0b482b15bb7479daf",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/demo-audio.js",
+      "afterGitBlobSha1": "fd99a316fcb9271133e7aa243e5f74dbaa4dab6c",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "173d202c62ab7b4fb32598aea90f5899fc699923",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/shared/display-match.js",
+      "afterGitBlobSha1": "c105a210eed44c16e561d9cd5939b3e438034077",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "c105a210eed44c16e561d9cd5939b3e438034077",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/formulas-extra.js",
+      "afterGitBlobSha1": "255b878ae9bb50a29d4616128e331ec0c70ccbba",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "255b878ae9bb50a29d4616128e331ec0c70ccbba",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/formulas.js",
+      "afterGitBlobSha1": "0a34932bb20c99534659ff85c4f659be6fc1446d",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "0a34932bb20c99534659ff85c4f659be6fc1446d",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/gif-anim.js",
+      "afterGitBlobSha1": "3848ce9126c5a597a0b829888e0137ae006e1e99",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "3848ce9126c5a597a0b829888e0137ae006e1e99",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/late-event.js",
+      "afterGitBlobSha1": "8bc6723bfb644316a605e2fc943d2b1666bd4277",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "08bf8134bce12b0632443db9f99c60b740c6ac79",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/shared/logo-runtime.js",
+      "afterGitBlobSha1": "3d09a7b05f90d51a9302ba198e840a3fad3eefd4",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "5e9b0309252abfc1ec70423175c0aeef5ed2736c",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/shared/lyrics-clock.js",
+      "afterGitBlobSha1": "5aff1ccc4e624ddc3f688decdc52a6d09181cc69",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "5aff1ccc4e624ddc3f688decdc52a6d09181cc69",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/lyrics-sync.js",
+      "afterGitBlobSha1": "bf4148af8b9b8fc2e22d2672745ae8ddfc00c3c0",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "bf4148af8b9b8fc2e22d2672745ae8ddfc00c3c0",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/lyrics.js",
+      "afterGitBlobSha1": "9668c1e0860119c78f22325fb5d74ef7b506cd8f",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "af7229449fc46ceccb34fa258c7fc41eeff0263a",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/shared/media-url.js",
+      "afterGitBlobSha1": "845e5cb240c159d138d20210c1a351862204d4e3",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "845e5cb240c159d138d20210c1a351862204d4e3",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/milkdrop-audio.js",
+      "afterGitBlobSha1": "a8a15061bb78ca544e11651728c2e84c6ae08908",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "35cd015b8409a6c72b54455a6ba403d7247e68a3",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/shared/milkdrop-cycle.js",
+      "afterGitBlobSha1": "5038115fc2381074c612f3a231c967bb78741c74",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "5038115fc2381074c612f3a231c967bb78741c74",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/milkdrop-edit.js",
+      "afterGitBlobSha1": "40a62552e6e872009769ae52819031a9d1c1a06a",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "40a62552e6e872009769ae52819031a9d1c1a06a",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/milkdrop-generator.js",
+      "afterGitBlobSha1": "0176be00dd5e8cec146d1a74d67ce0339f71bc67",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "d7b80da5e09ee5c6e5bee2e81b36754d6844ca1c",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/shared/milkdrop-hlsl.js",
+      "afterGitBlobSha1": "f95a7871a3b9e0aeea9ad4bf0336474223e4cc38",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "f95a7871a3b9e0aeea9ad4bf0336474223e4cc38",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/milkdrop-library.js",
+      "afterGitBlobSha1": "a443723566f83baa57c7b4c6689a45913923d5d4",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "2083f7282e2d7c5618312746b920035b76ae8c8f",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/shared/milkdrop-mashup.js",
+      "afterGitBlobSha1": "cfd434e5a90eb18afdd57f2d6ba47ce090392968",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "cfd434e5a90eb18afdd57f2d6ba47ce090392968",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/milkdrop-shader.js",
+      "afterGitBlobSha1": "bb9f8f89fcf0712ac6dffdec368f2a6a7c17c6d3",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "6cd3b1a9a230d62ada35f84ccbf54375d3d7e893",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/shared/milkdrop-sprites.js",
+      "afterGitBlobSha1": "f1eb90ba4cb58ffe0650e98637e25d16c4c91ca7",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "4516ed4598930558c974f4163f89989bbca89114",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/shared/milkdrop.js",
+      "afterGitBlobSha1": "b3c07abad38f2aad4d05acb190884ade146c21bd",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "1a14007d95fa78ee3d0f03f8b34c8d17f1247756",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/shared/mode-catalog.js",
+      "afterGitBlobSha1": "421d99aa3b064204e2cdd5a54e3e040ad05eaada",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "421d99aa3b064204e2cdd5a54e3e040ad05eaada",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/modulation.js",
+      "afterGitBlobSha1": "8966083277223862db5068c6f75cebcbcb2358b1",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "7fcf2756fce51dc60a7b87007bf6007041910651",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/shared/nowplaying.js",
+      "afterGitBlobSha1": "28ea07fe79ce9566d60793fe1ffdfc2f07d9c4a0",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "d203a7f176eb6f673cc1b1e2c9e8c75013931803",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/shared/onset.js",
+      "afterGitBlobSha1": "2fbd2f9afddbadc662b459c4f424b63bbddb3b9e",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "2fbd2f9afddbadc662b459c4f424b63bbddb3b9e",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/presets-milkdrop.js",
+      "afterGitBlobSha1": "02d5c7ea21fb729e1b705cd414fd6b0f903f5bee",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "02d5c7ea21fb729e1b705cd414fd6b0f903f5bee",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/presets.js",
+      "afterGitBlobSha1": "e81a3d85e3d686c15fa1ec9fec714227eac512b3",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "e4244ed775a3340b176a2003cfa9b6676f9771b1",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/shared/showclock.js",
+      "afterGitBlobSha1": "8c72491a6f6cf9cd6147f01450d5764b432b60a0",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "8c72491a6f6cf9cd6147f01450d5764b432b60a0",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/solids.js",
+      "afterGitBlobSha1": "7c41c495952da9fca0293d54af3ce9e46ac3e69c",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "9a1d1efb89623b9cde34a8d6f6cc4c88ce051666",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/shared/spectrum.js",
+      "afterGitBlobSha1": "1a19103280ed71ca3607e3d9cdff9da0858de1cb",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "1a19103280ed71ca3607e3d9cdff9da0858de1cb",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/stereo-bands.js",
+      "afterGitBlobSha1": "5bc2efb8a55d66c0d5a7ebd041a96d89175794e2",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "5bc2efb8a55d66c0d5a7ebd041a96d89175794e2",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/templates.js",
+      "afterGitBlobSha1": "ca99c16c022b69667d300fb2970a1e968b6a3f21",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "e5f4791aa3dcbc3581fc42cae893dfd3fb81b3e1",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/shared/tempo.js",
+      "afterGitBlobSha1": "8b65f0608afd243d96f038f5ec1137b9fb2f3481",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "8b65f0608afd243d96f038f5ec1137b9fb2f3481",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/timeline-edit.js",
+      "afterGitBlobSha1": "7808bdf38a443cd7f8958ea43375d7acdeaf08f1",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "7808bdf38a443cd7f8958ea43375d7acdeaf08f1",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/timeline.js",
+      "afterGitBlobSha1": "2cab650d70cc7c90d46206e1835365f7f8701b39",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "2cab650d70cc7c90d46206e1835365f7f8701b39",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/shared/transition.js",
+      "afterGitBlobSha1": "b829356833f6efe6b4fdf06f34e8fe711d4ee0c7",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "ffff29f0c999f943e110cc3e45c6e5d813ecc7e4",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/shared/warp.js",
+      "afterGitBlobSha1": "00f260bb2bafa2f26e340726042ce41d6f06d9ee",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "00f260bb2bafa2f26e340726042ce41d6f06d9ee",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/audio.js",
+      "afterGitBlobSha1": "ad9d01b5be26d05f03fc4a29dd57bf7eee16ee7b",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "ad9d01b5be26d05f03fc4a29dd57bf7eee16ee7b",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/gif-player.js",
+      "afterGitBlobSha1": "f8ce71ebbf1d62314990f011e3b37fc13b2a3a4d",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "958a8f37d2a244c859cdd0e99dc645ea6489fa71",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/visualizer/index.html",
+      "afterGitBlobSha1": "39f710c49814dd536d73ed946f09ff6291ad8ad5",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "39f710c49814dd536d73ed946f09ff6291ad8ad5",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/layers.js",
+      "afterGitBlobSha1": "53d529d5e319023e5b47bf04c2a2466c5db74201",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "f6b796e248fcd5229e1b21b4c9d14ddb8de8db1b",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/visualizer/mapper.js",
+      "afterGitBlobSha1": "214b69cf82c2ddcb64506f5a717d0317bbc365b0",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "e92e087daf159f339d4907567031946c963cbd49",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/visualizer/modes/backgrounds-extra.js",
+      "afterGitBlobSha1": "1e2ea4dd5132b705cfe8a2f1a8812627e96eb136",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "1e2ea4dd5132b705cfe8a2f1a8812627e96eb136",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/backgrounds-gen.js",
+      "afterGitBlobSha1": "54101013c5bc29f4dab5eaadbdfb1ecad7f46967",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "d99bb60fc9301b03fbf3a25ec79935b0330e8c4b",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/visualizer/modes/backgrounds-gen2.js",
+      "afterGitBlobSha1": "b5c58cb5387aa6240ae9b2ae9ade5f85646a6377",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "b5c58cb5387aa6240ae9b2ae9ade5f85646a6377",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/backgrounds.js",
+      "afterGitBlobSha1": "91764fa7c8829ecb4a5a854ceeea9fc6a7420f6a",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "91764fa7c8829ecb4a5a854ceeea9fc6a7420f6a",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/bars.js",
+      "afterGitBlobSha1": "ea273912d3ed22bc1e9b9106e63f2dbc72882c6c",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "7805f3f8195cbd76429e169b591f3728f9edfdff",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/visualizer/modes/blocks.js",
+      "afterGitBlobSha1": "c591776dc95269da794a69662c0f6624a7f4ae87",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "c591776dc95269da794a69662c0f6624a7f4ae87",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/centerbars.js",
+      "afterGitBlobSha1": "81b91daa1dee3fdc2eddd56b27a013dadbff3a03",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "81b91daa1dee3fdc2eddd56b27a013dadbff3a03",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/circular.js",
+      "afterGitBlobSha1": "7bc16bb49ff47ae486a35a3f943310a8ef056f8f",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "7bc16bb49ff47ae486a35a3f943310a8ef056f8f",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/dots.js",
+      "afterGitBlobSha1": "52407621ba2c1439d003b8dc12784c2f499855a5",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "52407621ba2c1439d003b8dc12784c2f499855a5",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/extras.js",
+      "afterGitBlobSha1": "5bd7bb60d831554955eabe6abb54c52b533f63d0",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "0710544375c8219e6e63735879e6069cae6b0bf2",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/visualizer/modes/generative.js",
+      "afterGitBlobSha1": "5a73c36b4dfb9f07679824b66913a36ff5b0868f",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "5a73c36b4dfb9f07679824b66913a36ff5b0868f",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/generative2.js",
+      "afterGitBlobSha1": "e174747947738f3d2e68c17a90c483a223e4c2f2",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "e174747947738f3d2e68c17a90c483a223e4c2f2",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/geometry3d.js",
+      "afterGitBlobSha1": "f6c290e76a811537a55c830be182b8446dc06f01",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "f6c290e76a811537a55c830be182b8446dc06f01",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/glow.js",
+      "afterGitBlobSha1": "92de4d3184220ec9564e6b6f46e9c8e94b8dca67",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "92de4d3184220ec9564e6b6f46e9c8e94b8dca67",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/gradient.js",
+      "afterGitBlobSha1": "439fc3c755a7f67fa23d66b7a4d9941cba7bef54",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "65cde52d59cf07f88878b090d3541df44016f111",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/visualizer/modes/milkdrop.js",
+      "afterGitBlobSha1": "997b6e6aa7ca2d171dd6ebe2513b44e6b97425dc",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "a062fb14628eb289cc3167184b4b8f7490b2a132",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/visualizer/modes/nowplaying.js",
+      "afterGitBlobSha1": "3766d7b579df4fb631ccf9e3401085050239f737",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "4bdcd92ef18aa90b4d3b10830780cb41ac87735d",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/visualizer/modes/orb.js",
+      "afterGitBlobSha1": "77e4eab98f411ebe31521166e6dd117a852d4bdd",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "77e4eab98f411ebe31521166e6dd117a852d4bdd",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/particles.js",
+      "afterGitBlobSha1": "d54202cba486b15d943c6a2f1d3d7030a010603e",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "d54202cba486b15d943c6a2f1d3d7030a010603e",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/radialwave.js",
+      "afterGitBlobSha1": "c99fea72ce32195f5678cd1ac4e7f252b9f8a9cf",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "c99fea72ce32195f5678cd1ac4e7f252b9f8a9cf",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/ribbon.js",
+      "afterGitBlobSha1": "c0eb61ed3d47d77bcc1620567bafdd18ab19b509",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "566814e98c960f7dd62ab41329638a534d84b022",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/visualizer/modes/round-image.js",
+      "afterGitBlobSha1": "7af7db78ccb46dccece0733e0e79dd3a6b5317ea",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "7af7db78ccb46dccece0733e0e79dd3a6b5317ea",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/spectrogram.js",
+      "afterGitBlobSha1": "937c71c8e949ab6ae7b9e16b009c5f0fcc18fdd9",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "937c71c8e949ab6ae7b9e16b009c5f0fcc18fdd9",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/sprites.js",
+      "afterGitBlobSha1": "1fdad717ff5d15610c783bd7eacaee79771555bc",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "1fdad717ff5d15610c783bd7eacaee79771555bc",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/starburst.js",
+      "afterGitBlobSha1": "4af072c1a68162b3d5b51b8380da5dda149931ad",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "4af072c1a68162b3d5b51b8380da5dda149931ad",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/terrain.js",
+      "afterGitBlobSha1": "625b6f59a5258253bc8de6d0640847aad17b9eed",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "625b6f59a5258253bc8de6d0640847aad17b9eed",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/text.js",
+      "afterGitBlobSha1": "ce5e66e8fdf9ea0a4b657e4eb7f172a90caad657",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "ce5e66e8fdf9ea0a4b657e4eb7f172a90caad657",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/tunnel.js",
+      "afterGitBlobSha1": "6b5815abeaff43e91e2fe571291539a486c6692b",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "6b5815abeaff43e91e2fe571291539a486c6692b",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/modes/wave.js",
+      "afterGitBlobSha1": "3dfe4fb72ef9a3759367c9be7a12bba665a1896e",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "3dfe4fb72ef9a3759367c9be7a12bba665a1896e",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/postfx-extra.js",
+      "afterGitBlobSha1": "d77030f01b3c1e46ca46071dfb68951645de2c4e",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "6bcb5a28f8c5f6079bdd1165b30ec70bb0b218df",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "revision16Reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    },
+    {
+      "path": "src/visualizer/postfx.js",
+      "afterGitBlobSha1": "f027d74c0cf85a0edd2e0d524c49812622585dda",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "f027d74c0cf85a0edd2e0d524c49812622585dda",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "src/visualizer/visualizer.css",
+      "afterGitBlobSha1": "e08b4ae1ae7359373a411234dbd1637a10f95aa9",
+      "reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained.",
+      "previousApprovedGitBlobSha1": "e08b4ae1ae7359373a411234dbd1637a10f95aa9",
+      "revision15Reason": "Revision 1.5: English comments/captions only; original DSP/render operations retained."
+    },
+    {
+      "path": "native/app-audio-helper/AppAudioHelper.csproj",
+      "afterGitBlobSha1": "9363363ad96d6528eabb235645a47a51b5d0f8d1",
+      "reason": "Revision 1.6: English comments/captions; targeted Now Playing timing, export backpressure and Phase UI changes. Original attribution and visualizer algorithms retained; see validation-1.6."
+    }
+  ],
+  "retainedLocalActionFunctions": [
+    {
+      "name": "deckTargets",
+      "sha256": "1d16cff28419f67372d9c9a8d699d28bb6dfc74e0e621b2c3aa359c309761287",
+      "sourcePath": "src/admin/control.js",
+      "targetPath": "src/admin/local-actions.js",
+      "sourceCommit": "f74f2a3ff48fea363952289e37875c8ec9efb998",
+      "englishSourceSha256": "8436667685dc1ed42ca3891eb4181fe2152b1bafb0cd772b0fa030d4b6e7de3d",
+      "englishSourceReason": "Revision 1.5: English comments/captions; original checksum retained."
+    },
+    {
+      "name": "spriteTargets",
+      "sha256": "dd4be2c40500540a8c31487f6bb15bd7cbca9c443ad931be3b7306ab04a87331",
+      "sourcePath": "src/admin/control.js",
+      "targetPath": "src/admin/local-actions.js",
+      "sourceCommit": "f74f2a3ff48fea363952289e37875c8ec9efb998",
+      "englishSourceSha256": "dd4be2c40500540a8c31487f6bb15bd7cbca9c443ad931be3b7306ab04a87331",
+      "englishSourceReason": "Revision 1.5: English comments/captions; original checksum retained."
+    },
+    {
+      "name": "allTargets",
+      "sha256": "0e6170f486fb6ef0187502cabe8a13e8d39dae8fdba45bac91fb256160f29a81",
+      "sourcePath": "src/admin/control.js",
+      "targetPath": "src/admin/local-actions.js",
+      "sourceCommit": "f74f2a3ff48fea363952289e37875c8ec9efb998",
+      "englishSourceSha256": "0e6170f486fb6ef0187502cabe8a13e8d39dae8fdba45bac91fb256160f29a81",
+      "englishSourceReason": "Revision 1.5: English comments/captions; original checksum retained."
+    },
+    {
+      "name": "stackLive",
+      "sha256": "4043ede9c305d13740f0cd7d72689a54eb5c0cdd4e32d6088575aa2d1ffba27f",
+      "sourcePath": "src/admin/control.js",
+      "targetPath": "src/admin/local-actions.js",
+      "sourceCommit": "f74f2a3ff48fea363952289e37875c8ec9efb998",
+      "englishSourceSha256": "4043ede9c305d13740f0cd7d72689a54eb5c0cdd4e32d6088575aa2d1ffba27f",
+      "englishSourceReason": "Revision 1.5: English comments/captions; original checksum retained."
+    },
+    {
+      "name": "runAction",
+      "sha256": "08c48e918817c394ebd11c18475ce355b831fa1449dfb62d60347a301da482b2",
+      "sourcePath": "src/admin/control.js",
+      "targetPath": "src/admin/local-actions.js",
+      "sourceCommit": "f74f2a3ff48fea363952289e37875c8ec9efb998",
+      "englishSourceSha256": "bd51e1cb97fc24983f1c798eb73ff02570152dfacf32fbd31984a38a20a16b1f",
+      "englishSourceReason": "Revision 1.5: English comments/captions; original checksum retained."
+    },
+    {
+      "name": "runTimeline",
+      "sha256": "f8c92511d38de9b74cd06b80eefb5b09533c78872c2cd386da867aef75662dbe",
+      "sourcePath": "src/admin/control.js",
+      "targetPath": "src/admin/local-actions.js",
+      "sourceCommit": "f74f2a3ff48fea363952289e37875c8ec9efb998",
+      "englishSourceSha256": "f8c92511d38de9b74cd06b80eefb5b09533c78872c2cd386da867aef75662dbe",
+      "englishSourceReason": "Revision 1.5: English comments/captions; original checksum retained."
+    },
+    {
+      "name": "runDeck",
+      "sha256": "043ace2cd8bcf3083eb6ffd1332020d472e4f9922bb8e7f7cddd523d44535d1a",
+      "sourcePath": "src/admin/control.js",
+      "targetPath": "src/admin/local-actions.js",
+      "sourceCommit": "f74f2a3ff48fea363952289e37875c8ec9efb998",
+      "englishSourceSha256": "043ace2cd8bcf3083eb6ffd1332020d472e4f9922bb8e7f7cddd523d44535d1a",
+      "englishSourceReason": "Revision 1.5: English comments/captions; original checksum retained."
+    }
+  ]
+}

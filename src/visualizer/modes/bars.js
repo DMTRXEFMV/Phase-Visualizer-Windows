@@ -1,0 +1,152 @@
+/*
+ * SoundVisualizer — CaYaDev Audio Visualizer
+ * Copyright (c) 2026 Çağan Turgut (CaYatur) — CaYaDev, https://cayadev.com
+ * https://github.com/CaYatur/SoundVisualizer
+ * SPDX-License-Identifier: MIT
+ */
+'use strict';
+/* Frequency spectrum bars (2D canvas).
+   Each bar = a logarithmic frequency band. Rainbow / solid color, mirror, peaks. */
+(function () {
+  const clamp01 = (v) => (v < 0 ? 0 : v > 1 ? 1 : v);
+
+  class BarsMode {
+    constructor(canvas) {
+      this.canvas = canvas;
+      this.ctx = canvas.getContext('2d');
+      this.peaks = null;
+      this.peakVel = null;
+      this.glow = new window.SVGlow();
+    }
+
+    resize() {}
+
+    _ensure(n) {
+      if (!this.peaks || this.peaks.length !== n) {
+        this.peaks = new Float32Array(n);
+        this.peakVel = new Float32Array(n);
+      }
+    }
+
+    draw(audio, cfg, t) {
+      const ctx = this.ctx;
+      const W = this.canvas.width;
+      const H = this.canvas.height;
+      const v = cfg.visualizer;
+      const count = Math.max(8, v.barCount | 0);
+      this._ensure(count);
+
+      const bars = audio.getBars(count, v.minFreq, v.maxFreq, v.spectrum);
+      ctx.clearRect(0, 0, W, H);
+
+      const mirror = v.mirror;
+
+      /* Settlement.
+
+         In the broadcast layout, the bars do not fill the entire dial: a certain
+         As a strip of width, up to a certain height, a selected
+         rests above the baseline. Doing this with layer transform
+         It also made the bars smaller horizontally; measurements so the mode has its own
+         settings. Defaults preserve the old behavior verbatim. */
+      const span = clamp01(v.barSpan == null ? 1 : v.barSpan);
+      const cxFrac = clamp01(v.barCenterX == null ? 0.5 : v.barCenterX);
+      const areaW = W * span;
+      const areaX = W * cxFrac - areaW / 2;
+
+      const slot = areaW / count;
+      const gap = slot * Math.min(0.8, Math.max(0, v.gap));
+      const bw = Math.max(1, slot - gap);
+
+      const defBase = v.position === 'center' ? 0.5 : 1;
+      const baseY = H * (v.baseline == null ? defBase : clamp01(v.baseline));
+      const defH = v.position === 'center' ? 0.46 : v.position === 'full' ? 0.95 : 0.92;
+      const maxH = H * (v.barHeight == null ? defH : clamp01(v.barHeight));
+
+      // The bloom is applied in a single pass (bloom); The shapes are drawn straight here.
+      ctx.save();
+
+      for (let i = 0; i < count; i++) {
+        // mirror: from the middle to the outside
+        let idx = i;
+        if (mirror) {
+          const half = count / 2;
+          idx = i < half ? Math.floor(half - 1 - i) : Math.floor(i - half);
+        }
+        let val = bars[idx] * v.sensitivity;
+        val = Math.min(1, val);
+        const bh = Math.max(1, val * maxH);
+
+        const x = areaX + i * slot + (slot - bw) / 2;
+
+        // Color
+        let col;
+        const colorMode = v.colorMode || (v.rainbow ? 'rainbow' : 'custom');
+        if (colorMode === 'theme') {
+          col = window.SV.sampleThemeColor(cfg, i / count);
+        } else if (colorMode === 'rainbow') {
+          const hue = (i / count) * 320 + t * 12;
+          col = `hsl(${hue % 360}, 85%, ${55 + val * 12}%)`;
+        } else {
+          col = v.color;
+        }
+
+        ctx.fillStyle = col;
+
+        if (v.position === 'center') {
+          roundRect(ctx, x, baseY - bh, bw, bh, bw * 0.4);
+          ctx.fill();
+          roundRect(ctx, x, baseY, bw, bh, bw * 0.4);
+          ctx.fill();
+        } else {
+          roundRect(ctx, x, baseY - bh, bw, bh, bw * 0.4);
+          ctx.fill();
+        }
+
+        // peaks
+        if (v.cap) {
+          if (val * maxH >= this.peaks[i]) {
+            this.peaks[i] = val * maxH;
+            this.peakVel[i] = 0;
+          } else {
+            this.peakVel[i] += H * 0.0009;
+            this.peaks[i] = Math.max(0, this.peaks[i] - this.peakVel[i]);
+          }
+          const py = baseY - this.peaks[i] - 3;
+          ctx.fillStyle = (colorMode === 'rainbow') ? col : (colorMode === 'theme' ? lighten(col) : lighten(v.color));
+          ctx.fillRect(x, py, bw, 2.5);
+          if (v.position === 'center') ctx.fillRect(x, baseY + this.peaks[i] + 1, bw, 2.5);
+        }
+      }
+      ctx.restore();
+
+      this.glow.apply(this.canvas, v.glow, 0.9);
+    }
+
+    dispose() {}
+  }
+
+  function roundRect(ctx, x, y, w, h, r) {
+    r = Math.min(r, w / 2, Math.abs(h) / 2);
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+
+  function lighten(hex) {
+    if (typeof hex === 'string' && hex.startsWith('rgb')) {
+      const m = hex.match(/[\d.]+/g);
+      if (m && m.length >= 3) {
+        return `rgb(${Math.min(255, +m[0] + 60)},${Math.min(255, +m[1] + 60)},${Math.min(255, +m[2] + 60)})`;
+      }
+    }
+    const c = window.SV.hexToRgb01(hex);
+    return `rgb(${Math.min(255, c[0] * 255 + 60) | 0},${Math.min(255, c[1] * 255 + 60) | 0},${Math.min(255, c[2] * 255 + 60) | 0})`;
+  }
+
+  window.SVModes = window.SVModes || {};
+  window.SVModes.bars = BarsMode;
+})();

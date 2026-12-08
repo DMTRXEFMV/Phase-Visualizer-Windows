@@ -1,0 +1,2041 @@
+{
+  "checkedAt": "2026-10-27",
+  "sourceLockCommit": "620faf4b598b8ccbc6aecdbaf030dd870c7f47b0",
+  "sourceLockedPackages": 415,
+  "currentLockedPackages": 411,
+  "registry": "https://registry.npmjs.org",
+  "method": "GET exact-version metadata; download pinned tgz, verify lock SHA-512, bounded gzip/tar parsing as data only; POST full lock versions to npm advisories bulk endpoint. No npm install, require from packages, native binary or lifecycle execution.",
+  "packages": [
+    {
+      "name": "ffmpeg-static",
+      "version": "5.3.0",
+      "source": "https://registry.npmjs.org/ffmpeg-static/5.3.0",
+      "scripts": {
+        "install": "node install.js",
+        "prepublishOnly": "npm run install"
+      },
+      "license": "GPL-3.0-or-later",
+      "deprecated": null,
+      "lockIntegrityMatches": true,
+      "distTarballMatches": true,
+      "repository": {
+        "url": "git+https://github.com/eugeneware/ffmpeg-static.git",
+        "type": "git"
+      },
+      "tarball": {
+        "status": "verified-and-read-as-data",
+        "compressedBytes": 17329,
+        "members": 7,
+        "sha512Verified": true,
+        "packageJsonScripts": {
+          "install": "node install.js",
+          "prepublishOnly": "npm run install"
+        },
+        "textMembers": [
+          "package/install.js",
+          "package/package.json"
+        ]
+      }
+    },
+    {
+      "name": "@electron/packager",
+      "version": "20.0.0",
+      "source": "https://registry.npmjs.org/%40electron%2Fpackager/20.0.0",
+      "scripts": {
+        "build": "tsc",
+        "prepack": "npm run build",
+        "prepare": "husky"
+      },
+      "license": "BSD-2-Clause",
+      "deprecated": null,
+      "lockIntegrityMatches": true,
+      "distTarballMatches": true,
+      "repository": {
+        "url": "git+https://github.com/electron/packager.git",
+        "type": "git"
+      },
+      "tarball": {
+        "status": "verified-and-read-as-data",
+        "compressedBytes": 56585,
+        "members": 68,
+        "sha512Verified": true,
+        "packageJsonScripts": {
+          "build": "tsc",
+          "build:docs": "typedoc",
+          "lint": "oxfmt --check . && oxlint",
+          "lint:fix": "oxfmt --write . && oxlint --fix",
+          "prepack": "npm run build",
+          "test": "vitest run",
+          "prepare": "husky"
+        },
+        "textMembers": [
+          "package/dist/download.js",
+          "package/package.json"
+        ]
+      }
+    },
+    {
+      "name": "@napolab/texture-bridge",
+      "version": "0.15.0",
+      "source": "https://registry.npmjs.org/%40napolab%2Ftexture-bridge/0.15.0",
+      "scripts": {
+        "build": "napi build --platform --release --js index.js --dts index.d.ts"
+      },
+      "license": "MIT",
+      "deprecated": null,
+      "lockIntegrityMatches": true,
+      "distTarballMatches": true,
+      "repository": {
+        "url": "git+https://github.com/naporin0624/electron-texture-bridge.git",
+        "type": "git"
+      },
+      "tarball": {
+        "status": "verified-and-read-as-data",
+        "compressedBytes": 5363,
+        "members": 4,
+        "sha512Verified": true,
+        "packageJsonScripts": {
+          "build": "napi build --platform --release --js index.js --dts index.d.ts",
+          "build:debug": "napi build --platform --js index.js --dts index.d.ts",
+          "artifacts": "napi artifacts",
+          "create-npm-dir": "napi create-npm-dir -t ."
+        },
+        "textMembers": [
+          "package/package.json"
+        ]
+      }
+    },
+    {
+      "name": "@electron/rebuild",
+      "version": "4.2.0",
+      "source": "https://registry.npmjs.org/%40electron%2Frebuild/4.2.0",
+      "scripts": {
+        "build": "tsc",
+        "prepare": "husky && yarn build"
+      },
+      "license": "MIT",
+      "deprecated": null,
+      "lockIntegrityMatches": true,
+      "distTarballMatches": true,
+      "repository": {
+        "url": "git+https://github.com/electron/rebuild.git",
+        "type": "git"
+      },
+      "tarball": {
+        "status": "verified-and-read-as-data",
+        "compressedBytes": 37710,
+        "members": 75,
+        "sha512Verified": true,
+        "packageJsonScripts": {
+          "build": "tsc",
+          "build:docs": "typedoc src/main.ts",
+          "coverage": "yarn prewarm-headers && yarn spec --coverage",
+          "watch": "tsc -w",
+          "prepare": "husky && yarn build",
+          "lint": "oxlint && oxfmt --check",
+          "spec": "tsc && vitest run",
+          "test": "yarn prewarm-headers && yarn lint && yarn spec",
+          "prewarm-headers": "node-gyp install --ensure"
+        },
+        "textMembers": [
+          "package/package.json"
+        ]
+      }
+    },
+    {
+      "name": "electron-builder",
+      "version": "26.15.3",
+      "source": "https://registry.npmjs.org/electron-builder/26.15.3",
+      "scripts": {},
+      "license": "MIT",
+      "deprecated": null,
+      "lockIntegrityMatches": true,
+      "distTarballMatches": true,
+      "repository": {
+        "url": "git+https://github.com/electron-userland/electron-builder.git",
+        "type": "git",
+        "directory": "packages/electron-builder"
+      },
+      "tarball": {
+        "status": "verified-and-read-as-data",
+        "compressedBytes": 22336,
+        "members": 31,
+        "sha512Verified": true,
+        "packageJsonScripts": {},
+        "textMembers": [
+          "package/install-app-deps.js",
+          "package/out/cli/install-app-deps.js",
+          "package/package.json"
+        ]
+      }
+    },
+    {
+      "name": "electron",
+      "version": "43.6.0",
+      "source": "https://registry.npmjs.org/electron/43.6.0",
+      "scripts": {},
+      "license": "MIT",
+      "deprecated": null,
+      "lockIntegrityMatches": true,
+      "distTarballMatches": true,
+      "repository": {
+        "url": "git+https://github.com/electron/electron.git",
+        "type": "git"
+      },
+      "tarball": {
+        "status": "verified-and-read-as-data",
+        "compressedBytes": 196449,
+        "members": 9,
+        "sha512Verified": true,
+        "packageJsonScripts": {},
+        "textMembers": [
+          "package/install.js",
+          "package/package.json"
+        ]
+      }
+    },
+    {
+      "name": "audify",
+      "version": "1.10.1",
+      "source": "https://registry.npmjs.org/audify/1.10.1",
+      "scripts": {
+        "rebuild": "cmake-js compile",
+        "install": "prebuild-install -r napi || npm run rebuild",
+        "build-binaries:win32": "node ./node_modules/prebuild/bin.js --backend cmake-js --include-regex \"^.*\\.(node|dylib|dll|so(\\.[0-9])?)$\" -r napi --all --verbose -u %GITHUB_TOKEN%"
+      },
+      "license": "MIT",
+      "deprecated": null,
+      "lockIntegrityMatches": true,
+      "distTarballMatches": true,
+      "repository": {
+        "url": "git+https://github.com/almoghamdani/audify.git",
+        "type": "git"
+      },
+      "tarball": {
+        "status": "verified-and-read-as-data",
+        "compressedBytes": 4280739,
+        "members": 811,
+        "sha512Verified": true,
+        "packageJsonScripts": {
+          "docs": "typedoc index.d.ts --hideGenerator --name Audify.js",
+          "rebuild": "cmake-js compile",
+          "install": "prebuild-install -r napi || npm run rebuild",
+          "deploy": "np --yolo",
+          "build-binaries": "run-script-os",
+          "build-binaries:win32": "node ./node_modules/prebuild/bin.js --backend cmake-js --include-regex \"^.*\\.(node|dylib|dll|so(\\.[0-9])?)$\" -r napi --all --verbose -u %GITHUB_TOKEN%",
+          "build-binaries:darwin:linux": "prebuild --backend cmake-js --include-regex \"^.*\\.(node|dylib|dll|so(\\.[0-9])?)$\" -r napi --all --verbose -u $GITHUB_TOKEN"
+        },
+        "textMembers": [
+          "package/binding.gyp",
+          "package/package.json",
+          "package/CMakeLists.txt",
+          "package/vendor/opus/CMakeLists.txt",
+          "package/vendor/rtaudio/CMakeLists.txt",
+          "package/vendor/rtaudio/tests/CMakeLists.txt"
+        ]
+      }
+    },
+    {
+      "name": "png2icons",
+      "version": "2.0.1",
+      "source": "https://registry.npmjs.org/png2icons/2.0.1",
+      "scripts": {},
+      "license": "MIT",
+      "deprecated": null,
+      "lockIntegrityMatches": true,
+      "distTarballMatches": true,
+      "repository": {
+        "url": "git+https://github.com/idesis-gmbh/png2icons.git",
+        "type": "git"
+      },
+      "tarball": {
+        "status": "verified-and-read-as-data",
+        "compressedBytes": 58433,
+        "members": 18,
+        "sha512Verified": true,
+        "packageJsonScripts": {
+          "test": "node png2icons-cli.js sample/sample.png sample/sample -allwe -bc -i",
+          "test_all_bmp": "node png2icons-cli.js sample/sample.png sample/sample -all -bc -i",
+          "test_all_png": "node png2icons-cli.js sample/sample.png sample/sample -allp -bc -i",
+          "test_all_we": "node png2icons-cli.js sample/sample.png sample/sample -allwe -bc -i",
+          "test_icns": "node png2icons-cli.js sample/sample.png sample/sample -icns -bc -i",
+          "test_ico_bmp": "node png2icons-cli.js sample/sample.png sample/sample_bmp -ico -bc -i",
+          "test_ico_png": "node png2icons-cli.js sample/sample.png sample/sample_png -icop -bc -i",
+          "test_ico_we": "node png2icons-cli.js sample/sample.png sample/sample_we -icowe -bc -i",
+          "lint": "tslint --project ./tsconfig.json --config ./tslint.json",
+          "premake": "npm run lint",
+          "make": "tsc -p tsconfig.json && node -e \"require('fs').unlinkSync('png2icons-cli.d.ts')\""
+        },
+        "textMembers": [
+          "package/package.json"
+        ]
+      }
+    },
+    {
+      "name": "sharp",
+      "version": "0.34.5",
+      "source": "https://registry.npmjs.org/sharp/0.34.5",
+      "scripts": {
+        "build": "node install/build.js",
+        "install": "node install/check.js || npm run build"
+      },
+      "license": "Apache-2.0",
+      "deprecated": null,
+      "lockIntegrityMatches": true,
+      "distTarballMatches": true,
+      "repository": {
+        "url": "git://github.com/lovell/sharp.git",
+        "type": "git"
+      },
+      "tarball": {
+        "status": "verified-and-read-as-data",
+        "compressedBytes": 119719,
+        "members": 33,
+        "sha512Verified": true,
+        "packageJsonScripts": {
+          "build": "node install/build.js",
+          "install": "node install/check.js || npm run build",
+          "clean": "rm -rf src/build/ .nyc_output/ coverage/ test/fixtures/output.*",
+          "test": "npm run lint && npm run test-unit",
+          "lint": "npm run lint-cpp && npm run lint-js && npm run lint-types",
+          "lint-cpp": "cpplint --quiet src/*.h src/*.cc",
+          "lint-js": "biome lint",
+          "lint-types": "tsd --files ./test/types/sharp.test-d.ts",
+          "test-leak": "./test/leak/leak.sh",
+          "test-unit": "node --experimental-test-coverage test/unit.mjs",
+          "package-from-local-build": "node npm/from-local-build.js",
+          "package-release-notes": "node npm/release-notes.js",
+          "docs-build": "node docs/build.mjs",
+          "docs-serve": "cd docs && npm start",
+          "docs-publish": "cd docs && npm run build && npx firebase-tools deploy --project pixelplumbing --only hosting:pixelplumbing-sharp"
+        },
+        "textMembers": [
+          "package/src/binding.gyp",
+          "package/install/build.js",
+          "package/install/check.js",
+          "package/package.json"
+        ]
+      }
+    },
+    {
+      "name": "@electron/get",
+      "version": "5.1.0",
+      "source": "https://registry.npmjs.org/%40electron%2Fget/5.1.0",
+      "scripts": {
+        "build": "tsc",
+        "prepare": "husky",
+        "prepublishOnly": "npm run build"
+      },
+      "license": "MIT",
+      "deprecated": null,
+      "lockIntegrityMatches": true,
+      "distTarballMatches": true,
+      "repository": {
+        "url": "git+https://github.com/electron/get.git",
+        "type": "git"
+      },
+      "tarball": {
+        "status": "verified-and-read-as-data",
+        "compressedBytes": 20211,
+        "members": 30,
+        "sha512Verified": true,
+        "packageJsonScripts": {
+          "build": "tsc",
+          "build:docs": "typedoc",
+          "lint": "oxfmt --check . && oxlint",
+          "lint:fix": "oxfmt --write . && oxlint --fix",
+          "prepare": "husky",
+          "prepublishOnly": "npm run build",
+          "test": "vitest run --coverage",
+          "test:nonetwork": "npm run lint && vitest run --coverage --testPathIgnorePatterns network.spec"
+        },
+        "textMembers": [
+          "package/package.json"
+        ]
+      }
+    },
+    {
+      "name": "node-gyp",
+      "version": "12.3.0",
+      "source": "https://registry.npmjs.org/node-gyp/12.3.0",
+      "scripts": {},
+      "license": "MIT",
+      "deprecated": null,
+      "lockIntegrityMatches": true,
+      "distTarballMatches": true,
+      "repository": {
+        "url": "git://github.com/nodejs/node-gyp.git",
+        "type": "git"
+      },
+      "tarball": {
+        "status": "verified-and-read-as-data",
+        "compressedBytes": 462216,
+        "members": 108,
+        "sha512Verified": true,
+        "packageJsonScripts": {
+          "lint": "eslint \"*/*.js\" \"test/**/*.js\" \".github/**/*.js\"",
+          "test": "cross-env NODE_GYP_NULL_LOGGER=true mocha --timeout 30000 test/test-download.js test/test-*"
+        },
+        "textMembers": [
+          "package/lib/build.js",
+          "package/lib/download.js",
+          "package/lib/install.js",
+          "package/package.json"
+        ]
+      }
+    },
+    {
+      "name": "cmake-js",
+      "version": "7.4.0",
+      "source": "https://registry.npmjs.org/cmake-js/7.4.0",
+      "scripts": {},
+      "license": "MIT",
+      "deprecated": null,
+      "lockIntegrityMatches": true,
+      "distTarballMatches": true,
+      "repository": {
+        "url": "git://github.com/cmake-js/cmake-js.git",
+        "type": "git"
+      },
+      "tarball": {
+        "status": "verified-and-read-as-data",
+        "compressedBytes": 30146,
+        "members": 26,
+        "sha512Verified": true,
+        "packageJsonScripts": {
+          "test": "mocha tests",
+          "lint": "eslint lib bin/cmake-js tests"
+        },
+        "textMembers": [
+          "package/package.json"
+        ]
+      }
+    },
+    {
+      "name": "builder-util",
+      "version": "26.15.3",
+      "source": "https://registry.npmjs.org/builder-util/26.15.3",
+      "scripts": {},
+      "license": "MIT",
+      "deprecated": null,
+      "lockIntegrityMatches": true,
+      "distTarballMatches": true,
+      "repository": {
+        "url": "git+https://github.com/electron-userland/electron-builder.git",
+        "type": "git",
+        "directory": "packages/builder-util"
+      },
+      "tarball": {
+        "status": "verified-and-read-as-data",
+        "compressedBytes": 47751,
+        "members": 42,
+        "sha512Verified": true,
+        "packageJsonScripts": {},
+        "textMembers": [
+          "package/package.json"
+        ]
+      }
+    },
+    {
+      "name": "app-builder-lib",
+      "version": "26.15.3",
+      "source": "https://registry.npmjs.org/app-builder-lib/26.15.3",
+      "scripts": {},
+      "license": "MIT",
+      "deprecated": null,
+      "lockIntegrityMatches": true,
+      "distTarballMatches": true,
+      "repository": {
+        "url": "git+https://github.com/electron-userland/electron-builder.git",
+        "type": "git",
+        "directory": "packages/app-builder-lib"
+      },
+      "tarball": {
+        "status": "verified-and-read-as-data",
+        "compressedBytes": 1310397,
+        "members": 487,
+        "sha512Verified": true,
+        "packageJsonScripts": {},
+        "textMembers": [
+          "package/package.json"
+        ]
+      }
+    },
+    {
+      "name": "prebuild-install",
+      "version": "7.1.3",
+      "source": "https://registry.npmjs.org/prebuild-install/7.1.3",
+      "scripts": {},
+      "license": "MIT",
+      "deprecated": "No longer maintained. Please contact the author of the relevant native addon; alternatives are available.",
+      "lockIntegrityMatches": true,
+      "distTarballMatches": true,
+      "repository": {
+        "url": "git+https://github.com/prebuild/prebuild-install.git",
+        "type": "git"
+      },
+      "tarball": {
+        "status": "verified-and-read-as-data",
+        "compressedBytes": 11276,
+        "members": 15,
+        "sha512Verified": true,
+        "packageJsonScripts": {
+          "test": "standard && hallmark && tape test/*-test.js",
+          "hallmark": "hallmark --fix"
+        },
+        "textMembers": [
+          "package/download.js",
+          "package/package.json"
+        ]
+      }
+    },
+    {
+      "name": "electron-winstaller",
+      "version": "5.4.0",
+      "source": "https://registry.npmjs.org/electron-winstaller/5.4.0",
+      "scripts": {
+        "install": "node ./script/select-7z-arch.js",
+        "build": "tsc"
+      },
+      "license": "MIT",
+      "deprecated": null,
+      "lockIntegrityMatches": true,
+      "distTarballMatches": true,
+      "repository": {
+        "url": "git+https://github.com/electron/windows-installer.git",
+        "type": "git"
+      },
+      "tarball": {
+        "status": "verified-and-read-as-data",
+        "compressedBytes": 9141554,
+        "members": 52,
+        "sha512Verified": true,
+        "packageJsonScripts": {
+          "install": "node ./script/select-7z-arch.js",
+          "build": "tsc",
+          "docs": "npx typedoc",
+          "prepublish": "npm run build",
+          "lint": "eslint --ext .ts src spec",
+          "ava": "ava --timeout=60s",
+          "test": "npm run lint && npm run ava",
+          "tdd": "ava --watch"
+        },
+        "textMembers": [
+          "package/package.json"
+        ]
+      }
+    }
+  ],
+  "advisorySummary": {
+    "status": "received",
+    "packageNames": [
+      "brace-expansion",
+      "undici",
+      "@xmldom/xmldom",
+      "tar",
+      "axios",
+      "electron",
+      "extract-zip",
+      "fast-uri",
+      "follow-redirects",
+      "form-data",
+      "http-cache-semantics",
+      "sharp"
+    ],
+    "returnedAdvisoryRecordsBySeverity": {
+      "high": 48,
+      "moderate": 42,
+      "low": 10,
+      "critical": 1
+    },
+    "warning": "Bulk response groups advisories by package name; records may cover different installed versions. Ranges and reachability must be evaluated; not a count of exploitable vulnerabilities or vulnerable installations."
+  },
+  "releaseStatus": "blocked-pending-remediation-and-ABI-validation",
+  "limitations": [
+    "16 selected package archives are not a full audit of 411 remaining package tarballs.",
+    "Optional platform/native binaries and native source are not fully audited.",
+    "Metadata hash agreement does not establish that a publisher account or upstream artifact was uncompromised.",
+    "No blanket lifecycle allowlist approved; all install scripts remain disabled."
+  ],
+  "advisories": {
+    "brace-expansion": [
+      {
+        "id": 1130591,
+        "url": "https://github.com/advisories/GHSA-mh99-v99m-4gvg",
+        "title": "brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash",
+        "severity": "high",
+        "vulnerable_versions": ">=4.0.0 <5.0.8",
+        "cwe": [
+          "CWE-400",
+          "CWE-770"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1130734,
+        "url": "https://github.com/advisories/GHSA-rgw5-rvv9-x895",
+        "title": "brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitigation",
+        "severity": "high",
+        "vulnerable_versions": ">=4.0.0 <5.0.9",
+        "cwe": [
+          "CWE-400",
+          "CWE-770"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1123898,
+        "url": "https://github.com/advisories/GHSA-3jxr-9vmj-r5cp",
+        "title": "brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups",
+        "severity": "high",
+        "vulnerable_versions": ">=3.0.0 <5.0.7",
+        "cwe": [
+          "CWE-400",
+          "CWE-407"
+        ],
+        "cvss": {
+          "score": 5.3,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      },
+      {
+        "id": 1240107,
+        "url": "https://github.com/advisories/GHSA-qhr7-859c-m2p7",
+        "title": "brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion",
+        "severity": "high",
+        "vulnerable_versions": ">=4.0.0 <5.0.11",
+        "cwe": [
+          "CWE-400",
+          "CWE-674"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1240108,
+        "url": "https://github.com/advisories/GHSA-6j4f-fj2g-mc7p",
+        "title": "brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion",
+        "severity": "high",
+        "vulnerable_versions": "<1.1.19",
+        "cwe": [
+          "CWE-400",
+          "CWE-674"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1240109,
+        "url": "https://github.com/advisories/GHSA-6j4f-fj2g-mc7p",
+        "title": "brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion",
+        "severity": "high",
+        "vulnerable_versions": ">=2.0.0 <2.1.5",
+        "cwe": [
+          "CWE-400",
+          "CWE-674"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1240111,
+        "url": "https://github.com/advisories/GHSA-6j4f-fj2g-mc7p",
+        "title": "brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion",
+        "severity": "high",
+        "vulnerable_versions": ">=4.0.0 <5.0.10",
+        "cwe": [
+          "CWE-400",
+          "CWE-674"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1240100,
+        "url": "https://github.com/advisories/GHSA-q2hr-2g5m-vwhr",
+        "title": "brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of service",
+        "severity": "moderate",
+        "vulnerable_versions": "<1.1.21",
+        "cwe": [
+          "CWE-400",
+          "CWE-407"
+        ],
+        "cvss": {
+          "score": 5.3,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      },
+      {
+        "id": 1240101,
+        "url": "https://github.com/advisories/GHSA-q2hr-2g5m-vwhr",
+        "title": "brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of service",
+        "severity": "moderate",
+        "vulnerable_versions": ">=2.0.0 <2.1.7",
+        "cwe": [
+          "CWE-400",
+          "CWE-407"
+        ],
+        "cvss": {
+          "score": 5.3,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      },
+      {
+        "id": 1240103,
+        "url": "https://github.com/advisories/GHSA-q2hr-2g5m-vwhr",
+        "title": "brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of service",
+        "severity": "moderate",
+        "vulnerable_versions": ">=4.0.0 <5.0.12",
+        "cwe": [
+          "CWE-400",
+          "CWE-407"
+        ],
+        "cvss": {
+          "score": 5.3,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      },
+      {
+        "id": 1240104,
+        "url": "https://github.com/advisories/GHSA-qhr7-859c-m2p7",
+        "title": "brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion",
+        "severity": "high",
+        "vulnerable_versions": "<1.1.20",
+        "cwe": [
+          "CWE-400",
+          "CWE-674"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1240105,
+        "url": "https://github.com/advisories/GHSA-qhr7-859c-m2p7",
+        "title": "brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion",
+        "severity": "high",
+        "vulnerable_versions": ">=2.0.0 <2.1.6",
+        "cwe": [
+          "CWE-400",
+          "CWE-674"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      }
+    ],
+    "undici": [
+      {
+        "id": 1130716,
+        "url": "https://github.com/advisories/GHSA-8xcm-r25x-g524",
+        "title": "undici vulnerable to downstream response desynchronization via retry interceptor",
+        "severity": "moderate",
+        "vulnerable_versions": "<6.28.0",
+        "cwe": [
+          "CWE-444"
+        ],
+        "cvss": {
+          "score": 4.8,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+        }
+      },
+      {
+        "id": 1130727,
+        "url": "https://github.com/advisories/GHSA-m8rv-5g2x-5cg5",
+        "title": "undici vulnerable to CRLF Injection via blob-like body 'type' property",
+        "severity": "moderate",
+        "vulnerable_versions": "<6.28.0",
+        "cwe": [
+          "CWE-93"
+        ],
+        "cvss": {
+          "score": 4.2,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N"
+        }
+      },
+      {
+        "id": 1130732,
+        "url": "https://github.com/advisories/GHSA-v3r7-h72x-cjcm",
+        "title": "undici vulnerable to cookie attribute injection via unsanitized domain and unparsed setCookie fields",
+        "severity": "moderate",
+        "vulnerable_versions": "<6.28.0",
+        "cwe": [
+          "CWE-74"
+        ],
+        "cvss": {
+          "score": 4.8,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+        }
+      },
+      {
+        "id": 1121242,
+        "url": "https://github.com/advisories/GHSA-p88m-4jfj-68fv",
+        "title": "undici vulnerable to HTTP header injection via Set-Cookie percent-decoding",
+        "severity": "moderate",
+        "vulnerable_versions": "<6.27.0",
+        "cwe": [
+          "CWE-93"
+        ],
+        "cvss": {
+          "score": 5.9,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N"
+        }
+      },
+      {
+        "id": 1121245,
+        "url": "https://github.com/advisories/GHSA-vxpw-j846-p89q",
+        "title": "undici WebSocket client vulnerable to denial of service via fragment count bypass",
+        "severity": "high",
+        "vulnerable_versions": "<6.27.0",
+        "cwe": [
+          "CWE-400",
+          "CWE-770"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1121255,
+        "url": "https://github.com/advisories/GHSA-g8m3-5g58-fq7m",
+        "title": "undici vulnerable to Set-Cookie SameSite attribute downgrade via permissive substring matching",
+        "severity": "low",
+        "vulnerable_versions": "<6.27.0",
+        "cwe": [
+          "CWE-183"
+        ],
+        "cvss": {
+          "score": 3.7,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        }
+      },
+      {
+        "id": 1137243,
+        "url": "https://github.com/advisories/GHSA-35p6-xmwp-9g52",
+        "title": "undici vulnerable to HTTP response queue poisoning via keep-alive socket reuse",
+        "severity": "low",
+        "vulnerable_versions": "<6.27.0",
+        "cwe": [
+          "CWE-367"
+        ],
+        "cvss": {
+          "score": 3.7,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        }
+      },
+      {
+        "id": 1239933,
+        "url": "https://github.com/advisories/GHSA-3wwx-pv8p-q78v",
+        "title": "undici vulnerable to Denial of Service via unhandled error in WebSocket permessage-deflate decompression",
+        "severity": "moderate",
+        "vulnerable_versions": ">=7.28.0 <7.29.1",
+        "cwe": [
+          "CWE-248"
+        ],
+        "cvss": {
+          "score": 5.9,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1239934,
+        "url": "https://github.com/advisories/GHSA-3wwx-pv8p-q78v",
+        "title": "undici vulnerable to Denial of Service via unhandled error in WebSocket permessage-deflate decompression",
+        "severity": "moderate",
+        "vulnerable_versions": ">=6.25.0 <6.28.1",
+        "cwe": [
+          "CWE-248"
+        ],
+        "cvss": {
+          "score": 5.9,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1240036,
+        "url": "https://github.com/advisories/GHSA-pmjh-fq2x-6v4x",
+        "title": "undici vulnerable to Denial of Service via orphaned RetryHandler response body",
+        "severity": "moderate",
+        "vulnerable_versions": ">=7.11.0 <7.29.1",
+        "cwe": [
+          "CWE-772"
+        ],
+        "cvss": {
+          "score": 5.9,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1240038,
+        "url": "https://github.com/advisories/GHSA-r53p-7pc4-xj5r",
+        "title": "undici vulnerable to downstream response splitting via retry interceptor",
+        "severity": "low",
+        "vulnerable_versions": ">=7.0.0 <7.29.1",
+        "cwe": [
+          "CWE-444"
+        ],
+        "cvss": {
+          "score": 3.7,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        }
+      },
+      {
+        "id": 1240039,
+        "url": "https://github.com/advisories/GHSA-r53p-7pc4-xj5r",
+        "title": "undici vulnerable to downstream response splitting via retry interceptor",
+        "severity": "low",
+        "vulnerable_versions": "<6.28.1",
+        "cwe": [
+          "CWE-444"
+        ],
+        "cvss": {
+          "score": 3.7,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        }
+      },
+      {
+        "id": 1240041,
+        "url": "https://github.com/advisories/GHSA-rfgv-xxqx-mfg5",
+        "title": "undici vulnerable to Denial of Service via unrequested WebSocket subprotocol",
+        "severity": "high",
+        "vulnerable_versions": ">=7.0.0 <7.29.1",
+        "cwe": [
+          "CWE-248",
+          "CWE-252"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1240042,
+        "url": "https://github.com/advisories/GHSA-rfgv-xxqx-mfg5",
+        "title": "undici vulnerable to Denial of Service via unrequested WebSocket subprotocol",
+        "severity": "high",
+        "vulnerable_versions": ">=6.7.0 <6.28.1",
+        "cwe": [
+          "CWE-248",
+          "CWE-252"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1240044,
+        "url": "https://github.com/advisories/GHSA-3xpg-4rpp-hhhm",
+        "title": "undici vulnerable to Denial of Service via unbounded decompression of compressed responses",
+        "severity": "moderate",
+        "vulnerable_versions": ">=7.15.0 <7.29.1",
+        "cwe": [
+          "CWE-770"
+        ],
+        "cvss": {
+          "score": 5.9,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1240046,
+        "url": "https://github.com/advisories/GHSA-2jfj-6hjv-fm6j",
+        "title": "undici vulnerable to cross-user cookie disclosure via Set-Cookie caching in shared caches",
+        "severity": "moderate",
+        "vulnerable_versions": ">=7.0.0 <7.29.1",
+        "cwe": [
+          "CWE-200",
+          "CWE-524"
+        ],
+        "cvss": {
+          "score": 6.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N"
+        }
+      },
+      {
+        "id": 1240048,
+        "url": "https://github.com/advisories/GHSA-2gqq-gqf2-x968",
+        "title": "undici vulnerable to response truncation via oversized chunked responses in the dump interceptor",
+        "severity": "low",
+        "vulnerable_versions": ">=7.1.0 <7.29.1",
+        "cwe": [
+          "CWE-20",
+          "CWE-248"
+        ],
+        "cvss": {
+          "score": 3.7,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        }
+      },
+      {
+        "id": 1240050,
+        "url": "https://github.com/advisories/GHSA-w293-vg96-wgc3",
+        "title": "undici vulnerable to TLS certificate validation bypass via dropped connect options in BalancedPool",
+        "severity": "high",
+        "vulnerable_versions": ">=7.24.1 <7.29.1",
+        "cwe": [
+          "CWE-295"
+        ],
+        "cvss": {
+          "score": 7.4,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      },
+      {
+        "id": 1240052,
+        "url": "https://github.com/advisories/GHSA-8436-99hf-9mmv",
+        "title": "undici vulnerable to caching and replay of unsafe HTTP method responses",
+        "severity": "low",
+        "vulnerable_versions": ">=7.0.0 <7.29.1",
+        "cwe": [
+          "CWE-345"
+        ],
+        "cvss": {
+          "score": 3.7,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        }
+      },
+      {
+        "id": 1240055,
+        "url": "https://github.com/advisories/GHSA-rx4f-c7p8-82vq",
+        "title": "undici vulnerable to Denial of Service via WebSocketStream unclean close",
+        "severity": "moderate",
+        "vulnerable_versions": ">=7.0.0 <7.29.1",
+        "cwe": [
+          "CWE-248",
+          "CWE-754"
+        ],
+        "cvss": {
+          "score": 5.9,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1243078,
+        "url": "https://github.com/advisories/GHSA-4qv8-2p9j-2685",
+        "title": "undici vulnerable to Denial of Service via unbounded memory in the EventSource parser",
+        "severity": "moderate",
+        "vulnerable_versions": ">=7.0.0 <7.30.1",
+        "cwe": [
+          "CWE-770"
+        ],
+        "cvss": {
+          "score": 5.9,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1243079,
+        "url": "https://github.com/advisories/GHSA-4qv8-2p9j-2685",
+        "title": "undici vulnerable to Denial of Service via unbounded memory in the EventSource parser",
+        "severity": "moderate",
+        "vulnerable_versions": ">=6.5.0 <6.29.1",
+        "cwe": [
+          "CWE-770"
+        ],
+        "cvss": {
+          "score": 5.9,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1243081,
+        "url": "https://github.com/advisories/GHSA-f72v-6w45-q472",
+        "title": "undici vulnerable to Subresource Integrity bypass via non-lowercase algorithm tokens",
+        "severity": "moderate",
+        "vulnerable_versions": ">=7.15.0 <7.30.1",
+        "cwe": [
+          "CWE-178"
+        ],
+        "cvss": {
+          "score": 5.9,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N"
+        }
+      },
+      {
+        "id": 1243113,
+        "url": "https://github.com/advisories/GHSA-xjj6-f33q-929c",
+        "title": "undici vulnerable to Denial of Service via unhandled error on excessive content-encodings",
+        "severity": "high",
+        "vulnerable_versions": ">=7.18.0 <7.30.1",
+        "cwe": [
+          "CWE-248",
+          "CWE-459"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1243114,
+        "url": "https://github.com/advisories/GHSA-xjj6-f33q-929c",
+        "title": "undici vulnerable to Denial of Service via unhandled error on excessive content-encodings",
+        "severity": "high",
+        "vulnerable_versions": ">=6.23.0 <6.29.1",
+        "cwe": [
+          "CWE-248",
+          "CWE-459"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      }
+    ],
+    "@xmldom/xmldom": [
+      {
+        "id": 1158518,
+        "url": "https://github.com/advisories/GHSA-6gmq-8vp8-gcm6",
+        "title": "xmldom: XML fragment injection via invalid EntityReference.nodeName during requireWellFormed serialization",
+        "severity": "moderate",
+        "vulnerable_versions": ">=0.7.0 <=0.8.14",
+        "cwe": [
+          "CWE-116"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1193689,
+        "url": "https://github.com/advisories/GHSA-w2rr-34g9-rvrj",
+        "title": "xmldom: Element name injection via createElement() bypasses requireWellFormed",
+        "severity": "high",
+        "vulnerable_versions": ">=0.7.0 <=0.8.13",
+        "cwe": [
+          "CWE-91"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1193692,
+        "url": "https://github.com/advisories/GHSA-4w3w-2rp5-g8jm",
+        "title": "xmldom: Attribute name injection via setAttribute() bypasses requireWellFormed",
+        "severity": "high",
+        "vulnerable_versions": ">=0.7.0 <=0.8.13",
+        "cwe": [
+          "CWE-91"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1193696,
+        "url": "https://github.com/advisories/GHSA-c7q8-3ch8-vqpv",
+        "title": "xmldom: Processing Instruction Target Injection Bypasses requireWellFormed",
+        "severity": "high",
+        "vulnerable_versions": ">=0.7.0 <=0.8.14",
+        "cwe": [
+          "CWE-91"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1193700,
+        "url": "https://github.com/advisories/GHSA-27p8-2357-5qqv",
+        "title": "xmldom: DocType `name` Injection Bypasses requireWellFormed",
+        "severity": "high",
+        "vulnerable_versions": ">=0.7.0 <=0.8.14",
+        "cwe": [
+          "CWE-91"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1193705,
+        "url": "https://github.com/advisories/GHSA-6h8r-xr42-gp59",
+        "title": "xmldom: Parser silently accepts a not-well-formed end tag whose name is followed by a line break and trailing content",
+        "severity": "moderate",
+        "vulnerable_versions": ">=0.7.0 <=0.8.14",
+        "cwe": [
+          "CWE-1286"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1193708,
+        "url": "https://github.com/advisories/GHSA-8344-3jmq-59r6",
+        "title": "xmldom: Quadratic-time attribute deduplication",
+        "severity": "high",
+        "vulnerable_versions": ">=0.7.0 <=0.8.14",
+        "cwe": [
+          "CWE-407"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1193709,
+        "url": "https://github.com/advisories/GHSA-x4fp-j954-r2f4",
+        "title": "xmldom: End-tag Whitespace-Trim Regex ReDoS — quadratic backtracking in the 0.8.x end-tag parser",
+        "severity": "high",
+        "vulnerable_versions": ">=0.7.0 <=0.8.14",
+        "cwe": [
+          "CWE-400",
+          "CWE-1333"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1193712,
+        "url": "https://github.com/advisories/GHSA-965w-775f-mr7g",
+        "title": "xmldom: Quadratic-memory consumption",
+        "severity": "high",
+        "vulnerable_versions": ">=0.7.0 <=0.8.14",
+        "cwe": [
+          "CWE-770"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1193715,
+        "url": "https://github.com/advisories/GHSA-93r5-fhx6-vmg9",
+        "title": "xmldom: Quadratic-time parsing via the malformed-input recovery path — `parseElementStartPart` re-scan and `normalize()` adjacent-text merge",
+        "severity": "high",
+        "vulnerable_versions": ">=0.7.0 <=0.8.14",
+        "cwe": [
+          "CWE-400",
+          "CWE-407"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      }
+    ],
+    "tar": [
+      {
+        "id": 1112659,
+        "url": "https://github.com/advisories/GHSA-34x7-hfp2-rc4v",
+        "title": "node-tar Vulnerable to Arbitrary File Creation/Overwrite via Hardlink Path Traversal",
+        "severity": "high",
+        "vulnerable_versions": "<7.5.7",
+        "cwe": [
+          "CWE-22",
+          "CWE-59"
+        ],
+        "cvss": {
+          "score": 8.2,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N"
+        }
+      },
+      {
+        "id": 1113300,
+        "url": "https://github.com/advisories/GHSA-8qq5-rm4j-mr97",
+        "title": "node-tar is Vulnerable to Arbitrary File Overwrite and Symlink Poisoning via Insufficient Path Sanitization",
+        "severity": "high",
+        "vulnerable_versions": "<=7.5.2",
+        "cwe": [
+          "CWE-22"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1113375,
+        "url": "https://github.com/advisories/GHSA-83g3-92jg-28cx",
+        "title": "Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction",
+        "severity": "high",
+        "vulnerable_versions": "<7.5.8",
+        "cwe": [
+          "CWE-22"
+        ],
+        "cvss": {
+          "score": 7.1,
+          "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N"
+        }
+      },
+      {
+        "id": 1114200,
+        "url": "https://github.com/advisories/GHSA-qffp-2rhf-9h96",
+        "title": "tar has Hardlink Path Traversal via Drive-Relative Linkpath",
+        "severity": "high",
+        "vulnerable_versions": "<=7.5.9",
+        "cwe": [
+          "CWE-22",
+          "CWE-59"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1114302,
+        "url": "https://github.com/advisories/GHSA-9ppj-qmqm-q256",
+        "title": "node-tar Symlink Path Traversal via Drive-Relative Linkpath",
+        "severity": "high",
+        "vulnerable_versions": "<=7.5.10",
+        "cwe": [
+          "CWE-22"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1120782,
+        "url": "https://github.com/advisories/GHSA-vmf3-w455-68vh",
+        "title": "node-tar applies PAX size override to intermediary GNU long-name/long-link headers, causing tar parser interpretation differential (file smuggling)",
+        "severity": "moderate",
+        "vulnerable_versions": "<=7.5.15",
+        "cwe": [
+          "CWE-436"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1114680,
+        "url": "https://github.com/advisories/GHSA-r6q2-hw4h-h46w",
+        "title": "Race Condition in node-tar Path Reservations via Unicode Ligature Collisions on macOS APFS",
+        "severity": "high",
+        "vulnerable_versions": "<=7.5.3",
+        "cwe": [
+          "CWE-176",
+          "CWE-367"
+        ],
+        "cvss": {
+          "score": 8.8,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:H/A:L"
+        }
+      },
+      {
+        "id": 1123939,
+        "url": "https://github.com/advisories/GHSA-w8wr-v893-vjvp",
+        "title": "node-tar: Process crash via PAX numeric path type confusion",
+        "severity": "moderate",
+        "vulnerable_versions": "<=7.5.17",
+        "cwe": [
+          "CWE-704"
+        ],
+        "cvss": {
+          "score": 5.3,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      },
+      {
+        "id": 1123940,
+        "url": "https://github.com/advisories/GHSA-23hp-3jrh-7fpw",
+        "title": "node-tar: Decompression/parse DoS via unlimited input",
+        "severity": "critical",
+        "vulnerable_versions": "<=7.5.18",
+        "cwe": [
+          "CWE-770"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1123941,
+        "url": "https://github.com/advisories/GHSA-8x88-c5mf-7j5w",
+        "title": "node-tar: Negative tar entry size causes infinite loop in archive replace",
+        "severity": "high",
+        "vulnerable_versions": "<=7.5.17",
+        "cwe": [
+          "CWE-835"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      },
+      {
+        "id": 1123942,
+        "url": "https://github.com/advisories/GHSA-gvwx-54wh-qm9j",
+        "title": "node-tar: Uncaught Exception DoS via NUL byte in PAX path/linkpath records",
+        "severity": "moderate",
+        "vulnerable_versions": "<=7.5.16",
+        "cwe": [
+          "CWE-248"
+        ],
+        "cvss": {
+          "score": 5.3,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      },
+      {
+        "id": 1145647,
+        "url": "https://github.com/advisories/GHSA-r292-9mhp-454m",
+        "title": "node-tar: Uncontrolled recursion in mapHas/filesFilter allows uncatchable stack-overflow DoS via crafted long-path tar with member selection",
+        "severity": "high",
+        "vulnerable_versions": "<=7.5.20",
+        "cwe": [
+          "CWE-400",
+          "CWE-674"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      }
+    ],
+    "axios": [
+      {
+        "id": 1147949,
+        "url": "https://github.com/advisories/GHSA-mmx7-hfxf-jppx",
+        "title": "Axios: Prototype pollution gadgets can alter axios request construction",
+        "severity": "moderate",
+        "vulnerable_versions": ">=1.0.0 <1.18.0",
+        "cwe": [
+          "CWE-1321"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1147950,
+        "url": "https://github.com/advisories/GHSA-pmv8-rq9r-6j72",
+        "title": "Axios: Deep formToJSON Key Recursion Can Cause Denial of Service",
+        "severity": "moderate",
+        "vulnerable_versions": ">=1.0.0 <1.18.0",
+        "cwe": [
+          "CWE-400",
+          "CWE-770"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1138749,
+        "url": "https://github.com/advisories/GHSA-xj6q-8x83-jv6g",
+        "title": "Axios: Prototype pollution auth subfields can inject Basic auth",
+        "severity": "moderate",
+        "vulnerable_versions": ">=1.15.2 <1.18.0",
+        "cwe": [
+          "CWE-1321"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1193664,
+        "url": "https://github.com/advisories/GHSA-hcpx-6fm6-wx23",
+        "title": "Axios form serializer maxDepth bypass via {} metatoken",
+        "severity": "moderate",
+        "vulnerable_versions": ">=1.15.1 <1.18.0",
+        "cwe": [
+          "CWE-674"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1153175,
+        "url": "https://github.com/advisories/GHSA-mwf2-3pr3-8698",
+        "title": "Axios: HTTP/2 streamed uploads bypass `maxBodyLength`",
+        "severity": "moderate",
+        "vulnerable_versions": ">=1.13.0 <1.18.0",
+        "cwe": [
+          "CWE-400"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1153178,
+        "url": "https://github.com/advisories/GHSA-gcfj-64vw-6mp9",
+        "title": "Axios Node HTTP adapter can use an inherited proxy after interceptor config cloning",
+        "severity": "high",
+        "vulnerable_versions": ">=1.15.2 <1.18.0",
+        "cwe": [
+          "CWE-200",
+          "CWE-1321"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1153180,
+        "url": "https://github.com/advisories/GHSA-7q8q-rj6j-mhjq",
+        "title": "Axios: Nested axios option objects can consume polluted prototype values",
+        "severity": "moderate",
+        "vulnerable_versions": ">=1.0.0 <1.18.0",
+        "cwe": [
+          "CWE-1321"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1153182,
+        "url": "https://github.com/advisories/GHSA-jqh4-m9w3-8hp9",
+        "title": "Axios: Fetch adapter `ReadableStream` uploads bypass `maxBodyLength`",
+        "severity": "moderate",
+        "vulnerable_versions": ">=1.7.0 <1.18.0",
+        "cwe": [
+          "CWE-770"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1153184,
+        "url": "https://github.com/advisories/GHSA-f4gw-2p7v-4548",
+        "title": "Axios: NO_PROXY bypass for 0.0.0.0 local addresses in axios",
+        "severity": "moderate",
+        "vulnerable_versions": ">=1.15.0 <1.18.0",
+        "cwe": [
+          "CWE-183",
+          "CWE-918"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1153185,
+        "url": "https://github.com/advisories/GHSA-42h9-826w-cgv3",
+        "title": "Axios: Excessive recursion in formDataToJSON can cause denial of service",
+        "severity": "moderate",
+        "vulnerable_versions": ">=1.0.0 <1.18.0",
+        "cwe": [
+          "CWE-400",
+          "CWE-674"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1240628,
+        "url": "https://github.com/advisories/GHSA-m8m8-qj5v-23w3",
+        "title": "Axios: Node HTTP adapter prototype-pollution gadget allows request socket hijack via inherited createConnection",
+        "severity": "high",
+        "vulnerable_versions": ">=1.15.2 <1.20.0",
+        "cwe": [
+          "CWE-441",
+          "CWE-1321"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1240629,
+        "url": "https://github.com/advisories/GHSA-44g4-m2mj-wpvx",
+        "title": "Axios: CIDR-form NO_PROXY entries are ignored, causing proxy exclusion bypass for internal IP ranges",
+        "severity": "moderate",
+        "vulnerable_versions": ">=1.15.0 <1.20.0",
+        "cwe": [
+          "CWE-693"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1240600,
+        "url": "https://github.com/advisories/GHSA-vh66-26gq-q6x8",
+        "title": "Axios: Prototype pollution gadget in fetch adapter can alter outbound requests",
+        "severity": "moderate",
+        "vulnerable_versions": ">=1.7.0 <1.20.0",
+        "cwe": [
+          "CWE-1321"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1240601,
+        "url": "https://github.com/advisories/GHSA-9fr6-4gfg-395g",
+        "title": "Axios: Prototype-Pollution Gadget in the Default Instance Allows Inherited Object.prototype.method to Override HTTP Method",
+        "severity": "moderate",
+        "vulnerable_versions": ">=1.0.0 <1.20.0",
+        "cwe": [
+          "CWE-1321"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1240603,
+        "url": "https://github.com/advisories/GHSA-c29m-xwm3-cm6r",
+        "title": "Axios: ReDoS in fromDataURI data: URL parser freezes the Node event loop (DoS)",
+        "severity": "high",
+        "vulnerable_versions": ">=1.16.1 <1.20.0",
+        "cwe": [
+          "CWE-1333"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1240604,
+        "url": "https://github.com/advisories/GHSA-mghh-pgcx-3jjj",
+        "title": "Axios: ReDoS (O(N²)) in shouldBypassProxy host normalization, reachable via untrusted redirect Location",
+        "severity": "high",
+        "vulnerable_versions": ">=1.15.0 <1.20.0",
+        "cwe": [
+          "CWE-400",
+          "CWE-1333"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1240605,
+        "url": "https://github.com/advisories/GHSA-x97p-jq2g-jp4f",
+        "title": "Axios: Prototype Pollution Gadget in axios toFormData Options",
+        "severity": "high",
+        "vulnerable_versions": ">=1.15.1 <1.20.0",
+        "cwe": [
+          "CWE-1321"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1240607,
+        "url": "https://github.com/advisories/GHSA-3pq3-5fj3-cg6v",
+        "title": "Axios: HTTP/2 adapter bypasses configured DNS lookup and proxy controls",
+        "severity": "high",
+        "vulnerable_versions": ">=1.13.0 <1.20.0",
+        "cwe": [
+          "CWE-918"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1240608,
+        "url": "https://github.com/advisories/GHSA-542g-h47m-68v8",
+        "title": "Axios: Denial of Service via Unhandled 'error' Event in HTTP/2 ClientHttp2Session Initialization",
+        "severity": "high",
+        "vulnerable_versions": ">=1.13.0 <1.20.0",
+        "cwe": [
+          "CWE-400"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1240626,
+        "url": "https://github.com/advisories/GHSA-j8rh-479h-cp32",
+        "title": "Axios: Header Injection via Inherited headers After Minimal Interceptor",
+        "severity": "moderate",
+        "vulnerable_versions": ">=1.0.0 <1.20.0",
+        "cwe": [
+          "CWE-74",
+          "CWE-1321"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1240627,
+        "url": "https://github.com/advisories/GHSA-4hqw-qxg8-jxx2",
+        "title": "Axios: Fetch Adapter Header Injection via Inherited FormData getHeaders",
+        "severity": "moderate",
+        "vulnerable_versions": ">=1.12.0 <1.20.0",
+        "cwe": [
+          "CWE-74",
+          "CWE-693",
+          "CWE-1321"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      }
+    ],
+    "electron": [
+      {
+        "id": 1242757,
+        "url": "https://github.com/advisories/GHSA-fw47-9c62-h3vw",
+        "title": "Electron: HID and USB permission checks can be attributed to the wrong origin",
+        "severity": "moderate",
+        "vulnerable_versions": ">=43.0.0-alpha.1 <43.7.0",
+        "cwe": [
+          "CWE-346"
+        ],
+        "cvss": {
+          "score": 5.4,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N"
+        }
+      },
+      {
+        "id": 1242836,
+        "url": "https://github.com/advisories/GHSA-2p8c-gr87-2676",
+        "title": "Electron: SameSite cookie restrictions are not applied to windows opened from links",
+        "severity": "moderate",
+        "vulnerable_versions": ">=43.0.0-alpha.1 <43.7.0",
+        "cwe": [
+          "CWE-352"
+        ],
+        "cvss": {
+          "score": 4.2,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N"
+        }
+      },
+      {
+        "id": 1242840,
+        "url": "https://github.com/advisories/GHSA-x562-297c-g43g",
+        "title": "Electron: Pointer lock permission requests can be attributed to the wrong frame",
+        "severity": "moderate",
+        "vulnerable_versions": ">=43.0.0-alpha.1 <43.7.6",
+        "cwe": [
+          "CWE-346"
+        ],
+        "cvss": {
+          "score": 5.4,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:L"
+        }
+      },
+      {
+        "id": 1242849,
+        "url": "https://github.com/advisories/GHSA-3qxv-5xgr-q7w9",
+        "title": "Electron: Frame subscription trusts GPU-supplied frame geometry",
+        "severity": "low",
+        "vulnerable_versions": ">=43.0.0-alpha.1 <43.7.3",
+        "cwe": [
+          "CWE-125"
+        ],
+        "cvss": {
+          "score": 3.9,
+          "vectorString": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:L/I:N/A:L"
+        }
+      },
+      {
+        "id": 1242853,
+        "url": "https://github.com/advisories/GHSA-h3v5-h239-pg29",
+        "title": "Electron: Off-screen rendering on macOS trusts GPU-supplied frame geometry",
+        "severity": "low",
+        "vulnerable_versions": ">=43.0.0-alpha.1 <43.7.3",
+        "cwe": [
+          "CWE-125"
+        ],
+        "cvss": {
+          "score": 3.9,
+          "vectorString": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:L/I:N/A:L"
+        }
+      },
+      {
+        "id": 1242857,
+        "url": "https://github.com/advisories/GHSA-997q-gvvc-jwmx",
+        "title": "Electron: openExternal permission requests can be attributed to the wrong origin",
+        "severity": "moderate",
+        "vulnerable_versions": ">=43.0.0-alpha.1 <43.7.0",
+        "cwe": [
+          "CWE-346"
+        ],
+        "cvss": {
+          "score": 5.4,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N"
+        }
+      },
+      {
+        "id": 1243070,
+        "url": "https://github.com/advisories/GHSA-jr5w-w6x2-84p9",
+        "title": "Electron: Mitigation for compromised eMudhra intermediate certificates",
+        "severity": "high",
+        "vulnerable_versions": ">=43.0.0-alpha.1 <43.8.1",
+        "cwe": [
+          "CWE-299"
+        ],
+        "cvss": {
+          "score": 7.4,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      }
+    ],
+    "extract-zip": [
+      {
+        "id": 1139346,
+        "url": "https://github.com/advisories/GHSA-jmr9-qjv8-65gv",
+        "title": "extract-zip unvalidated symlink path traversal",
+        "severity": "high",
+        "vulnerable_versions": "<=2.0.1",
+        "cwe": [
+          "CWE-22"
+        ],
+        "cvss": {
+          "score": 8.1,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N"
+        }
+      },
+      {
+        "id": 1193685,
+        "url": "https://github.com/advisories/GHSA-7pqw-9j4j-h8q3",
+        "title": "extract-zip allows arbitrary file writes through symlink archive entries",
+        "severity": "high",
+        "vulnerable_versions": "<=2.0.1",
+        "cwe": [
+          "CWE-22"
+        ],
+        "cvss": {
+          "score": 8.1,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H"
+        }
+      }
+    ],
+    "fast-uri": [
+      {
+        "id": 1240091,
+        "url": "https://github.com/advisories/GHSA-hrr3-gc8f-f4qj",
+        "title": "fast-uri vulnerable to inconsistent host case normalization via percent-encoded octets",
+        "severity": "moderate",
+        "vulnerable_versions": ">=3.0.0 <3.1.8",
+        "cwe": [
+          "CWE-178"
+        ],
+        "cvss": {
+          "score": 4.8,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+        }
+      },
+      {
+        "id": 1243098,
+        "url": "https://github.com/advisories/GHSA-w74x-v6f9-j3xg",
+        "title": "fast-uri vulnerable to URI scheme spoofing via percent-encoded scheme decoding",
+        "severity": "moderate",
+        "vulnerable_versions": ">=3.0.0 <3.1.9",
+        "cwe": [
+          "CWE-172",
+          "CWE-180"
+        ],
+        "cvss": {
+          "score": 6.1,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        }
+      },
+      {
+        "id": 1243101,
+        "url": "https://github.com/advisories/GHSA-xhq7-xmqj-769h",
+        "title": "fast-uri vulnerable to improper path equivalence in relative reference normalization",
+        "severity": "low",
+        "vulnerable_versions": ">=3.0.0 <3.1.9",
+        "cwe": [
+          "CWE-41"
+        ],
+        "cvss": {
+          "score": 3.7,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        }
+      },
+      {
+        "id": 1243104,
+        "url": "https://github.com/advisories/GHSA-wjr9-j795-jxcr",
+        "title": "fast-uri vulnerable to host confusion via unchecked WHATWG host canonicalization",
+        "severity": "moderate",
+        "vulnerable_versions": ">=3.1.3 <3.1.9",
+        "cwe": [
+          "CWE-20",
+          "CWE-436"
+        ],
+        "cvss": {
+          "score": 4.8,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+        }
+      },
+      {
+        "id": 1243107,
+        "url": "https://github.com/advisories/GHSA-333x-w4r6-6crp",
+        "title": "fast-uri vulnerable to scheme injection via an unescaped first-segment colon in suffix references",
+        "severity": "low",
+        "vulnerable_versions": ">=3.0.0 <3.1.9",
+        "cwe": [
+          "CWE-41",
+          "CWE-116"
+        ],
+        "cvss": {
+          "score": 3.7,
+          "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        }
+      }
+    ],
+    "follow-redirects": [
+      {
+        "id": 1242604,
+        "url": "https://github.com/advisories/GHSA-q3jh-wrc6-jgq8",
+        "title": "follow-redirects array-form headers bypass cross-origin credential stripping",
+        "severity": "high",
+        "vulnerable_versions": ">=1.16.0 <1.16.1",
+        "cwe": [
+          "CWE-200",
+          "CWE-212"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1242605,
+        "url": "https://github.com/advisories/GHSA-8r9p-f939-6h3c",
+        "title": "follow-redirects sensitiveHeaders regex escaping can expose credential headers",
+        "severity": "high",
+        "vulnerable_versions": ">=1.16.0 <1.16.1",
+        "cwe": [
+          "CWE-185",
+          "CWE-200"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      }
+    ],
+    "form-data": [
+      {
+        "id": 1120743,
+        "url": "https://github.com/advisories/GHSA-hmw2-7cc7-3qxx",
+        "title": "form-data: CRLF injection in form-data via unescaped multipart field names and filenames",
+        "severity": "high",
+        "vulnerable_versions": ">=4.0.0 <4.0.6",
+        "cwe": [
+          "CWE-93"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+        }
+      }
+    ],
+    "http-cache-semantics": [
+      {
+        "id": 1240991,
+        "url": "https://github.com/advisories/GHSA-ch52-4w7c-c8xp",
+        "title": "http-cache-semantics max-stale handling can disclose cross-user cached responses",
+        "severity": "high",
+        "vulnerable_versions": "<=4.2.0",
+        "cwe": [
+          "CWE-524"
+        ],
+        "cvss": {
+          "score": 7.5,
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      }
+    ],
+    "sharp": [
+      {
+        "id": 1124066,
+        "url": "https://github.com/advisories/GHSA-f88m-g3jw-g9cj",
+        "title": "sharp inherited vulnerabilities in libvips: CVE-2026-33327, CVE-2026-33328, CVE-2026-35590, CVE-2026-35591",
+        "severity": "high",
+        "vulnerable_versions": "<0.35.0",
+        "cwe": [
+          "CWE-1395"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1193725,
+        "url": "https://github.com/advisories/GHSA-rgj7-g3m4-5g8c",
+        "title": "sharp: Vulnerabilities in libheif: GHSA-g89c-p67h-r497 and GHSA-2jg2-4ch7-h545",
+        "severity": "high",
+        "vulnerable_versions": "<0.35.4",
+        "cwe": [
+          "CWE-122"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      },
+      {
+        "id": 1241331,
+        "url": "https://github.com/advisories/GHSA-wq5f-xc86-pv6w",
+        "title": "sharp : Vulnerability in librsvg dependency CVE-2026-96889",
+        "severity": "high",
+        "vulnerable_versions": "<0.35.5",
+        "cwe": [
+          "CWE-416",
+          "CWE-1395"
+        ],
+        "cvss": {
+          "score": 0,
+          "vectorString": null
+        }
+      }
+    ]
+  }
+}

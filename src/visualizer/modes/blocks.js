@@ -1,0 +1,112 @@
+/*
+ * SoundVisualizer — CaYaDev Audio Visualizer
+ * Copyright (c) 2026 Çağan Turgut (CaYatur) — CaYaDev, https://cayadev.com
+ * https://github.com/CaYatur/SoundVisualizer
+ * SPDX-License-Identifier: MIT
+ */
+'use strict';
+/* Segment Bars: classic LED equalizer. Each column is divided into discrete blocks,
+   As the level increases, the blocks light up in sequence. The top block hangs for a while. */
+(function () {
+  class BlocksMode {
+    constructor(canvas) {
+      this.canvas = canvas;
+      this.ctx = canvas.getContext('2d');
+      this.glow = new window.SVGlow();
+      this.peaks = null;
+      this.peakVel = null;
+    }
+    resize() {}
+
+    _ensure(n) {
+      if (!this.peaks || this.peaks.length !== n) {
+        this.peaks = new Float32Array(n);
+        this.peakVel = new Float32Array(n);
+      }
+    }
+
+    draw(audio, cfg, t) {
+      const ctx = this.ctx;
+      const W = this.canvas.width;
+      const H = this.canvas.height;
+      const v = cfg.visualizer;
+      const count = Math.max(8, v.barCount | 0);
+      this._ensure(count);
+      const bars = audio.getBars(count, v.minFreq, v.maxFreq, v.spectrum);
+      ctx.clearRect(0, 0, W, H);
+
+      // Number of blocks according to screen height; Do not create very small blocks
+      const segs = Math.max(6, Math.min(40, Math.round(H / 26)));
+      const slot = W / count;
+      const gap = slot * Math.min(0.8, Math.max(0, v.gap));
+      const bw = Math.max(1, slot - gap);
+      const areaH = H * 0.92;
+      const segH = areaH / segs;
+      const segGap = Math.max(1, segH * 0.22);
+      const blockH = Math.max(1, segH - segGap);
+      const baseY = H;
+
+      ctx.save();
+      for (let i = 0; i < count; i++) {
+        const val = Math.min(1, bars[i] * (v.sensitivity || 1));
+        const lit = Math.round(val * segs);
+        const x = i * slot + (slot - bw) / 2;
+
+        for (let s = 0; s < segs; s++) {
+          const ratio = s / (segs - 1);
+          const on = s < lit;
+          const colorMode = v.colorMode || (v.rainbow ? 'rainbow' : 'custom');
+          if (colorMode === 'theme') {
+            const themeCol = window.SV.sampleThemeColor(cfg, (i / count) * 0.7 + ratio * 0.3);
+            ctx.fillStyle = on ? themeCol : 'rgba(255,255,255,0.06)';
+          } else if (colorMode === 'rainbow') {
+            // Green -> yellow -> red with height (classic VU coloring)
+            const hue = 130 - ratio * 130;
+            ctx.fillStyle = on
+              ? `hsl(${hue}, 90%, ${52 + ratio * 10}%)`
+              : `hsla(${hue}, 45%, 26%, 0.20)`;
+          } else {
+            ctx.fillStyle = on ? v.color : 'rgba(255,255,255,0.06)';
+          }
+          const y = baseY - (s + 1) * segH + segGap * 0.5;
+          ctx.fillRect(x, y, bw, blockH);
+        }
+
+        // hill block: rises fast, falls slowly
+        const target = val * segs;
+        if (target >= this.peaks[i]) {
+          this.peaks[i] = target;
+          this.peakVel[i] = 0;
+        } else {
+          this.peakVel[i] += 0.010;
+          this.peaks[i] = Math.max(0, this.peaks[i] - this.peakVel[i]);
+        }
+        const ps = Math.min(segs - 1, Math.max(0, Math.floor(this.peaks[i])));
+        if (this.peaks[i] > 0.4) {
+          const colorMode = v.colorMode || (v.rainbow ? 'rainbow' : 'custom');
+          ctx.fillStyle = (colorMode === 'rainbow' || colorMode === 'theme') ? '#ffffff' : lighten(v.color);
+          const py = baseY - (ps + 1) * segH + segGap * 0.5;
+          ctx.fillRect(x, py, bw, Math.max(1.5, blockH * 0.28));
+        }
+      }
+      ctx.restore();
+
+      this.glow.apply(this.canvas, v.glow, 0.85);
+    }
+    dispose() {}
+  }
+
+  function lighten(hex) {
+    if (typeof hex === 'string' && hex.startsWith('rgb')) {
+      const m = hex.match(/[\d.]+/g);
+      if (m && m.length >= 3) {
+        return `rgb(${Math.min(255, +m[0] + 70)},${Math.min(255, +m[1] + 70)},${Math.min(255, +m[2] + 70)})`;
+      }
+    }
+    const c = window.SV.hexToRgb01(hex);
+    return `rgb(${Math.min(255, c[0] * 255 + 70) | 0},${Math.min(255, c[1] * 255 + 70) | 0},${Math.min(255, c[2] * 255 + 70) | 0})`;
+  }
+
+  window.SVModes = window.SVModes || {};
+  window.SVModes.blocks = BlocksMode;
+})();

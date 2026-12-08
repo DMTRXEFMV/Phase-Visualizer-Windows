@@ -1,0 +1,202 @@
+/*
+ * SoundVisualizer — CaYaDev Audio Visualizer
+ * Copyright (c) 2026 Çağan Turgut (CaYatur) — CaYaDev, https://cayadev.com
+ * https://github.com/CaYatur/SoundVisualizer
+ * SPDX-License-Identifier: MIT
+ */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+  cursor: none;
+}
+
+/* Transparent background. The page's own black background also has to be removed: the window
+   Even if he was born transparent, his back would not be visible as long as the body was dyed black. */
+.sv-transparent, .sv-transparent body { background: transparent; }
+
+/* Dark parts of the background EFFECT on a transparent background are also transparent: filter
+   converts brightness to visibility (#sv-bg-key installs visualizer.js;
+   threshold SVLayers.keyMatrix). Solo background canvases — visualizers
+   It already draws with its own transparency. */
+.sv-bgkey #stage canvas.sv-bg,
+#stage canvas.sv-bgkey { filter: url(#sv-bg-key); }
+
+/* Layer scene. Canvases are added by layers.js; mixing
+   (mix-blend-mode) is left to the browser's GPU composer. isolation
+   Thanks to this, the mixture does not overflow into the background of the page. */
+#stage {
+  position: fixed;
+  inset: 0;
+  isolation: isolate;
+}
+#stage canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Main opacity. When it is 0, it is not visible; When turned down, it brings the scene closer to black. */
+#masterVeil {
+  position: fixed;
+  inset: 0;
+  z-index: 8;
+  background: #000;
+  opacity: 0;
+  pointer-events: none;
+}
+
+#logo {
+  position: fixed;
+  z-index: 7;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  user-select: none;
+  display: none;
+  max-width: none;
+}
+
+#hint, #error {
+  position: fixed;
+  z-index: 10;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: rgba(255, 255, 255, 0.85);
+  background: rgba(0, 0, 0, 0.55);
+  padding: 14px 22px;
+  border-radius: 12px;
+  font-size: 18px;
+  backdrop-filter: blur(8px);
+  display: none;
+}
+
+#hint { bottom: 48px; }
+
+#error {
+  top: 24px;
+  color: #ff8a8a;
+  background: rgba(40, 0, 0, 0.6);
+  font-size: 14px;
+  max-width: 70%;
+  text-align: center;
+}
+
+/* Floating window chrome: visible when hovering, drag region on top. */
+html.sv-floating, html.sv-floating body { cursor: default; }
+#sv-float-bar {
+  position: fixed;
+  z-index: 40;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 8px;
+  background: rgba(0, 0, 0, 0.0);
+  opacity: 0;
+  transition: opacity .15s, background .15s;
+  pointer-events: none;
+}
+html.sv-floating #sv-float-bar { pointer-events: auto; }
+html.sv-floating #sv-float-bar:hover,
+html.sv-floating.sv-float-show #sv-float-bar { opacity: 1; background: rgba(8, 8, 12, 0.72); }
+.sv-float-grip {
+  flex: 1;
+  height: 100%;
+  -webkit-app-region: drag;
+  color: rgba(255,255,255,0.55);
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  cursor: grab;
+}
+.sv-float-group { display: flex; gap: 3px; -webkit-app-region: no-drag; }
+.sv-float-chip, .sv-float-close {
+  -webkit-app-region: no-drag;
+  border: 0;
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+  font-size: 11px;
+  height: 20px;
+  min-width: 20px;
+  padding: 0 6px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.sv-float-chip:hover, .sv-float-close:hover { background: rgba(255,255,255,0.28); }
+/* Icons from icon set (shared/icons.js, #665) */
+.sv-float-chip .svi, .sv-float-close .svi { width: 13px; height: 13px; vertical-align: middle; }
+.sv-float-grip .svi { width: 14px; height: 14px; }
+.svi-lead { margin-right: .4em; }
+.sv-md-keys .svi { width: 1em; height: 1em; vertical-align: -0.15em; }
+.sv-float-close:hover { background: rgba(230, 60, 60, 0.9); }
+
+/* Visualizer drag/lock bar when withdrawing from full screen (F11).
+   Only when windowed; hidden in full screen. */
+html.sv-windowed, html.sv-windowed body { cursor: default; }
+#sv-win-bar {
+  position: fixed;
+  z-index: 40;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 28px;
+  display: none;
+  align-items: center;
+  gap: 6px;
+  padding: 0 8px;
+  background: rgba(8, 8, 12, 0.72);
+  opacity: 0;
+  transition: opacity .15s;
+  pointer-events: none;
+}
+html.sv-windowed #sv-win-bar {
+  display: flex;
+  pointer-events: auto;
+}
+html.sv-windowed #sv-win-bar:hover,
+html.sv-windowed.sv-win-show #sv-win-bar { opacity: 1; }
+.sv-win-grip {
+  flex: 1;
+  height: 100%;
+  -webkit-app-region: drag;
+  color: rgba(255,255,255,0.55);
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: grab;
+}
+.sv-win-lock {
+  -webkit-app-region: no-drag;
+  border: 0;
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+  font-size: 11px;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.sv-win-lock:hover { background: rgba(255,255,255,0.28); }
+.sv-win-lock.on { background: rgba(225,29,42,0.55); }
+.sv-win-lock .svi { width: 13px; height: 13px; }
+html.sv-geo-locked .sv-win-grip {
+  -webkit-app-region: no-drag;
+  cursor: default;
+  opacity: 0.55;
+}
+

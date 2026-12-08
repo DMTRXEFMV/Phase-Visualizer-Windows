@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "date": "2026-10-29",
+  "purpose": "Approved revision 1.6 TUF updater; targeted check of new/direct updater dependencies only.",
+  "baseLockSha256": "fe6d7338b22c9fef9202917d62c875cb4a8a1d779f791ffe46d3c98e1b2c2d7c",
+  "sourceLockSha256": "7cba23e37f52fb87dc5e69892e95948a775af5616bf00f7a01eed6dfe685bb6d",
+  "packages": {
+    "tuf-js": "6.0.0",
+    "@tufjs/models": "5.0.0",
+    "@tufjs/canonical-json": "2.0.0",
+    "@gar/promise-retry": "1.0.3",
+    "semver": "7.8.5"
+  },
+  "advisories": {},
+  "inputs": {
+    "tuf-js": {
+      "version": "6.0.0",
+      "integrity": "sha512-zlJVOIO68hmgo1//X4ENEcTGfuOTAtDPi8PsTsG+FyxD85E/ww1ZnwBbWo/yCEExGpI+Kilg7Z3qCdHX2BoJTQ==",
+      "license": "MIT",
+      "hasInstallScript": false
+    },
+    "@tufjs/models": {
+      "version": "5.0.0",
+      "integrity": "sha512-U4mVcdFGOi6pt8n38LdWZp67Svn7ppnU1Pj8SGOVaBi1X4gm+G4ztQlLfkoJbKSHfjA6WeaiJp2A4V83AJF6nQ==",
+      "license": "MIT",
+      "hasInstallScript": false
+    },
+    "@tufjs/canonical-json": {
+      "version": "2.0.0",
+      "integrity": "sha512-yVtV8zsdo8qFHe+/3kw81dSLyF7D576A5cCFCi4X7B39tWT7SekaEFUnvnWJHz+9qO7qJTah1JbrDjWKqFtdWA==",
+      "license": "MIT",
+      "hasInstallScript": false
+    },
+    "@gar/promise-retry": {
+      "version": "1.0.3",
+      "integrity": "sha512-GmzA9ckNokPypTg10pgpeHNQe7ph+iIKKmhKu3Ob9ANkswreCx7R3cKmY781K8QK3AqVL3xVh9A42JvIAbkkSA==",
+      "license": "MIT",
+      "hasInstallScript": false
+    },
+    "semver": {
+      "version": "7.8.5",
+      "integrity": "sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==",
+      "license": "ISC",
+      "hasInstallScript": false
+    }
+  },
+  "existingChange": "Optional global-agent semver reference deduplicated from 7.7.4 to already approved 7.8.5. Existing runtime/audio versions unchanged."
+}

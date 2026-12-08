@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "execute": false,
+  "workspace": ".phase-build",
+  "shell": false,
+  "network": {
+    "acquire": "explicit HTTPS, pinned input URLs only; redirects restricted to vendor asset hosts; hash before extraction",
+    "installRestoreBuildPack": "deny at OS boundary, including SDK/child processes",
+    "runtime": "deny, including loopback; no server needed"
+  },
+  "environment": {
+    "clearInherited": true,
+    "allowWindows": [
+      "SystemRoot",
+      "WINDIR",
+      "TEMP",
+      "TMP",
+      "USERPROFILE",
+      "LOCALAPPDATA",
+      "APPDATA"
+    ],
+    "explicit": {
+      "CI": "1",
+      "DOTNET_CLI_TELEMETRY_OPTOUT": "1",
+      "DOTNET_SKIP_FIRST_TIME_EXPERIENCE": "1",
+      "DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE": "true",
+      "DOTNET_MULTILEVEL_LOOKUP": "0",
+      "MSBUILDDISABLENODEREUSE": "1",
+      "DOTNET_CLI_HOME": "${buildRoot}/dotnet-home",
+      "NUGET_PACKAGES": "${buildRoot}/nuget-cache",
+      "NUGET_HTTP_CACHE_PATH": "${buildRoot}/nuget-http-cache",
+      "ELECTRON_CACHE": "${buildRoot}/electron-cache",
+      "ELECTRON_BUILDER_CACHE": "${buildRoot}/builder-cache",
+      "SHARP_IGNORE_GLOBAL_LIBVIPS": "1",
+      "DOTNET_GENERATE_ASPNET_CERTIFICATE": "false",
+      "DOTNET_ADD_GLOBAL_TOOLS_TO_PATH": "false"
+    },
+    "deny": [
+      "NODE_OPTIONS",
+      "NODE_PATH",
+      "DOTNET_STARTUP_HOOKS",
+      "COR_ENABLE_PROFILING",
+      "CORECLR_ENABLE_PROFILING",
+      "ELECTRON_RUN_AS_NODE",
+      "npm_config_registry",
+      "npm_config_build_from_source",
+      "FFMPEG_BIN",
+      "FFMPEG_BINARIES_URL",
+      "FFMPEG_BINARY_RELEASE",
+      "ELECTRON_MIRROR",
+      "ELECTRON_CUSTOM_DIR",
+      "ELECTRON_CUSTOM_FILENAME",
+      "ELECTRON_BUILDER_BINARIES_MIRROR",
+      "ELECTRON_BUILDER_BINARIES_DOWNLOAD_OVERRIDE_URL",
+      "USE_SYSTEM_7ZA",
+      "USE_SYSTEM_OSSLSIGNCODE",
+      "CSC_LINK",
+      "CSC_KEY_PASSWORD",
+      "GH_TOKEN",
+      "GITHUB_TOKEN"
+    ],
+    "note": "Tool executable paths are absolute. Runtime child environment remains governed by runtime-launch-policy.js, not this builder environment."
+  },
+  "commands": [
+    {
+      "id": "hydrate-verified-input-cache",
+      "phase": 6,
+      "tool": "reviewed-data-stager",
+      "operation": "Fetch only input-lock artifacts and all npm lock archives as data; verify hashes before extraction; populate a private pnpm store, exact SDK/Electron/tool caches and five-package NuGet feed.",
+      "requires": [
+        "isolated builder/tool receipt",
+        "explicit preparation/execution authorization for the stage-6 environment"
+      ],
+      "network": "acquisition-only; disable OS egress before subsequent commands",
+      "after": []
+    },
+    {
+      "id": "install-offline",
+      "phase": 6,
+      "tool": "node",
+      "args": [
+        "${tools.pnpmCli}",
+        "install",
+        "--offline",
+        "--frozen-lockfile",
+        "--ignore-scripts",
+        "--ignore-pnpmfile",
+        "--store-dir",
+        "${buildRoot}/pnpm-store"
+      ],
+      "requires": [
+        "all locked npm archives hydrated and checked",
+        "isolated Windows x64 builder receipt"
+      ],
+      "network": "deny",
+      "executesForeignCode": "trusted installed pnpm only; no project/dependency lifecycle",
+      "after": [
+        "hydrate-verified-input-cache"
+      ]
+    },
+    {
+      "id": "stage-native-npm-payload",
+      "phase": 6,
+      "tool": "reviewed-data-stager",
+      "operation": "After offline npm install, stage every pinned audify member and the expanded FFmpeg plus notices into fixed node_modules destinations. Electron/SDK/tool archives were staged in hydrate-verified-input-cache.",
+      "requires": [
+        "explicit execution authorization",
+        "all input hashes verified"
+      ],
+      "network": "deny",
+      "note": "No upstream install.js, prebuild-install, npm rebuild, CMake fallback or system tool discovery.",
+      "after": [
+        "install-offline"
+      ]
+    },
+    {
+      "id": "native-bootstrap-lock",
+      "phase": 6,
+      "tool": "dotnet",
+      "forEach": [
+        "native/smtc-helper/SmtcHelper.csproj",
+        "native/app-audio-helper/AppAudioHelper.csproj"
+      ],
+      "args": [
+        "restore",
+        "${project}",
+        "--configfile",
+        "${root}/native/nuget.offline.config",
+        "--packages",
+        "${buildRoot}/nuget-cache",
+        "--runtime",
+        "win-x64",
+        "--use-lock-file",
+        "-p:RestoreLockedMode=false",
+        "-p:NuGetAudit=false",
+        "--disable-parallel"
+      ],
+      "requires": [
+        "explicit execution authorization",
+        "reviewed isolated-copy native guard removal",
+        "only the five hash-verified NuGet inputs in the local feed"
+      ],
+      "network": "deny",
+      "note": "Single offline bootstrap. Compare all resolved libraries/PackageDownload hashes and feeds against inputs.lock.json; commit actual locks/receipts, never fabricate them.",
+      "after": [
+        "stage-native-npm-payload"
+      ]
+    },
+    {
+      "id": "native-restore-locked",
+      "phase": 6,
+      "tool": "dotnet",
+      "forEach": [
+        "native/smtc-helper/SmtcHelper.csproj",
+        "native/app-audio-helper/AppAudioHelper.csproj"
+      ],
+      "args": [
+        "restore",
+        "${project}",
+        "--configfile",
+        "${root}/native/nuget.offline.config",
+        "--packages",
+        "${buildRoot}/nuget-cache",
+        "--runtime",
+        "win-x64",
+        "--locked-mode",
+        "-p:NuGetAudit=false",
+        "--disable-parallel"
+      ],
+      "requires": [
+        "validated bootstrap graph/lock receipt"
+      ],
+      "network": "deny",
+      "after": [
+        "native-bootstrap-lock"
+      ]
+    },
+    {
+      "id": "native-publish",
+      "phase": 6,
+      "tool": "dotnet",
+      "forEach": [
+        "native/smtc-helper/SmtcHelper.csproj",
+        "native/app-audio-helper/AppAudioHelper.csproj"
+      ],
+      "args": [
+        "publish",
+        "${project}",
+        "--configuration",
+        "Release",
+        "--runtime",
+        "win-x64",
+        "--self-contained",
+        "true",
+        "--no-restore",
+        "-p:RuntimeFrameworkVersion=8.0.33",
+        "-p:Deterministic=true",
+        "-p:ContinuousIntegrationBuild=true",
+        "-p:PublishReadyToRun=false"
+      ],
+      "requires": [
+        "successful offline locked restore"
+      ],
+      "network": "deny",
+      "after": [
+        "native-restore-locked"
+      ]
+    },
+    {
+      "id": "compatibility-probes",
+      "phase": 6,
+      "tool": "node",
+      "args": [
+        "${root}/scripts/phase-build-probes.cjs",
+        "${buildRoot}/probe-fixtures"
+      ],
+      "requires": [
+        "reviewed isolated-copy probe guard removal",
+        "pinned offline install"
+      ],
+      "network": "deny",
+      "after": [
+        "native-publish"
+      ]
+    },
+    {
+      "id": "icons",
+      "phase": 6,
+      "tool": "node",
+      "operation": "Render the stage-5 approved SVG with pinned sharp 0.35.5; generate ICO with DIB sizes 16..128 and PNG 256; write build/icon.ico and assets/logo-256.png only.",
+      "requires": [
+        "approved Phase artwork from stage 5",
+        "compatibility probes",
+        "reviewed isolated-copy icon generator guard removal"
+      ],
+      "network": "deny",
+      "note": "No macOS ICNS generation; source preparation script remains blocked.",
+      "after": [
+        "compatibility-probes"
+      ],
+      "args": [
+        "${root}/scripts/phase-windows-icons.cjs"
+      ]
+    },
+    {
+      "id": "pack-internal-directory",
+      "phase": 6,
+      "tool": "node",
+      "args": [
+        "${root}/node_modules/electron-builder/cli.js",
+        "--win",
+        "--x64",
+        "--dir",
+        "--publish",
+        "never",
+        "--config",
+        "${buildRoot}/approved/internal-builder.json"
+      ],
+      "requires": [
+        "explicit execution authorization",
+        "reviewed internal-only configuration derived from payload.json",
+        "offline native outputs, icons and tool caches verified",
+        "compatibility probes",
+        "NuGet lock/graph receipt"
+      ],
+      "network": "deny",
+      "note": "No installer, publication or runtime launch. Root package/gates are not silently changed. Internal unsigned directory is explicitly labelled development-only.",
+      "after": [
+        "icons"
+      ]
+    },
+    {
+      "id": "pack-signed-installer",
+      "phase": 7,
+      "tool": "node",
+      "args": [
+        "${root}/node_modules/electron-builder/cli.js",
+        "--win",
+        "nsis",
+        "--x64",
+        "--publish",
+        "never",
+        "--config",
+        "${buildRoot}/approved/release-builder.json"
+      ],
+      "requires": [
+        "stage-6 runtime acceptance",
+        "reviewed release configuration",
+        "publisher/signing service",
+        "license/source bundles and SBOM",
+        "all offline inputs and post-signing file receipt"
+      ],
+      "network": "deny-except-approved-signing-and-timestamp-service",
+      "note": "forceCodeSigning true; no custom trust/identity installer actions.",
+      "after": [
+        "pack-internal-directory"
+      ]
+    }
+  ],
+  "stopConditions": [
+    "Any unexpected URL/process or missing input",
+    "Unknown NuGet dependency/hash or changed lock",
+    "Missing audify.node, opus.dll or rtaudio.dll",
+    "Native sidecar required at runtime but absent from package contract",
+    "Any automatic source rebuild/runtime discovery",
+    "Internal config capable of producing installer or publishing",
+    "Signature/license requirements not met for release"
+  ]
+}

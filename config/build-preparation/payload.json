@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "sourcePackage": "package.json",
+  "runtimeEntry": "src/main/main.js",
+  "currentEntryRemains": "scripts/phase-development-gate.cjs",
+  "electronVersion": "43.8.3",
+  "asarUnpack": [
+    "node_modules/audify/**",
+    "node_modules/bindings/**",
+    "node_modules/file-uri-to-path/**",
+    "node_modules/ffmpeg-static/**",
+    "src/shared/audio-devices.js",
+    "src/shared/app-audio.js",
+    "src/main/app-capture.js",
+    "src/main/audio-frame.js",
+    "src/main/loopback-helper.js",
+    "src/main/runtime-launch-policy.js"
+  ],
+  "required": [
+    "Phase Visualizer.exe",
+    "resources/app.asar",
+    "resources/app.asar.unpacked/node_modules/audify/build/Release/audify.node",
+    "resources/app.asar.unpacked/node_modules/audify/build/Release/opus.dll",
+    "resources/app.asar.unpacked/node_modules/audify/build/Release/rtaudio.dll",
+    "resources/app.asar.unpacked/node_modules/ffmpeg-static/ffmpeg.exe",
+    "resources/bin/smtc-helper.exe",
+    "resources/bin/app-audio-helper.exe"
+  ],
+  "requiredInsideAsar": [
+    "package.json",
+    "src/main/main.js",
+    "src/main/phase-ipc.js",
+    "src/main/phase-files.js",
+    "src/main/phase-media.js",
+    "src/main/phase-transactions.js",
+    "src/main/phase-import-policy.js",
+    "src/main/phase-zip.js",
+    "src/admin/index.html",
+    "src/visualizer/index.html",
+    "src/thumbs/index.html",
+    "src/exporter/index.html",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "licenses/SoundVisualizer-LICENSE",
+    "build/icon.ico"
+  ],
+  "preserveWholeElectronDistribution": true,
+  "verifyWholeRuntimeDependencyClosure": true,
+  "helpers": {
+    "publishDirectories": [
+      {
+        "directory": "native/smtc-helper/bin/Release/net8.0-windows10.0.19041.0/win-x64/publish",
+        "entry": "bin/smtc-helper.exe"
+      },
+      {
+        "directory": "native/app-audio-helper/bin/Release/net8.0-windows10.0.19041.0/win-x64/publish",
+        "entry": "bin/app-audio-helper.exe"
+      }
+    ],
+    "allowedUnshippedSidecars": [
+      "*.pdb"
+    ],
+    "unexpectedDllOrJsonSidecars": "stop; extend explicit payload after review, never silently discard"
+  },
+  "fuses": {
+    "runAsNode": "required for current audio worker; do not disable",
+    "onlyLoadAppFromAsar": "candidate after packaged worker closure test",
+    "embeddedAsarIntegrity": "candidate only if supported on pinned Electron and verified; no untested fuse claims",
+    "nodeOptionsAndInspect": "disable in approved package after compatibility check"
+  },
+  "forbidden": [
+    "MCP/OSC/web servers/RGB/Spout/Syphon modules",
+    "PowerShell/certificate/identity installers",
+    "node.exe or portable external Node runtime",
+    "native toolchains, NuGet/npm caches, compilers, repository .git/.env or credentials",
+    "unreviewed install/update callbacks"
+  ],
+  "internal": {
+    "target": "dir",
+    "publish": "never",
+    "signed": false,
+    "installerAllowed": false,
+    "developmentLabelRequired": true,
+    "executionAuthorized": false,
+    "configurationGenerated": false,
+    "reason": "Explicit isolated-copy approved profile may set forceCodeSigning=false and extraMetadata.main=runtimeEntry only for dir after permission; checked-in root release config stays forceCodeSigning=true and guarded."
+  },
+  "release": {
+    "target": "nsis",
+    "publish": "never",
+    "forceCodeSigning": true,
+    "defaultPerMachine": false,
+    "runAfterFinish": false,
+    "signedUpdater": "disabled until separate TUF/Authenticode implementation"
+  },
+  "evidenceRequired": [
+    "Archive intake hashes before signing",
+    "Post-signing package member inventory and signatures",
+    "All Electron dist files accounted for",
+    "ASAR paths and unpacked worker/import closure",
+    "Both self-contained helper cold-start tests without installed .NET",
+    "N-API audio load inside bundled Electron RunAsNode, not the builder Node",
+    "Native DLL import closure/VC runtime prerequisites on clean Windows",
+    "Fixed PCM/preset/GPU performance baseline and VIS-01..07 runtime acceptance"
+  ]
+}

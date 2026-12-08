@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "stage": 6,
+  "sourceCommit": "e6ef0685e792bca523540ebc4c5e2507bf3de488",
+  "authorization": {
+    "granted": true,
+    "source": "User first authorized isolation, then explicitly authorized ordinary build and execution on the main PC, without installer and with a separate test directory/profile.",
+    "scope": "First internal Windows directory build and audio/visual/Russian UI acceptance",
+    "mainPcExecution": true,
+    "installerOrRelease": false,
+    "repeatAudit": false
+  },
+  "environment": {
+    "selected": "ordinary-local-test",
+    "localHost": {
+      "windowsEdition": "Windows 11 Home",
+      "build": "26300",
+      "architecture": "x64",
+      "elevated": false,
+      "virtualizationFirmwareEnabled": false,
+      "windowsSandboxPresent": false,
+      "hyperVModulePresent": false,
+      "dockerPresent": false,
+      "vmwarePresent": false,
+      "virtualBoxPresent": false
+    },
+    "localExecutionReady": false,
+    "pendingChoice": null
+  },
+  "constraints": {
+    "noHostSecretsOrPersonalFolders": false,
+    "pinnedInputsOnly": true,
+    "lifecycle": false,
+    "offlineBuildAndRuntime": false,
+    "internalTarget": "dir",
+    "publish": "never",
+    "noInstaller": true,
+    "rootGuardsRemain": true,
+    "disableGuardsOnlyInIsolatedCopy": true,
+    "networkLimit": "Offline dependency install and local pinned build inputs; renderer network policy stays enabled. No claim of OS-level network isolation.",
+    "hostDataNote": "No credentials or personal folders copied into the build; this is ordinary same-user execution, not an OS sandbox."
+  },
+  "acceptance": {
+    "build": "verified input receipts, actual NuGet graph and lock, native publish, tar/ASAR/sharp probes, packaged dependency and worker closure",
+    "audio": "bundled Electron N-API load, helper cold starts, PCM transport; system/microphone/per-app capture and device switching require available audio endpoints",
+    "visuals": "fixed PCM, preset, seed, time, resolution and renderer; screenshots and errors; hardware GPU/performance acceptance requires a hardware-backed environment",
+    "russianUi": "real Chromium/Windows dialogs, settings search, conditional screens, editable user names and shader text, DPI and clipping",
+    "hostedRunnerLimit": "A successful build or software-rendered smoke test does not establish physical audio-device or hardware GPU acceptance."
+  },
+  "result": {
+    "buildExecuted": true,
+    "applicationExecuted": true,
+    "workingBuildAvailable": true,
+    "stageComplete": false,
+    "reason": "First internal build and smoke passed; complete VIS/microphone/import/recovery/performance acceptance remains open."
+  },
+  "buildId": "20261027"
+}
