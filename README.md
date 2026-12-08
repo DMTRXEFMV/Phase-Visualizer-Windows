@@ -37,6 +37,6 @@ Phase подхватывает музыку, которая играет на к
 
 ## О проекте
 
-Я веду Phase Visualizer под именем **DMTRXEFMV**. За основу взял SoundVisualizer, который написал Çağan Turgut (CaYatur). Исходный код Phase открыт под лицензией MIT. [SoundVisualizer](https://github.com/CaYatur/SoundVisualizer) · [Лицензия MIT](LICENSE) · [Лицензии сторонних компонентов](THIRD_PARTY_NOTICES.md)
+Я веду Phase Visualizer под именем **DMTRXEFMV**. Исходный код Phase открыт под лицензией MIT. [Лицензия MIT](LICENSE) · [Лицензии сторонних компонентов](THIRD_PARTY_NOTICES.md)
 
 [Архитектура](docs/ARCHITECTURE.md) · [Техническое задание](docs/TECHNICAL_SPECIFICATION.md) · [Установщик и подпись](docs/development/INSTALLER_AND_UPDATES.md)
