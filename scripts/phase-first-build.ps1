@@ -85,14 +85,14 @@ try{
   }
 } finally {Pop-Location}
 Invoke-Tool node @("$source/scripts/phase-first-package.cjs",$build,$revision)
-$icon="$source/assets/phase/flow-01.ico"
+$icon=(Resolve-Path "$source/assets/phase/flow-01.ico").Path
 $exe=Join-Path $runtime 'Phase Visualizer.exe'
 Rename-Item -LiteralPath "$runtime/electron.exe" -NewName 'Phase Visualizer.exe'
 $rcedit=(Get-ChildItem "$build/rcedit" -Recurse -Filter 'rcedit-x64.exe'|Select-Object -First 1).FullName
 Invoke-Tool $rcedit @($exe,'--set-icon',$icon,'--set-version-string','ProductName','Phase Visualizer','--set-version-string','FileDescription','Phase Visualizer','--set-version-string','CompanyName','DMTRXEFMV','--set-product-version',$version,'--set-file-version',$version)
-Invoke-Tool "$env:WINDIR/Microsoft.NET/Framework64/v4.0.30319/csc.exe" @('/nologo','/target:winexe','/optimize+','/reference:System.Windows.Forms.dll',"/win32icon:$icon","/out:$build/Phase Channel.exe","$source/native/local-channel/Channel.cs","$source/native/local-channel/PublisherTrust.cs")
+Invoke-Tool "$env:WINDIR/Microsoft.NET/Framework64/v4.0.30319/csc.exe" @('/nologo','/target:winexe','/optimize+','/reference:System.Windows.Forms.dll',"/win32icon:$icon","/out:$build\Phase Channel.exe",(Resolve-Path "$source/native/local-channel/Channel.cs").Path,(Resolve-Path "$source/native/local-channel/PublisherTrust.cs").Path)
 $out=Join-Path ([IO.Path]::GetFullPath($OutputDirectory)) "Phase-Visualizer-$version-windows-x64-setup.exe"
-Invoke-Tool "$build/nsis/windows/makensis.exe" @('/V2',"/DBUILD=$build","/DOUTPUT=$out","/DVERSION=$version","/DICON=$icon","$source/native/local-channel/first-install.nsi")
+Invoke-Tool "$build/nsis/nsis-bundle/windows/makensis.exe" @('/V2',"/DBUILD=$build","/DOUTPUT=$out","/DVERSION=$version","/DICON=$icon",(Resolve-Path "$source/native/local-channel/first-install.nsi").Path)
 $receipt=[ordered]@{version=$version;commit=$revision;sha256=(Get-FileHash $out).Hash;file=$out;work=$build}
 $receipt|ConvertTo-Json|Set-Content (Join-Path $OutputDirectory 'build-receipt.json')
 Write-Host "Built $out ($($receipt.sha256))"

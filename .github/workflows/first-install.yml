@@ -1,0 +1,28 @@
+name: Windows first installation
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-2025, windows-11-arm]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.19.0
+      - name: Install pinned package manager
+        shell: pwsh
+        run: npm install --global pnpm@11.25.0 --ignore-scripts
+      - name: Build unsigned test candidate
+        shell: pwsh
+        run: ./scripts/phase-first-build.ps1
+      - name: Test first install and removal
+        shell: pwsh
+        run: ./scripts/phase-first-install-test.ps1 -Receipt .phase-build/first-install/build-receipt.json
